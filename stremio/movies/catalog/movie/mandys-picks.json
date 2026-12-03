@@ -1,392 +1,105 @@
 {
   "metas": [
     {
-      "id": "tt1172571",
+      "id": "tt0437086",
       "type": "movie",
-      "name": "The Children",
-      "poster": "https://image.tmdb.org/t/p/w185/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Mandys Picks • Adjacent to: Midsommar, Hereditary • IMDb 5.9",
-      "releaseInfo": "2008",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt0323572",
-      "type": "movie",
-      "name": "Chasing Papi",
-      "poster": "https://image.tmdb.org/t/p/w185/mdn6NwGZChgaSuWHQzYKYO1KBL6.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Mandys Picks • Adjacent to: How to Lose a Guy in 10 Days • IMDb 4.8",
-      "releaseInfo": "2003",
-      "imdbRating": "4.8"
-    },
-    {
-      "id": "tt4925292",
-      "type": "movie",
-      "name": "Lady Bird",
-      "poster": "https://image.tmdb.org/t/p/w185/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 7.4",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0080339",
-      "type": "movie",
-      "name": "Airplane!",
-      "poster": "https://image.tmdb.org/t/p/w185/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Talladega Nights: The Ballad of Ricky Bobby, Dumb and Dumber • IMDb 7.7",
-      "releaseInfo": "1980",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt1205535",
-      "type": "movie",
-      "name": "The Rebound",
-      "poster": "https://image.tmdb.org/t/p/w185/j82RTG8dNyOYhIKspjk5Z0bEmdi.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Because I Said So • IMDb 6.3",
-      "releaseInfo": "2009",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt29768334",
-      "type": "movie",
-      "name": "Train Dreams",
-      "poster": "https://image.tmdb.org/t/p/w185/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 7.5",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0058213",
-      "type": "movie",
-      "name": "Hush... Hush, Sweet Charlotte",
-      "poster": "https://image.tmdb.org/t/p/w185/hwVGNaVXFblluLwUjGcJ7RgW1rV.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Mandys Picks • Adjacent to: Hereditary, Midsommar • IMDb 7.5",
-      "releaseInfo": "1964",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt3741632",
-      "type": "movie",
-      "name": "The Leisure Seeker",
-      "poster": "https://image.tmdb.org/t/p/w185/1IOnJzgbgVj85vDEIf1fPmCQ7KP.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Adventure"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 6.7",
-      "releaseInfo": "2018",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0425210",
-      "type": "movie",
-      "name": "Lucky Number Slevin",
-      "poster": "https://image.tmdb.org/t/p/w185/x21s3p5wPww534nYj1cWakTcqz4.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 7.7",
-      "releaseInfo": "2006",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt3063516",
-      "type": "movie",
-      "name": "Jackass Presents: Bad Grandpa",
-      "poster": "https://image.tmdb.org/t/p/w185/dDSMzBEaM0LYSy9Muo0zsCo77Vh.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Step Brothers • IMDb 6.5",
-      "releaseInfo": "2013",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt2481480",
-      "type": "movie",
-      "name": "Rob the Mob",
-      "poster": "https://image.tmdb.org/t/p/w185/9wAHoj1yEkbWkLWR3IH6kxsUzgm.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 6.3",
-      "releaseInfo": "2014",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt1049405",
-      "type": "movie",
-      "name": "The Other End of the Line",
-      "poster": "https://image.tmdb.org/t/p/w185/uiLgARBzUiE7PPRiJILXSh4zOIW.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Mandys Picks • Adjacent to: 50 First Dates • IMDb 6.1",
-      "releaseInfo": "2007",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt1571234",
-      "type": "movie",
-      "name": "Mortal Engines",
-      "poster": "https://image.tmdb.org/t/p/w185/gLhYg9NIvIPKVRTtvzCWnp1qJWG.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Adventure",
-        "Science Fiction"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 6.1",
-      "releaseInfo": "2018",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt21477618",
-      "type": "movie",
-      "name": "Mortal Kombat Legends: Snow Blind",
-      "poster": "https://image.tmdb.org/t/p/w185/8wyOdQRVrpoUb2wMdGHykaD17GM.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Action",
-        "Fantasy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Kill Bill: Vol. 1 • IMDb 6.7",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt2295722",
-      "type": "movie",
-      "name": "Falcon Rising",
-      "poster": "https://image.tmdb.org/t/p/w185/4wnfTO8mvqcTU62YMkUeKq49VMT.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Adventure",
-        "Action"
-      ],
-      "description": "Mandys Picks • Adjacent to: Kill Bill: Vol. 1 • IMDb 5.8",
-      "releaseInfo": "2014",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt10276470",
-      "type": "movie",
-      "name": "Work It",
-      "poster": "https://image.tmdb.org/t/p/w185/b5XfICAvUe8beWExBz97i0Qw4Qh.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Music"
-      ],
-      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 6.1",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt0207201",
-      "type": "movie",
-      "name": "What Women Want",
-      "poster": "https://image.tmdb.org/t/p/w185/eqkBEMDk1316Yx5wVoabWY07JAi.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Mandys Picks • Adjacent to: Because I Said So • IMDb 6.5",
-      "releaseInfo": "2000",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt6432466",
-      "type": "movie",
-      "name": "Moxie",
-      "poster": "https://image.tmdb.org/t/p/w185/aLBo1Ca9PggcWY98ItW5ZkdxTuA.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 6.7",
-      "releaseInfo": "2021",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt10276482",
-      "type": "movie",
-      "name": "Love Again",
-      "poster": "https://image.tmdb.org/t/p/w185/koswMk0y7jGcyofV1sBccnNtY0B.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: He's Just Not That Into You • IMDb 5.9",
-      "releaseInfo": "2023",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt1083456",
-      "type": "movie",
-      "name": "Fired Up!",
-      "poster": "https://image.tmdb.org/t/p/w185/ifTjxzY6ZlFOVEypy1B9FFpiZUp.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Anchorman: The Legend of Ron Burgundy, Mean Girls • IMDb 6.1",
-      "releaseInfo": "2009",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt26595906",
-      "type": "movie",
-      "name": "The World Will Tremble",
-      "poster": "https://image.tmdb.org/t/p/w185/31CKSlZdsvdY8bysV5WeR2YvTim.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "War",
-        "History"
-      ],
-      "description": "Mandys Picks • Adjacent to: Threads • IMDb 6.8",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0293564",
-      "type": "movie",
-      "name": "Rush Hour 3",
-      "poster": "https://image.tmdb.org/t/p/w185/mp9CzKxLa2i7yblMXUrzVfGqsCo.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Other Guys • IMDb 6.3",
-      "releaseInfo": "2007",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt3402138",
-      "type": "movie",
-      "name": "The Naked Gun",
-      "poster": "https://image.tmdb.org/t/p/w185/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Action"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Other Guys, Anchorman: The Legend of Ron Burgundy • IMDb 6.3",
-      "releaseInfo": "2025",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt3172532",
-      "type": "movie",
-      "name": "The Diary of a Teenage Girl",
-      "poster": "https://image.tmdb.org/t/p/w185/5YlUrdYKuscD7pwf3yy9duVLbui.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Idea of You • IMDb 6.8",
-      "releaseInfo": "2015",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt7347846",
-      "type": "movie",
-      "name": "The Lodge",
-      "poster": "https://image.tmdb.org/t/p/w185/yake2myhbW7c6dKbmwYDy1i40bm.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "description": "Mandys Picks • Adjacent to: Midsommar • IMDb 6.0",
-      "releaseInfo": "2020",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt26394837",
-      "type": "movie",
-      "name": "Code 3",
-      "poster": "https://image.tmdb.org/t/p/w185/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Action",
-        "Drama"
-      ],
-      "description": "Mandys Picks • Adjacent to: Parasite • IMDb 7.2",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt2908446",
-      "type": "movie",
-      "name": "Insurgent",
-      "poster": "https://image.tmdb.org/t/p/w185/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+      "name": "Alita: Battle Angel",
+      "poster": "https://image.tmdb.org/t/p/w185/xRWht48C2V8XNfzvPehyClOvDni.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
         "Science Fiction",
-        "Thriller"
+        "Adventure"
       ],
-      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 6.2",
-      "releaseInfo": "2015",
-      "imdbRating": "6.2"
+      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 7.3",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt2674426",
+      "type": "movie",
+      "name": "Me Before You",
+      "poster": "https://image.tmdb.org/t/p/w185/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 7.4",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt1172570",
+      "type": "movie",
+      "name": "Bronson",
+      "poster": "https://image.tmdb.org/t/p/w185/6diyyGIbBNiANsdIaCGtyv4IofR.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Action",
+        "Crime"
+      ],
+      "description": "Mandys Picks • Adjacent to: Requiem for a Dream • IMDb 7.0",
+      "releaseInfo": "2009",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0317198",
+      "type": "movie",
+      "name": "Bridget Jones: The Edge of Reason",
+      "poster": "https://image.tmdb.org/t/p/w185/zDthRXkGnwFIWI0zWcJyS7h6lUl.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: Bridget Jones's Diary • IMDb 6.0",
+      "releaseInfo": "2004",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt0119807",
+      "type": "movie",
+      "name": "Nothing to Lose",
+      "poster": "https://image.tmdb.org/t/p/w185/umbzQyRMeB1oHTKiymTlH591xNB.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Action",
+        "Adventure"
+      ],
+      "description": "Mandys Picks • Adjacent to: Dumb and Dumber, The Other Guys, Talladega Nights: The Ballad of Ricky Bobby • IMDb 6.7",
+      "releaseInfo": "1997",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt22408160",
+      "type": "movie",
+      "name": "Kinds of Kindness",
+      "poster": "https://image.tmdb.org/t/p/w185/50lPmjIpDs8gKfgK7fPIeKzpllh.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Mandys Picks • Adjacent to: Parasite, Triangle of Sadness • IMDb 6.4",
+      "releaseInfo": "2024",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt1282140",
+      "type": "movie",
+      "name": "Easy A",
+      "poster": "https://image.tmdb.org/t/p/w185/v5f1qO6NJnxWgONgkYg21TW39DT.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 7.0",
+      "releaseInfo": "2010",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt9893250",
@@ -405,6 +118,264 @@
       "imdbRating": "6.4"
     },
     {
+      "id": "tt1621045",
+      "type": "movie",
+      "name": "Think Like a Man",
+      "poster": "https://image.tmdb.org/t/p/w185/kfIrKVPDzXJDBzPnFEuoatlaZPW.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: Because I Said So, He's Just Not That Into You, How to Lose a Guy in 10 Days • IMDb 6.5",
+      "releaseInfo": "2012",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt8976710",
+      "type": "movie",
+      "name": "Sextuplets",
+      "poster": "https://image.tmdb.org/t/p/w185/ztGSEcowBoHyRwcK0s5kIKVVXwy.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: Step Brothers • IMDb 4.5",
+      "releaseInfo": "2019",
+      "imdbRating": "4.5"
+    },
+    {
+      "id": "tt0112641",
+      "type": "movie",
+      "name": "Casino",
+      "poster": "https://image.tmdb.org/t/p/w185/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 8.2",
+      "releaseInfo": "1995",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt1172571",
+      "type": "movie",
+      "name": "The Children",
+      "poster": "https://image.tmdb.org/t/p/w185/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Mandys Picks • Adjacent to: Midsommar, Hereditary • IMDb 5.9",
+      "releaseInfo": "2008",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt0444653",
+      "type": "movie",
+      "name": "Keeping Mum",
+      "poster": "https://image.tmdb.org/t/p/w185/nkyS4lkiEOCx7mtlMtWLYodbVpb.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: Talladega Nights: The Ballad of Ricky Bobby • IMDb 6.8",
+      "releaseInfo": "2005",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt6189022",
+      "type": "movie",
+      "name": "Angel Has Fallen",
+      "poster": "https://image.tmdb.org/t/p/w185/fapXd3v9qTcNBTm39ZC4KUVQDNf.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Interview • IMDb 6.4",
+      "releaseInfo": "2019",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt4357198",
+      "type": "movie",
+      "name": "How to Make a Killing",
+      "poster": "https://image.tmdb.org/t/p/w185/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Mandys Picks • Adjacent to: Parasite • IMDb 6.4",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt12042730",
+      "type": "movie",
+      "name": "Project Hail Mary",
+      "poster": "https://image.tmdb.org/t/p/w185/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "Mandys Picks • Adjacent to: Interstellar • IMDb 8.2",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt33039440",
+      "type": "movie",
+      "name": "The Wrong Paris",
+      "poster": "https://image.tmdb.org/t/p/w185/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: How to Lose a Guy in 10 Days, He's Just Not That Into You • IMDb 6.1",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt1104001",
+      "type": "movie",
+      "name": "TRON: Legacy",
+      "poster": "https://image.tmdb.org/t/p/w185/xcO8Uun0mfmE3N9CaiCy0tvjpiu.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "Mandys Picks • Adjacent to: Interstellar • IMDb 6.8",
+      "releaseInfo": "2010",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Weapons",
+      "poster": "https://image.tmdb.org/t/p/w185/cpf7vsRZ0MYRQcnLWteD5jK9ymT.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Mandys Picks • Adjacent to: Sinister • IMDb 7.4",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt6432466",
+      "type": "movie",
+      "name": "Moxie",
+      "poster": "https://image.tmdb.org/t/p/w185/aLBo1Ca9PggcWY98ItW5ZkdxTuA.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 6.7",
+      "releaseInfo": "2021",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt3172532",
+      "type": "movie",
+      "name": "The Diary of a Teenage Girl",
+      "poster": "https://image.tmdb.org/t/p/w185/5YlUrdYKuscD7pwf3yy9duVLbui.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Idea of You • IMDb 6.8",
+      "releaseInfo": "2015",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0085995",
+      "type": "movie",
+      "name": "National Lampoon's Vacation",
+      "poster": "https://image.tmdb.org/t/p/w185/q3DvoqY06yZnRp9faH6uge7n7VP.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Adventure"
+      ],
+      "description": "Mandys Picks • Adjacent to: Talladega Nights: The Ballad of Ricky Bobby, Dumb and Dumber • IMDb 7.3",
+      "releaseInfo": "1983",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt1481572",
+      "type": "movie",
+      "name": "Happythankyoumoreplease",
+      "poster": "https://image.tmdb.org/t/p/w185/qWZwKkrPNoSa7LIvUTwClmFUjBn.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Idea of You • IMDb 6.7",
+      "releaseInfo": "2011",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://image.tmdb.org/t/p/w185/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Interview • IMDb 8.1",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0307901",
+      "type": "movie",
+      "name": "25th Hour",
+      "poster": "https://image.tmdb.org/t/p/w185/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 7.6",
+      "releaseInfo": "2002",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0234137",
+      "type": "movie",
+      "name": "Love & Sex",
+      "poster": "https://image.tmdb.org/t/p/w185/x4pnZxarc6VbkSv19Rfoio4yNmW.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: Bridget Jones's Diary • IMDb 6.1",
+      "releaseInfo": "2000",
+      "imdbRating": "6.1"
+    },
+    {
       "id": "tt0246464",
       "type": "movie",
       "name": "Big Trouble",
@@ -419,76 +390,19 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt0390384",
+      "id": "tt3402138",
       "type": "movie",
-      "name": "Primer",
-      "poster": "https://image.tmdb.org/t/p/w185/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg",
+      "name": "The Naked Gun",
+      "poster": "https://image.tmdb.org/t/p/w185/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
       "posterShape": "poster",
       "genres": [
-        "Science Fiction",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Mandys Picks • Adjacent to: Interstellar • IMDb 6.7",
-      "releaseInfo": "2004",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt1661382",
-      "type": "movie",
-      "name": "Grudge Match",
-      "poster": "https://image.tmdb.org/t/p/w185/jTq9jYTKKo6EhQPso4xTMpPYYXW.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: Talladega Nights: The Ballad of Ricky Bobby • IMDb 6.4",
-      "releaseInfo": "2013",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt2674426",
-      "type": "movie",
-      "name": "Me Before You",
-      "poster": "https://image.tmdb.org/t/p/w185/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 7.4",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt16431870",
-      "type": "movie",
-      "name": "The Family Plan",
-      "poster": "https://image.tmdb.org/t/p/w185/jLLtx3nTRSLGPAKl4RoIv1FbEBr.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
         "Comedy",
-        "Adventure"
+        "Crime",
+        "Action"
       ],
-      "description": "Mandys Picks • Adjacent to: Talladega Nights: The Ballad of Ricky Bobby • IMDb 6.3",
-      "releaseInfo": "2023",
+      "description": "Mandys Picks • Adjacent to: The Other Guys, Anchorman: The Legend of Ron Burgundy • IMDb 6.3",
+      "releaseInfo": "2025",
       "imdbRating": "6.3"
-    },
-    {
-      "id": "tt3766394",
-      "type": "movie",
-      "name": "Hello, My Name Is Doris",
-      "poster": "https://image.tmdb.org/t/p/w185/tV7MKM6xFGzO3zhYTC7rDmx5B4Y.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Idea of You • IMDb 6.6",
-      "releaseInfo": "2015",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt9224288",
@@ -505,48 +419,48 @@
       "imdbRating": "5.1"
     },
     {
-      "id": "tt7339248",
+      "id": "tt0491152",
       "type": "movie",
-      "name": "The Art of Self-Defense",
-      "poster": "https://image.tmdb.org/t/p/w185/bTq793Qwl3tCXb94zrDPAwppbsC.jpg",
+      "name": "Something Borrowed",
+      "poster": "https://image.tmdb.org/t/p/w185/66VZu75VeLGc6tcAypqyGzWcPeN.jpg",
       "posterShape": "poster",
       "genres": [
         "Comedy",
-        "Thriller",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Mandys Picks • Adjacent to: Parasite • IMDb 6.6",
-      "releaseInfo": "2019",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt1103275",
-      "type": "movie",
-      "name": "Two Lovers",
-      "poster": "https://image.tmdb.org/t/p/w185/hdLO92ybJsReYOggh4q5NSDQuhr.jpg",
-      "posterShape": "poster",
-      "genres": [
         "Drama",
         "Romance"
       ],
-      "description": "Mandys Picks • Adjacent to: Bridget Jones's Diary • IMDb 7.0",
-      "releaseInfo": "2008",
-      "imdbRating": "7.0"
+      "description": "Mandys Picks • Adjacent to: He's Just Not That Into You • IMDb 5.8",
+      "releaseInfo": "2011",
+      "imdbRating": "5.8"
     },
     {
-      "id": "tt0458413",
+      "id": "tt0944835",
       "type": "movie",
-      "name": "A Long Way Down",
-      "poster": "https://image.tmdb.org/t/p/w185/ibtYPDUQXKK2CIYzMEWgt1VNMlP.jpg",
+      "name": "Salt",
+      "poster": "https://image.tmdb.org/t/p/w185/ppXyhOe8UCEOrBRSYqE3SkHwrcR.jpg",
       "posterShape": "poster",
       "genres": [
-        "Comedy",
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Interview • IMDb 6.5",
+      "releaseInfo": "2010",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt5034266",
+      "type": "movie",
+      "name": "Our Souls at Night",
+      "poster": "https://image.tmdb.org/t/p/w185/e5qqikqIXqBzug3G6RCE8LFydKd.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Romance",
         "Drama"
       ],
-      "description": "Mandys Picks • Adjacent to: Bridget Jones's Diary • IMDb 6.3",
-      "releaseInfo": "2014",
-      "imdbRating": "6.3"
+      "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 6.9",
+      "releaseInfo": "2017",
+      "imdbRating": "6.9"
     },
     {
       "id": "tt5439796",
@@ -563,19 +477,106 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt0335245",
+      "id": "tt0116922",
       "type": "movie",
-      "name": "The Ladykillers",
-      "poster": "https://image.tmdb.org/t/p/w185/l4g9R39NCp6VaYFrw6q8JwKNW9x.jpg",
+      "name": "Lost Highway",
+      "poster": "https://image.tmdb.org/t/p/w185/5POhfNeFPIi4VUNwCTaK85sh98r.jpg",
       "posterShape": "poster",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
+        "Drama",
+        "Thriller",
+        "Mystery"
       ],
-      "description": "Mandys Picks • Adjacent to: Anchorman: The Legend of Ron Burgundy, The Other Guys • IMDb 6.2",
-      "releaseInfo": "2004",
-      "imdbRating": "6.2"
+      "description": "Mandys Picks • Adjacent to: Requiem for a Dream • IMDb 7.6",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt32063050",
+      "type": "movie",
+      "name": "Bridget Jones: Mad About the Boy",
+      "poster": "https://image.tmdb.org/t/p/w185/e5VR3nhLYG60znxaqU84wv4VSCb.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Mandys Picks • Adjacent to: Bridget Jones's Diary, The Idea of You • IMDb 6.5",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt6483364",
+      "type": "movie",
+      "name": "Teen Spirit",
+      "poster": "https://image.tmdb.org/t/p/w185/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 6.1",
+      "releaseInfo": "2019",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt21477618",
+      "type": "movie",
+      "name": "Mortal Kombat Legends: Snow Blind",
+      "poster": "https://image.tmdb.org/t/p/w185/8wyOdQRVrpoUb2wMdGHykaD17GM.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
+      "description": "Mandys Picks • Adjacent to: Kill Bill: Vol. 1 • IMDb 6.7",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt2582846",
+      "type": "movie",
+      "name": "The Fault in Our Stars",
+      "poster": "https://image.tmdb.org/t/p/w185/kcVuktIlrn9SAN1uBmPDnocTQmF.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 7.6",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt12300742",
+      "type": "movie",
+      "name": "Bugonia",
+      "poster": "https://image.tmdb.org/t/p/w185/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Thriller",
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: Triangle of Sadness • IMDb 7.4",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt13430858",
+      "type": "movie",
+      "name": "What's Love Got to Do with It?",
+      "poster": "https://image.tmdb.org/t/p/w185/uJJYCo87r6qtsaTRENatoYuE9pI.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: How to Lose a Guy in 10 Days • IMDb 6.3",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3"
     }
   ]
 }
