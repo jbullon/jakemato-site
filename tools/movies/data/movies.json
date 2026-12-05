@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:59:55.717868+00:00",
+  "generated_at": "2026-12-05T20:41:54.680840+00:00",
   "window": {
     "days_back": 180,
     "days_forward": 90,
@@ -7,7 +7,7 @@
     "start_date": "2026-06-08",
     "end_date": "2027-03-05"
   },
-  "movie_count": 8918,
+  "movie_count": 8927,
   "skipped_not_found": 0,
   "skipped_errors": 0,
   "jakes_picks": [
@@ -31,20 +31,21 @@
       "seed_matches": [
         "Wolf Creek 2",
         "Green Room",
+        "Hatchet II",
         "Hatchet III",
         "Predator",
+        "Hatchet",
         "The Texas Chain Saw Massacre",
         "Victor Crowley",
-        "Hatchet",
-        "Hatchet II",
         "The Texas Chainsaw Massacre",
         "Carver",
         "The Hills Have Eyes",
         "The Evil Dead",
+        "The Texas Chainsaw Massacre: The Beginning",
         "The Human Centipede (First Sequence)",
-        "The Texas Chainsaw Massacre: The Beginning"
+        "Texas Chainsaw Massacre"
       ],
-      "recommendation_score": 318.63,
+      "recommendation_score": 325.19,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "slasher"
@@ -71,16 +72,17 @@
       "primary_seed": "The Texas Chain Saw Massacre",
       "seed_matches": [
         "The Texas Chain Saw Massacre",
-        "Funny Games",
         "Martyrs",
-        "The Human Centipede (First Sequence)",
+        "Funny Games",
         "The Texas Chainsaw Massacre: The Beginning",
+        "The Human Centipede (First Sequence)",
         "The Texas Chainsaw Massacre",
         "The Hills Have Eyes",
         "Saw",
+        "Hatchet II",
         "Carver"
       ],
-      "recommendation_score": 286.26,
+      "recommendation_score": 301.75,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "gore",
@@ -104,21 +106,21 @@
       ],
       "runtime": 91,
       "vote_average": 6.208,
-      "vote_count": 4128,
+      "vote_count": 4129,
       "imdb_id": "tt3348730",
       "primary_seed": "Saw",
       "seed_matches": [
         "Saw",
         "Hatchet III",
         "Evil Dead Burn",
+        "Hatchet II",
         "Evil Dead",
         "The Texas Chainsaw Massacre",
         "Wolf Creek 2",
-        "Hatchet II",
-        "The Human Centipede (First Sequence)",
-        "Hostel"
+        "Hostel",
+        "The Human Centipede (First Sequence)"
       ],
-      "recommendation_score": 218.95,
+      "recommendation_score": 226.66,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "gore",
@@ -139,21 +141,21 @@
         "Horror"
       ],
       "runtime": 95,
-      "vote_average": 5.896,
+      "vote_average": 5.9,
       "vote_count": 1729,
       "imdb_id": "tt0083972",
-      "primary_seed": "The Texas Chainsaw Massacre: The Beginning",
+      "primary_seed": "Wolf Creek 2",
       "seed_matches": [
-        "The Texas Chainsaw Massacre: The Beginning",
         "Wolf Creek 2",
-        "Victor Crowley",
+        "The Texas Chainsaw Massacre: The Beginning",
         "Texas Chainsaw Massacre",
+        "Victor Crowley",
         "Eden Lake",
         "The Texas Chainsaw Massacre",
-        "The Texas Chain Saw Massacre",
-        "The Hills Have Eyes"
+        "The Hills Have Eyes",
+        "The Texas Chain Saw Massacre"
       ],
-      "recommendation_score": 211.16,
+      "recommendation_score": 215.1,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "slasher",
@@ -162,39 +164,6 @@
       ],
       "imdb_rating": 5.6,
       "imdb_votes": 71031
-    },
-    {
-      "tmdb_id": 19185,
-      "title": "Night of the Living Dead",
-      "original_title": "Night of the Living Dead",
-      "original_language": "en",
-      "primary_release_date": "1990-10-19",
-      "poster_path": "/7WkSCClUvcAq8JNEp4pM4A9hiDU.jpg",
-      "genres": [
-        "Horror"
-      ],
-      "runtime": 88,
-      "vote_average": 6.882,
-      "vote_count": 1051,
-      "imdb_id": "tt0100258",
-      "primary_seed": "The Evil Dead",
-      "seed_matches": [
-        "The Evil Dead",
-        "The Hills Have Eyes",
-        "Evil Dead",
-        "The Texas Chainsaw Massacre",
-        "Terrifier",
-        "Hatchet",
-        "Victor Crowley",
-        "Texas Chainsaw Massacre",
-        "Evil Dead Burn",
-        "The Texas Chain Saw Massacre"
-      ],
-      "recommendation_score": 204.1,
-      "confidence_tier": "high",
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.8,
-      "imdb_votes": 50216
     },
     {
       "tmdb_id": 11357,
@@ -216,21 +185,55 @@
         "The Texas Chainsaw Massacre",
         "The Hills Have Eyes",
         "Texas Chainsaw Massacre",
-        "Hatchet III",
         "Terrifier",
-        "The Texas Chain Saw Massacre",
-        "Victor Crowley",
-        "The Texas Chainsaw Massacre: The Beginning",
+        "Hatchet III",
         "Hatchet II",
+        "The Texas Chain Saw Massacre",
+        "The Texas Chainsaw Massacre: The Beginning",
+        "Victor Crowley",
         "Wolf Creek 2"
       ],
-      "recommendation_score": 207.65,
+      "recommendation_score": 219.58,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "serial killer"
       ],
       "imdb_rating": 5.8,
       "imdb_votes": 66851
+    },
+    {
+      "tmdb_id": 2662,
+      "title": "House of 1000 Corpses",
+      "original_title": "House of 1000 Corpses",
+      "original_language": "en",
+      "primary_release_date": "2003-04-11",
+      "poster_path": "/29c2qgXmSREosLBevOILEuMWzQC.jpg",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 89,
+      "vote_average": 6.207,
+      "vote_count": 1878,
+      "imdb_id": "tt0251736",
+      "primary_seed": "Evil Dead",
+      "seed_matches": [
+        "Evil Dead",
+        "The Texas Chain Saw Massacre",
+        "The Human Centipede (First Sequence)",
+        "The Evil Dead",
+        "Wolf Creek",
+        "The Texas Chainsaw Massacre: The Beginning",
+        "Terrifier",
+        "Evil Dead Burn",
+        "Hostel"
+      ],
+      "recommendation_score": 205.31,
+      "confidence_tier": "high",
+      "taste_keyword_matches": [
+        "psychopath"
+      ],
+      "imdb_rating": 6.0,
+      "imdb_votes": 102374
     },
     {
       "tmdb_id": 543917,
@@ -251,13 +254,13 @@
       "seed_matches": [
         "Funny Games",
         "The Texas Chainsaw Massacre",
-        "The Texas Chain Saw Massacre",
         "The Texas Chainsaw Massacre: The Beginning",
+        "The Texas Chain Saw Massacre",
         "Wolf Creek 2",
         "The Hills Have Eyes",
         "Eden Lake"
       ],
-      "recommendation_score": 206.92,
+      "recommendation_score": 204.42,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "slasher",
@@ -279,8 +282,8 @@
         "Thriller"
       ],
       "runtime": 97,
-      "vote_average": 6.187,
-      "vote_count": 1658,
+      "vote_average": 6.188,
+      "vote_count": 1659,
       "imdb_id": "tt0804555",
       "primary_seed": "The Descent",
       "seed_matches": [
@@ -290,9 +293,10 @@
         "Wolf Creek 2",
         "Hatchet III",
         "The Texas Chainsaw Massacre: The Beginning",
-        "Eden Lake"
+        "Eden Lake",
+        "Hatchet II"
       ],
-      "recommendation_score": 190.37,
+      "recommendation_score": 202.05,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "slasher",
@@ -300,6 +304,39 @@
       ],
       "imdb_rating": 5.5,
       "imdb_votes": 51443
+    },
+    {
+      "tmdb_id": 19185,
+      "title": "Night of the Living Dead",
+      "original_title": "Night of the Living Dead",
+      "original_language": "en",
+      "primary_release_date": "1990-10-19",
+      "poster_path": "/7WkSCClUvcAq8JNEp4pM4A9hiDU.jpg",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 88,
+      "vote_average": 6.9,
+      "vote_count": 1051,
+      "imdb_id": "tt0100258",
+      "primary_seed": "The Evil Dead",
+      "seed_matches": [
+        "The Evil Dead",
+        "The Hills Have Eyes",
+        "Evil Dead",
+        "The Texas Chainsaw Massacre",
+        "Terrifier",
+        "Hatchet",
+        "Victor Crowley",
+        "Texas Chainsaw Massacre",
+        "Evil Dead Burn",
+        "The Texas Chain Saw Massacre"
+      ],
+      "recommendation_score": 198.0,
+      "confidence_tier": "high",
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.8,
+      "imdb_votes": 50216
     },
     {
       "tmdb_id": 628707,
@@ -322,11 +359,11 @@
         "The Hills Have Eyes",
         "Texas Chainsaw Massacre",
         "The Texas Chainsaw Massacre",
+        "Hatchet III",
         "The Texas Chainsaw Massacre: The Beginning",
-        "Wolf Creek 2",
-        "Hatchet III"
+        "Wolf Creek 2"
       ],
-      "recommendation_score": 178.23,
+      "recommendation_score": 164.6,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "gore",
@@ -335,6 +372,107 @@
       ],
       "imdb_rating": 5.0,
       "imdb_votes": 5315
+    },
+    {
+      "tmdb_id": 11281,
+      "title": "Halloween II",
+      "original_title": "Halloween II",
+      "original_language": "en",
+      "primary_release_date": "1981-10-30",
+      "poster_path": "/3nX5HHGgOKaVMxXwMLT9DHO1Ne6.jpg",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime": 92,
+      "vote_average": 6.595,
+      "vote_count": 2389,
+      "imdb_id": "tt0082495",
+      "primary_seed": "The Texas Chainsaw Massacre",
+      "seed_matches": [
+        "The Texas Chainsaw Massacre",
+        "Texas Chainsaw Massacre",
+        "Wolf Creek 2",
+        "The Hills Have Eyes",
+        "Hatchet III",
+        "Terrifier",
+        "Victor Crowley"
+      ],
+      "recommendation_score": 145.71,
+      "confidence_tier": "high",
+      "taste_keyword_matches": [
+        "serial killer"
+      ],
+      "imdb_rating": 6.5,
+      "imdb_votes": 116090
+    },
+    {
+      "tmdb_id": 6466,
+      "title": "Freddy vs. Jason",
+      "original_title": "Freddy vs. Jason",
+      "original_language": "en",
+      "primary_release_date": "2003-08-15",
+      "poster_path": "/ffoBCQ7y63Tvo48HsJqr1XOiqiV.jpg",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 97,
+      "vote_average": 6.1,
+      "vote_count": 3030,
+      "imdb_id": "tt0329101",
+      "primary_seed": "Texas Chainsaw Massacre",
+      "seed_matches": [
+        "Texas Chainsaw Massacre",
+        "The Hills Have Eyes",
+        "The Texas Chainsaw Massacre: The Beginning",
+        "The Texas Chainsaw Massacre",
+        "Terrifier",
+        "The Texas Chain Saw Massacre",
+        "Victor Crowley"
+      ],
+      "recommendation_score": 150.49,
+      "confidence_tier": "high",
+      "taste_keyword_matches": [
+        "slasher",
+        "serial killer",
+        "psychopath"
+      ],
+      "imdb_rating": 5.8,
+      "imdb_votes": 139488
+    },
+    {
+      "tmdb_id": 1426297,
+      "title": "Play Dead",
+      "original_title": "Play Dead",
+      "original_language": "en",
+      "primary_release_date": "2025-03-29",
+      "poster_path": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+      "genres": [
+        "Horror"
+      ],
+      "runtime": 72,
+      "vote_average": 6.302,
+      "vote_count": 101,
+      "imdb_id": "tt34793095",
+      "primary_seed": "The Descent",
+      "seed_matches": [
+        "The Descent",
+        "Hostel",
+        "The Evil Dead",
+        "The Human Centipede (First Sequence)",
+        "Carver",
+        "Evil Dead Burn",
+        "Wolf Creek",
+        "The Texas Chainsaw Massacre"
+      ],
+      "recommendation_score": 157.49,
+      "confidence_tier": "high",
+      "taste_keyword_matches": [
+        "survival",
+        "serial killer"
+      ],
+      "imdb_rating": 3.8,
+      "imdb_votes": 541
     },
     {
       "tmdb_id": 214,
@@ -350,7 +488,7 @@
       ],
       "runtime": 108,
       "vote_average": 6.418,
-      "vote_count": 5181,
+      "vote_count": 5182,
       "imdb_id": "tt0489270",
       "primary_seed": "Saw",
       "seed_matches": [
@@ -359,7 +497,7 @@
         "The Human Centipede (First Sequence)",
         "Wolf Creek 2"
       ],
-      "recommendation_score": 156.22,
+      "recommendation_score": 152.08,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "gore",
@@ -369,73 +507,6 @@
       ],
       "imdb_rating": 6.2,
       "imdb_votes": 232226
-    },
-    {
-      "tmdb_id": 1426297,
-      "title": "Play Dead",
-      "original_title": "Play Dead",
-      "original_language": "en",
-      "primary_release_date": "2025-03-29",
-      "poster_path": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
-      "genres": [
-        "Horror"
-      ],
-      "runtime": 72,
-      "vote_average": 6.275,
-      "vote_count": 100,
-      "imdb_id": "tt34793095",
-      "primary_seed": "The Descent",
-      "seed_matches": [
-        "The Descent",
-        "Hostel",
-        "The Human Centipede (First Sequence)",
-        "The Evil Dead",
-        "Carver",
-        "Evil Dead Burn",
-        "Wolf Creek"
-      ],
-      "recommendation_score": 156.49,
-      "confidence_tier": "high",
-      "taste_keyword_matches": [
-        "survival",
-        "serial killer"
-      ],
-      "imdb_rating": 3.8,
-      "imdb_votes": 541
-    },
-    {
-      "tmdb_id": 6466,
-      "title": "Freddy vs. Jason",
-      "original_title": "Freddy vs. Jason",
-      "original_language": "en",
-      "primary_release_date": "2003-08-15",
-      "poster_path": "/ffoBCQ7y63Tvo48HsJqr1XOiqiV.jpg",
-      "genres": [
-        "Horror"
-      ],
-      "runtime": 97,
-      "vote_average": 6.119,
-      "vote_count": 3030,
-      "imdb_id": "tt0329101",
-      "primary_seed": "Texas Chainsaw Massacre",
-      "seed_matches": [
-        "Texas Chainsaw Massacre",
-        "The Texas Chainsaw Massacre",
-        "The Hills Have Eyes",
-        "The Texas Chainsaw Massacre: The Beginning",
-        "Terrifier",
-        "The Texas Chain Saw Massacre",
-        "Victor Crowley"
-      ],
-      "recommendation_score": 150.35,
-      "confidence_tier": "high",
-      "taste_keyword_matches": [
-        "slasher",
-        "serial killer",
-        "psychopath"
-      ],
-      "imdb_rating": 5.8,
-      "imdb_votes": 139488
     },
     {
       "tmdb_id": 9003,
@@ -458,11 +529,11 @@
         "The Descent",
         "Hereditary",
         "The Evil Dead",
-        "Evil Dead",
         "Martyrs",
+        "Evil Dead",
         "The Human Centipede (First Sequence)"
       ],
-      "recommendation_score": 145.35,
+      "recommendation_score": 145.66,
       "confidence_tier": "high",
       "taste_keyword_matches": [
         "gore",
@@ -472,386 +543,722 @@
       "imdb_votes": 159347
     },
     {
-      "tmdb_id": 601844,
-      "title": "Becky",
-      "original_title": "Becky",
+      "tmdb_id": 977262,
+      "title": "Ezra",
+      "original_title": "Ezra",
       "original_language": "en",
-      "primary_release_date": "2020-07-23",
-      "poster_path": "/9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg",
+      "primary_release_date": "2024-05-30",
+      "poster_path": "/uXSajviZLZhYUSNL41y1PJ9RisB.jpg",
       "genres": [
-        "Thriller",
-        "Horror",
-        "Action"
-      ],
-      "runtime": 93,
-      "vote_average": 6.3,
-      "vote_count": 794,
-      "imdb_id": "tt10314450",
-      "primary_seed": "Carver",
-      "seed_matches": [
-        "Carver",
-        "Eden Lake",
-        "Green Room",
-        "Funny Games",
-        "Hatchet III"
-      ],
-      "recommendation_score": 148.31,
-      "confidence_tier": "high",
-      "taste_keyword_matches": [
-        "gore",
-        "home invasion",
-        "torture"
-      ],
-      "imdb_rating": 6.1,
-      "imdb_votes": 32959
-    },
-    {
-      "tmdb_id": 701387,
-      "title": "Bugonia",
-      "original_title": "Bugonia",
-      "original_language": "en",
-      "primary_release_date": "2025-10-23",
-      "poster_path": "/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
-      "genres": [
-        "Science Fiction",
-        "Thriller",
-        "Comedy"
-      ],
-      "runtime": 119,
-      "vote_average": 7.296,
-      "vote_count": 2678,
-      "imdb_id": "tt12300742",
-      "primary_seed": "This Is the End",
-      "seed_matches": [
-        "This Is the End",
-        "Don't Look Up",
-        "District 9",
-        "The Dictator"
-      ],
-      "recommendation_score": 129.91,
-      "confidence_tier": "high",
-      "taste_keyword_matches": [
-        "dark comedy",
-        "satire",
-        "absurd"
-      ],
-      "imdb_rating": 7.4,
-      "imdb_votes": 237309
-    },
-    {
-      "tmdb_id": 13250,
-      "title": "Butterfly on a Wheel",
-      "original_title": "Butterfly on a Wheel",
-      "original_language": "en",
-      "primary_release_date": "2007-07-27",
-      "poster_path": "/qcjjYcMaaSKD2C8xn0hy6o6yj2L.jpg",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 95,
-      "vote_average": 6.5,
-      "vote_count": 603,
-      "imdb_id": "tt0489664",
-      "primary_seed": "The Coffee Table",
-      "seed_matches": [
-        "The Coffee Table"
-      ],
-      "recommendation_score": 25.65,
-      "confidence_tier": "adventurous",
-      "taste_keyword_matches": [
-        "revenge"
-      ],
-      "imdb_rating": 6.6,
-      "imdb_votes": 35478
-    },
-    {
-      "tmdb_id": 846956,
-      "title": "Rogue Agent",
-      "original_title": "Rogue Agent",
-      "original_language": "en",
-      "primary_release_date": "2022-08-12",
-      "poster_path": "/gMtIlf5hq9RwiUtq8dFdrX8aRGK.jpg",
-      "genres": [
-        "Thriller",
+        "Comedy",
         "Drama"
       ],
-      "runtime": 115,
-      "vote_average": 6.271,
-      "vote_count": 293,
-      "imdb_id": "tt9731386",
-      "primary_seed": "Whiplash",
+      "runtime": 100,
+      "vote_average": 6.816,
+      "vote_count": 136,
+      "imdb_id": "tt20315818",
+      "primary_seed": "Little Miss Sunshine",
       "seed_matches": [
-        "Whiplash"
+        "Little Miss Sunshine"
       ],
-      "recommendation_score": 25.5,
+      "recommendation_score": 25.2,
       "confidence_tier": "adventurous",
       "taste_keyword_matches": [],
       "imdb_rating": 6.5,
-      "imdb_votes": 17295
+      "imdb_votes": 6220
     },
     {
-      "tmdb_id": 26178,
-      "title": "Razorback",
-      "original_title": "Razorback",
+      "tmdb_id": 7553,
+      "title": "Waiting...",
+      "original_title": "Waiting...",
       "original_language": "en",
-      "primary_release_date": "1984-04-19",
-      "poster_path": "/227exUUzUWkCYOVoPxap5RaVmTM.jpg",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": 95,
-      "vote_average": 5.919,
-      "vote_count": 228,
-      "imdb_id": "tt0087981",
-      "primary_seed": "Wolf Creek",
-      "seed_matches": [
-        "Wolf Creek"
-      ],
-      "recommendation_score": 25.5,
-      "confidence_tier": "adventurous",
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.0,
-      "imdb_votes": 9059
-    },
-    {
-      "tmdb_id": 435615,
-      "title": "Possessor",
-      "original_title": "Possessor",
-      "original_language": "en",
-      "primary_release_date": "2020-10-02",
-      "poster_path": "/xC9GZeJZ3NagdkGg9nLQx0aPG6J.jpg",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "runtime": 103,
-      "vote_average": 6.361,
-      "vote_count": 1147,
-      "imdb_id": "tt5918982",
-      "primary_seed": "The Texas Chainsaw Massacre: The Beginning",
-      "seed_matches": [
-        "The Texas Chainsaw Massacre: The Beginning"
-      ],
-      "recommendation_score": 24.91,
-      "confidence_tier": "adventurous",
-      "taste_keyword_matches": [
-        "gore",
-        "body horror"
-      ],
-      "imdb_rating": 6.5,
-      "imdb_votes": 55823
-    },
-    {
-      "tmdb_id": 1290418,
-      "title": "The Cycle",
-      "original_title": "The Cycle",
-      "original_language": "en",
-      "primary_release_date": "2026-09-24",
-      "poster_path": "/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Mystery"
-      ],
-      "runtime": 111,
-      "vote_average": 6.784,
-      "vote_count": 190,
-      "imdb_id": "tt32358390",
-      "primary_seed": "Hatchet II",
-      "seed_matches": [
-        "Hatchet II"
-      ],
-      "recommendation_score": 24.15,
-      "confidence_tier": "adventurous",
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.3,
-      "imdb_votes": 11417
-    },
-    {
-      "tmdb_id": 400090,
-      "title": "The Nightingale",
-      "original_title": "The Nightingale",
-      "original_language": "en",
-      "primary_release_date": "2018-09-23",
-      "poster_path": "/wEzqFiatOJSbGBu6pb8z5sQuZt1.jpg",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Western"
-      ],
-      "runtime": 136,
-      "vote_average": 7.044,
-      "vote_count": 718,
-      "imdb_id": "tt4068576",
-      "primary_seed": "Bone Tomahawk",
-      "seed_matches": [
-        "Bone Tomahawk"
-      ],
-      "recommendation_score": 24.19,
-      "confidence_tier": "adventurous",
-      "taste_keyword_matches": [
-        "revenge"
-      ],
-      "imdb_rating": 7.3,
-      "imdb_votes": 41851
-    },
-    {
-      "tmdb_id": 2655,
-      "title": "What Lies Beneath",
-      "original_title": "What Lies Beneath",
-      "original_language": "en",
-      "primary_release_date": "2000-07-21",
-      "poster_path": "/1KqWWhMa4At7hY8uSd0aPbuI7jr.jpg",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "runtime": 130,
-      "vote_average": 6.439,
-      "vote_count": 2140,
-      "imdb_id": "tt0161081",
-      "primary_seed": "The Coffee Table",
-      "seed_matches": [
-        "The Coffee Table"
-      ],
-      "recommendation_score": 24.75,
-      "confidence_tier": "adventurous",
-      "taste_keyword_matches": [
-        "absurd"
-      ],
-      "imdb_rating": 6.6,
-      "imdb_votes": 148117
-    },
-    {
-      "tmdb_id": 301502,
-      "title": "Blonde",
-      "original_title": "Blonde",
-      "original_language": "en",
-      "primary_release_date": "2022-09-16",
-      "poster_path": "/mEeHqtnWOR44vLCutEFku2WK6ou.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 167,
-      "vote_average": 5.873,
-      "vote_count": 1607,
-      "imdb_id": "tt1655389",
-      "primary_seed": "Requiem for a Dream",
-      "seed_matches": [
-        "Requiem for a Dream"
-      ],
-      "recommendation_score": 13.75,
-      "confidence_tier": "wildcard",
-      "taste_keyword_matches": [],
-      "imdb_rating": 5.4,
-      "imdb_votes": 79959
-    },
-    {
-      "tmdb_id": 121879,
-      "title": "A Late Quartet",
-      "original_title": "A Late Quartet",
-      "original_language": "en",
-      "primary_release_date": "2012-11-02",
-      "poster_path": "/yuoVwE4CFDDqdQyHj3Ur8A6ViOT.jpg",
-      "genres": [
-        "Music",
-        "Drama"
-      ],
-      "runtime": 106,
-      "vote_average": 6.677,
-      "vote_count": 266,
-      "imdb_id": "tt1226240",
-      "primary_seed": "Whiplash",
-      "seed_matches": [
-        "Whiplash"
-      ],
-      "recommendation_score": 13.5,
-      "confidence_tier": "wildcard",
-      "taste_keyword_matches": [],
-      "imdb_rating": 7.1,
-      "imdb_votes": 16099
-    },
-    {
-      "tmdb_id": 595813,
-      "title": "Barb & Star Go to Vista Del Mar",
-      "original_title": "Barb & Star Go to Vista Del Mar",
-      "original_language": "en",
-      "primary_release_date": "2021-03-29",
-      "poster_path": "/m0kQFuMSe6ImokuyG9xfRPtWLQ4.jpg",
+      "primary_release_date": "2005-10-07",
+      "poster_path": "/h3NJDiaaliUH35ApXPu8PFKZwWz.jpg",
       "genres": [
         "Comedy"
       ],
-      "runtime": 107,
-      "vote_average": 6.044,
-      "vote_count": 293,
-      "imdb_id": "tt3797512",
+      "runtime": 94,
+      "vote_average": 6.205,
+      "vote_count": 1054,
+      "imdb_id": "tt0348333",
       "primary_seed": "Office Space",
       "seed_matches": [
         "Office Space"
       ],
-      "recommendation_score": 13.75,
+      "recommendation_score": 25.0,
+      "confidence_tier": "adventurous",
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.7,
+      "imdb_votes": 114820
+    },
+    {
+      "tmdb_id": 13335,
+      "title": "Harold & Kumar Escape from Guantanamo Bay",
+      "original_title": "Harold & Kumar Escape from Guantanamo Bay",
+      "original_language": "en",
+      "primary_release_date": "2008-04-25",
+      "poster_path": "/gmXKlm8c8O7JEISYP4WiWq2x3We.jpg",
+      "genres": [
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": 101,
+      "vote_average": 6.327,
+      "vote_count": 1724,
+      "imdb_id": "tt0481536",
+      "primary_seed": "Tropic Thunder",
+      "seed_matches": [
+        "Tropic Thunder"
+      ],
+      "recommendation_score": 25.54,
+      "confidence_tier": "adventurous",
+      "taste_keyword_matches": [
+        "stoner"
+      ],
+      "imdb_rating": 6.5,
+      "imdb_votes": 147232
+    },
+    {
+      "tmdb_id": 606443,
+      "title": "The Swerve",
+      "original_title": "The Swerve",
+      "original_language": "en",
+      "primary_release_date": "2018-11-05",
+      "poster_path": "/m2ijShIEmS5Vn55VWrmi0OhBmBy.jpg",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Horror"
+      ],
+      "runtime": 96,
+      "vote_average": 6.6,
+      "vote_count": 40,
+      "imdb_id": "tt7090638",
+      "primary_seed": "Midsommar",
+      "seed_matches": [
+        "Midsommar"
+      ],
+      "recommendation_score": 24.3,
+      "confidence_tier": "adventurous",
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.5,
+      "imdb_votes": 2338
+    },
+    {
+      "tmdb_id": 1576,
+      "title": "Resident Evil",
+      "original_title": "Resident Evil",
+      "original_language": "en",
+      "primary_release_date": "2002-03-15",
+      "poster_path": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg",
+      "genres": [
+        "Horror",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime": 100,
+      "vote_average": 6.686,
+      "vote_count": 7385,
+      "imdb_id": "tt0120804",
+      "primary_seed": "District 9",
+      "seed_matches": [
+        "District 9"
+      ],
+      "recommendation_score": 25.2,
+      "confidence_tier": "adventurous",
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.6,
+      "imdb_votes": 323180
+    },
+    {
+      "tmdb_id": 683556,
+      "title": "We Go In at Dawn",
+      "original_title": "We Go In at Dawn",
+      "original_language": "en",
+      "primary_release_date": "2020-03-16",
+      "poster_path": "/nQqLA58PeF0ofPzq36lNUFRSzCa.jpg",
+      "genres": [
+        "History",
+        "War",
+        "Thriller"
+      ],
+      "runtime": 86,
+      "vote_average": 5.9,
+      "vote_count": 51,
+      "imdb_id": "tt7622584",
+      "primary_seed": "Men Behind the Sun",
+      "seed_matches": [
+        "Men Behind the Sun"
+      ],
+      "recommendation_score": 25.3,
+      "confidence_tier": "adventurous",
+      "taste_keyword_matches": [],
+      "imdb_rating": 3.6,
+      "imdb_votes": 473
+    },
+    {
+      "tmdb_id": 876825,
+      "title": "I Love My Dad",
+      "original_title": "I Love My Dad",
+      "original_language": "en",
+      "primary_release_date": "2022-08-05",
+      "poster_path": "/fTP28OF0SlRRyng0QX3ekzCPFgW.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 95,
+      "vote_average": 5.935,
+      "vote_count": 54,
+      "imdb_id": "tt14935966",
+      "primary_seed": "Step Brothers",
+      "seed_matches": [
+        "Step Brothers"
+      ],
+      "recommendation_score": 25.5,
+      "confidence_tier": "adventurous",
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.3,
+      "imdb_votes": 3819
+    },
+    {
+      "tmdb_id": 1636891,
+      "title": "Mexicali",
+      "original_title": "Mexicali",
+      "original_language": "en",
+      "primary_release_date": "2026-03-13",
+      "poster_path": "/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "runtime": 99,
+      "vote_average": 7.7,
+      "vote_count": 84,
+      "imdb_id": "tt36363971",
+      "primary_seed": "First Blood",
+      "seed_matches": [
+        "First Blood"
+      ],
+      "recommendation_score": 13.8,
       "confidence_tier": "wildcard",
       "taste_keyword_matches": [],
-      "imdb_rating": 6.4,
-      "imdb_votes": 22489
+      "imdb_rating": 5.5,
+      "imdb_votes": 759
+    },
+    {
+      "tmdb_id": 56669,
+      "title": "Hider in the House",
+      "original_title": "Hider in the House",
+      "original_language": "en",
+      "primary_release_date": "1989-05-13",
+      "poster_path": "/gHQCFroGpj3Tj4PIU5qFu3ZnVVu.jpg",
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": 108,
+      "vote_average": 6.292,
+      "vote_count": 65,
+      "imdb_id": "tt0097503",
+      "primary_seed": "Funny Games",
+      "seed_matches": [
+        "Funny Games"
+      ],
+      "recommendation_score": 13.5,
+      "confidence_tier": "wildcard",
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.0,
+      "imdb_votes": 2434
+    },
+    {
+      "tmdb_id": 877817,
+      "title": "Wolfs",
+      "original_title": "Wolfs",
+      "original_language": "en",
+      "primary_release_date": "2024-09-20",
+      "poster_path": "/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg",
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "runtime": 108,
+      "vote_average": 6.539,
+      "vote_count": 1682,
+      "imdb_id": "tt14257582",
+      "primary_seed": "Superbad",
+      "seed_matches": [
+        "Superbad"
+      ],
+      "recommendation_score": 12.77,
+      "confidence_tier": "wildcard",
+      "taste_keyword_matches": [
+        "dark comedy"
+      ],
+      "imdb_rating": 6.5,
+      "imdb_votes": 110534
     }
   ],
   "mandys_picks": [
     {
-      "tmdb_id": 111969,
-      "title": "Stuck in Love",
-      "original_title": "Stuck in Love",
+      "tmdb_id": 10362,
+      "title": "Two Lovers",
+      "original_title": "Two Lovers",
       "original_language": "en",
-      "primary_release_date": "2013-06-14",
-      "poster_path": "/byic4VFVrpPyjDWK54CcsxYWW85.jpg",
+      "primary_release_date": "2008-11-19",
+      "poster_path": "/hdLO92ybJsReYOggh4q5NSDQuhr.jpg",
       "genres": [
         "Drama",
-        "Comedy",
         "Romance"
       ],
-      "runtime": 97,
-      "vote_average": 7.364,
-      "vote_count": 2075,
-      "imdb_id": "tt2205697",
+      "runtime": 110,
+      "vote_average": 6.864,
+      "vote_count": 982,
+      "imdb_id": "tt1103275",
       "primary_seed": "Bridget Jones's Diary",
       "seed_matches": [
         "Bridget Jones's Diary"
+      ],
+      "recommendation_score": 22.8,
+      "taste_keyword_matches": [],
+      "imdb_rating": 7.0,
+      "imdb_votes": 46759
+    },
+    {
+      "tmdb_id": 38093,
+      "title": "Just Wright",
+      "original_title": "Just Wright",
+      "original_language": "en",
+      "primary_release_date": "2010-05-14",
+      "poster_path": "/qx1SumoTQYtB9VyxQ7irlfE2e7L.jpg",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "runtime": 101,
+      "vote_average": 6.5,
+      "vote_count": 477,
+      "imdb_id": "tt1407061",
+      "primary_seed": "How to Lose a Guy in 10 Days",
+      "seed_matches": [
+        "How to Lose a Guy in 10 Days"
+      ],
+      "recommendation_score": 19.2,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.0,
+      "imdb_votes": 16980
+    },
+    {
+      "tmdb_id": 41479,
+      "title": "The Joneses",
+      "original_title": "The Joneses",
+      "original_language": "en",
+      "primary_release_date": "2010-04-16",
+      "poster_path": "/5YINGouZK9pmPdMPAHv158eQf3o.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 96,
+      "vote_average": 6.216,
+      "vote_count": 680,
+      "imdb_id": "tt1285309",
+      "primary_seed": "Parasite",
+      "seed_matches": [
+        "Parasite"
+      ],
+      "recommendation_score": 25.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.4,
+      "imdb_votes": 43229
+    },
+    {
+      "tmdb_id": 503417,
+      "title": "She Came to Me",
+      "original_title": "She Came to Me",
+      "original_language": "en",
+      "primary_release_date": "2023-10-06",
+      "poster_path": "/2lG18RqCK8qTk7R5jA1L7ZRMWXu.jpg",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 102,
+      "vote_average": 6.022,
+      "vote_count": 202,
+      "imdb_id": "tt6689014",
+      "primary_seed": "Bridget Jones's Diary",
+      "seed_matches": [
+        "Bridget Jones's Diary"
+      ],
+      "recommendation_score": 6.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.0,
+      "imdb_votes": 10557
+    },
+    {
+      "tmdb_id": 22832,
+      "title": "Ninja Assassin",
+      "original_title": "Ninja Assassin",
+      "original_language": "en",
+      "primary_release_date": "2009-09-29",
+      "poster_path": "/ipJ4mgqse6uoTRsDyU3TXmva1rt.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime": 99,
+      "vote_average": 6.812,
+      "vote_count": 1952,
+      "imdb_id": "tt1186367",
+      "primary_seed": "Kill Bill: Vol. 1",
+      "seed_matches": [
+        "Kill Bill: Vol. 1"
+      ],
+      "recommendation_score": 23.1,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.3,
+      "imdb_votes": 80857
+    },
+    {
+      "tmdb_id": 779782,
+      "title": "The School for Good and Evil",
+      "original_title": "The School for Good and Evil",
+      "original_language": "en",
+      "primary_release_date": "2022-10-19",
+      "poster_path": "/6oZeEu1GDILdwezmZ5e2xWISf1C.jpg",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": 149,
+      "vote_average": 7.014,
+      "vote_count": 1453,
+      "imdb_id": "tt2935622",
+      "primary_seed": "Mean Girls",
+      "seed_matches": [
+        "Mean Girls"
+      ],
+      "recommendation_score": 21.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 5.9,
+      "imdb_votes": 43227
+    },
+    {
+      "tmdb_id": 912908,
+      "title": "Strays",
+      "original_title": "Strays",
+      "original_language": "en",
+      "primary_release_date": "2023-08-17",
+      "poster_path": "/n1hqbSCtyBAxaXEl1Dj3ipXJAJG.jpg",
+      "genres": [
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": 93,
+      "vote_average": 7.158,
+      "vote_count": 1073,
+      "imdb_id": "tt15153532",
+      "primary_seed": "Step Brothers",
+      "seed_matches": [
+        "Step Brothers"
+      ],
+      "recommendation_score": 16.2,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.3,
+      "imdb_votes": 38861
+    },
+    {
+      "tmdb_id": 59961,
+      "title": "Safe House",
+      "original_title": "Safe House",
+      "original_language": "en",
+      "primary_release_date": "2012-02-08",
+      "poster_path": "/7SYBPjv5ywF6cI4BSFFtlDyChT2.jpg",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 115,
+      "vote_average": 6.497,
+      "vote_count": 4108,
+      "imdb_id": "tt1599348",
+      "primary_seed": "The Interview",
+      "seed_matches": [
+        "The Interview"
       ],
       "recommendation_score": 20.4,
       "taste_keyword_matches": [],
-      "imdb_rating": 7.2,
-      "imdb_votes": 96579
+      "imdb_rating": 6.7,
+      "imdb_votes": 252158
     },
     {
-      "tmdb_id": 994108,
-      "title": "All of Us Strangers",
-      "original_title": "All of Us Strangers",
+      "tmdb_id": 806643,
+      "title": "This Little Love of Mine",
+      "original_title": "This Little Love of Mine",
       "original_language": "en",
-      "primary_release_date": "2023-12-22",
-      "poster_path": "/aviJMFZSnnCAsCVyJGaPNx4Ef3i.jpg",
+      "primary_release_date": "2021-04-22",
+      "poster_path": "/p8i1MN7DiqHWVGLluRUaPqEOyhb.jpg",
       "genres": [
         "Romance",
-        "Drama",
-        "Fantasy"
+        "Comedy"
       ],
-      "runtime": 105,
-      "vote_average": 7.384,
-      "vote_count": 1143,
-      "imdb_id": "tt21192142",
-      "primary_seed": "Bridget Jones's Diary",
+      "runtime": 91,
+      "vote_average": 6.068,
+      "vote_count": 148,
+      "imdb_id": "tt12546872",
+      "primary_seed": "50 First Dates",
       "seed_matches": [
-        "Bridget Jones's Diary"
+        "50 First Dates"
       ],
-      "recommendation_score": 26.4,
+      "recommendation_score": 4.8,
       "taste_keyword_matches": [],
-      "imdb_rating": 7.6,
-      "imdb_votes": 82408
+      "imdb_rating": 5.5,
+      "imdb_votes": 3516
+    },
+    {
+      "tmdb_id": 262500,
+      "title": "Insurgent",
+      "original_title": "Insurgent",
+      "original_language": "en",
+      "primary_release_date": "2015-03-18",
+      "poster_path": "/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "runtime": 119,
+      "vote_average": 6.359,
+      "vote_count": 10721,
+      "imdb_id": "tt2908446",
+      "primary_seed": "The Hunger Games",
+      "seed_matches": [
+        "The Hunger Games"
+      ],
+      "recommendation_score": 16.15,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.2,
+      "imdb_votes": 276081
+    },
+    {
+      "tmdb_id": 75612,
+      "title": "Oblivion",
+      "original_title": "Oblivion",
+      "original_language": "en",
+      "primary_release_date": "2013-04-10",
+      "poster_path": "/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure",
+        "Mystery"
+      ],
+      "runtime": 124,
+      "vote_average": 6.702,
+      "vote_count": 12082,
+      "imdb_id": "tt1483013",
+      "primary_seed": "Interstellar",
+      "seed_matches": [
+        "Interstellar"
+      ],
+      "recommendation_score": 13.65,
+      "taste_keyword_matches": [],
+      "imdb_rating": 7.0,
+      "imdb_votes": 594622
+    },
+    {
+      "tmdb_id": 419704,
+      "title": "Ad Astra",
+      "original_title": "Ad Astra",
+      "original_language": "en",
+      "primary_release_date": "2019-09-17",
+      "poster_path": "/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg",
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "runtime": 123,
+      "vote_average": 6.148,
+      "vote_count": 7592,
+      "imdb_id": "tt2935510",
+      "primary_seed": "Interstellar",
+      "seed_matches": [
+        "Interstellar"
+      ],
+      "recommendation_score": 6.3,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.5,
+      "imdb_votes": 287409
+    },
+    {
+      "tmdb_id": 22970,
+      "title": "The Cabin in the Woods",
+      "original_title": "The Cabin in the Woods",
+      "original_language": "en",
+      "primary_release_date": "2012-04-12",
+      "poster_path": "/zZZe5wn0udlhMtdlDjN4NB72R6e.jpg",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": 95,
+      "vote_average": 6.67,
+      "vote_count": 9015,
+      "imdb_id": "tt1259521",
+      "primary_seed": "Sinister",
+      "seed_matches": [
+        "Sinister"
+      ],
+      "recommendation_score": 9.9,
+      "taste_keyword_matches": [],
+      "imdb_rating": 7.0,
+      "imdb_votes": 500422
+    },
+    {
+      "tmdb_id": 168530,
+      "title": "Ride Along",
+      "original_title": "Ride Along",
+      "original_language": "en",
+      "primary_release_date": "2014-01-07",
+      "poster_path": "/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "runtime": 99,
+      "vote_average": 6.266,
+      "vote_count": 2544,
+      "imdb_id": "tt1408253",
+      "primary_seed": "The Other Guys",
+      "seed_matches": [
+        "The Other Guys"
+      ],
+      "recommendation_score": 29.9,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.2,
+      "imdb_votes": 131118
+    },
+    {
+      "tmdb_id": 64807,
+      "title": "Grudge Match",
+      "original_title": "Grudge Match",
+      "original_language": "en",
+      "primary_release_date": "2013-12-25",
+      "poster_path": "/jTq9jYTKKo6EhQPso4xTMpPYYXW.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": 113,
+      "vote_average": 6.111,
+      "vote_count": 1425,
+      "imdb_id": "tt1661382",
+      "primary_seed": "Talladega Nights: The Ballad of Ricky Bobby",
+      "seed_matches": [
+        "Talladega Nights: The Ballad of Ricky Bobby"
+      ],
+      "recommendation_score": 20.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.4,
+      "imdb_votes": 65792
+    },
+    {
+      "tmdb_id": 64689,
+      "title": "Killing Them Softly",
+      "original_title": "Killing Them Softly",
+      "original_language": "en",
+      "primary_release_date": "2012-07-30",
+      "poster_path": "/heaz45kpFa4Oa7iLis0OBas68ls.jpg",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "runtime": 97,
+      "vote_average": 6.034,
+      "vote_count": 2556,
+      "imdb_id": "tt1764234",
+      "primary_seed": "Molly's Game",
+      "seed_matches": [
+        "Molly's Game"
+      ],
+      "recommendation_score": 16.15,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.2,
+      "imdb_votes": 162509
+    },
+    {
+      "tmdb_id": 557950,
+      "title": "Mainstream",
+      "original_title": "Mainstream",
+      "original_language": "en",
+      "primary_release_date": "2021-05-07",
+      "poster_path": "/9vTf02WXyldeKN4kfwZRwwI4XbG.jpg",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 95,
+      "vote_average": 6.3,
+      "vote_count": 392,
+      "imdb_id": "tt9224288",
+      "primary_seed": "Triangle of Sadness",
+      "seed_matches": [
+        "Triangle of Sadness"
+      ],
+      "recommendation_score": 20.4,
+      "taste_keyword_matches": [],
+      "imdb_rating": 5.1,
+      "imdb_votes": 6774
+    },
+    {
+      "tmdb_id": 474764,
+      "title": "The Lodge",
+      "original_title": "The Lodge",
+      "original_language": "en",
+      "primary_release_date": "2020-01-16",
+      "poster_path": "/yake2myhbW7c6dKbmwYDy1i40bm.jpg",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "runtime": 108,
+      "vote_average": 6.096,
+      "vote_count": 1520,
+      "imdb_id": "tt7347846",
+      "primary_seed": "Midsommar",
+      "seed_matches": [
+        "Midsommar"
+      ],
+      "recommendation_score": 27.3,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.0,
+      "imdb_votes": 66743
+    },
+    {
+      "tmdb_id": 9397,
+      "title": "Evolution",
+      "original_title": "Evolution",
+      "original_language": "en",
+      "primary_release_date": "2001-06-08",
+      "poster_path": "/dwIrP544LxJtXToLpzkEa08pIMm.jpg",
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Action"
+      ],
+      "runtime": 102,
+      "vote_average": 6.128,
+      "vote_count": 2646,
+      "imdb_id": "tt0251075",
+      "primary_seed": "Dumb and Dumber",
+      "seed_matches": [
+        "Dumb and Dumber"
+      ],
+      "recommendation_score": 14.95,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.1,
+      "imdb_votes": 143792
     },
     {
       "tmdb_id": 523773,
@@ -873,521 +1280,184 @@
         "How to Lose a Guy in 10 Days",
         "Because I Said So"
       ],
-      "recommendation_score": 25.2,
+      "recommendation_score": 24.0,
       "taste_keyword_matches": [],
       "imdb_rating": 5.7,
       "imdb_votes": 20325
     },
     {
-      "tmdb_id": 157350,
-      "title": "Divergent",
-      "original_title": "Divergent",
+      "tmdb_id": 303991,
+      "title": "Demolition",
+      "original_title": "Demolition",
       "original_language": "en",
-      "primary_release_date": "2014-03-14",
-      "poster_path": "/aNh4Q3iuPKDMPi2SL7GgOpiLukX.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "runtime": 140,
-      "vote_average": 6.895,
-      "vote_count": 13932,
-      "imdb_id": "tt1840309",
-      "primary_seed": "The Hunger Games",
-      "seed_matches": [
-        "The Hunger Games",
-        "Interstellar"
-      ],
-      "recommendation_score": 19.7,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.6,
-      "imdb_votes": 526093
-    },
-    {
-      "tmdb_id": 14637,
-      "title": "Nothing but the Truth",
-      "original_title": "Nothing but the Truth",
-      "original_language": "en",
-      "primary_release_date": "2008-12-19",
-      "poster_path": "/ueJXKG3PFoDPEhcKtIjP52fCRQ5.jpg",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime": 108,
-      "vote_average": 6.934,
-      "vote_count": 597,
-      "imdb_id": "tt1073241",
-      "primary_seed": "The Life of David Gale",
-      "seed_matches": [
-        "The Life of David Gale"
-      ],
-      "recommendation_score": 18.0,
-      "taste_keyword_matches": [],
-      "imdb_rating": 7.1,
-      "imdb_votes": 42230
-    },
-    {
-      "tmdb_id": 601666,
-      "title": "I Care a Lot",
-      "original_title": "I Care a Lot",
-      "original_language": "en",
-      "primary_release_date": "2021-02-19",
-      "poster_path": "/gKnhEsjNefpKnUdAkn7INzIFLSu.jpg",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama",
-        "Comedy"
-      ],
-      "runtime": 119,
-      "vote_average": 6.575,
-      "vote_count": 3143,
-      "imdb_id": "tt9893250",
-      "primary_seed": "Parasite",
-      "seed_matches": [
-        "Parasite"
-      ],
-      "recommendation_score": 23.75,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.4,
-      "imdb_votes": 161678
-    },
-    {
-      "tmdb_id": 891621,
-      "title": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "original_language": "en",
-      "primary_release_date": "2026-10-30",
-      "poster_path": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime": 117,
-      "vote_average": 7.911,
-      "vote_count": 376,
-      "imdb_id": "tt15799564",
-      "primary_seed": "The Interview",
-      "seed_matches": [
-        "The Interview"
-      ],
-      "recommendation_score": 19.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 8.1,
-      "imdb_votes": 32581
-    },
-    {
-      "tmdb_id": 17334,
-      "title": "The Other End of the Line",
-      "original_title": "The Other End of the Line",
-      "original_language": "en",
-      "primary_release_date": "2007-03-23",
-      "poster_path": "/uiLgARBzUiE7PPRiJILXSh4zOIW.jpg",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "runtime": 106,
-      "vote_average": 6.465,
-      "vote_count": 198,
-      "imdb_id": "tt1049405",
-      "primary_seed": "50 First Dates",
-      "seed_matches": [
-        "50 First Dates"
-      ],
-      "recommendation_score": 25.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.1,
-      "imdb_votes": 6551
-    },
-    {
-      "tmdb_id": 1273221,
-      "title": "Scary Movie",
-      "original_title": "Scary Movie",
-      "original_language": "en",
-      "primary_release_date": "2026-06-03",
-      "poster_path": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 96,
-      "vote_average": 6.279,
-      "vote_count": 2184,
-      "imdb_id": "tt32093575",
-      "primary_seed": "Step Brothers",
-      "seed_matches": [
-        "Step Brothers"
-      ],
-      "recommendation_score": 16.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 4.8,
-      "imdb_votes": 66340
-    },
-    {
-      "tmdb_id": 39414,
-      "title": "Paper Man",
-      "original_title": "Paper Man",
-      "original_language": "en",
-      "primary_release_date": "2009-06-15",
-      "poster_path": "/wneK8G9E26FUqYo4KjPlsD0TIII.jpg",
+      "primary_release_date": "2016-04-06",
+      "poster_path": "/4t56LZ1KbOOxgKfqMKN6truBDVc.jpg",
       "genres": [
         "Comedy",
         "Drama"
       ],
-      "runtime": 110,
-      "vote_average": 6.327,
-      "vote_count": 381,
-      "imdb_id": "tt0437405",
-      "primary_seed": "Mean Girls",
-      "seed_matches": [
-        "Mean Girls"
-      ],
-      "recommendation_score": 18.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.5,
-      "imdb_votes": 21305
-    },
-    {
-      "tmdb_id": 9687,
-      "title": "Keeping Mum",
-      "original_title": "Keeping Mum",
-      "original_language": "en",
-      "primary_release_date": "2005-12-02",
-      "poster_path": "/nkyS4lkiEOCx7mtlMtWLYodbVpb.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 103,
-      "vote_average": 6.686,
-      "vote_count": 657,
-      "imdb_id": "tt0444653",
-      "primary_seed": "Talladega Nights: The Ballad of Ricky Bobby",
-      "seed_matches": [
-        "Talladega Nights: The Ballad of Ricky Bobby"
-      ],
-      "recommendation_score": 16.25,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.8,
-      "imdb_votes": 38642
-    },
-    {
-      "tmdb_id": 262500,
-      "title": "Insurgent",
-      "original_title": "Insurgent",
-      "original_language": "en",
-      "primary_release_date": "2015-03-18",
-      "poster_path": "/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
-      "genres": [
-        "Action",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "runtime": 119,
-      "vote_average": 6.359,
-      "vote_count": 10720,
-      "imdb_id": "tt2908446",
-      "primary_seed": "The Hunger Games",
-      "seed_matches": [
-        "The Hunger Games"
-      ],
-      "recommendation_score": 16.15,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.2,
-      "imdb_votes": 276081
-    },
-    {
-      "tmdb_id": 216580,
-      "title": "Savaged",
-      "original_title": "Savaged",
-      "original_language": "en",
-      "primary_release_date": "2014-08-06",
-      "poster_path": "/bsPV6pXVDTAGbl4Tg4xWkm3Kkl.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": 91,
-      "vote_average": 6.646,
-      "vote_count": 229,
-      "imdb_id": "tt2378453",
-      "primary_seed": "Kill Bill: Vol. 1",
-      "seed_matches": [
-        "Kill Bill: Vol. 1"
-      ],
-      "recommendation_score": 15.75,
-      "taste_keyword_matches": [],
-      "imdb_rating": 5.5,
-      "imdb_votes": 4865
-    },
-    {
-      "tmdb_id": 687163,
-      "title": "Project Hail Mary",
-      "original_title": "Project Hail Mary",
-      "original_language": "en",
-      "primary_release_date": "2026-03-15",
-      "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime": 157,
-      "vote_average": 8.6,
-      "vote_count": 9139,
-      "imdb_id": "tt12042730",
-      "primary_seed": "Interstellar",
-      "seed_matches": [
-        "Interstellar"
-      ],
-      "recommendation_score": 12.6,
-      "taste_keyword_matches": [],
-      "imdb_rating": 8.2,
-      "imdb_votes": 616302
-    },
-    {
-      "tmdb_id": 250574,
-      "title": "Creep",
-      "original_title": "Creep",
-      "original_language": "en",
-      "primary_release_date": "2014-03-08",
-      "poster_path": "/qn53D574tT0YRyLgirEFHQwGUXw.jpg",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime": 78,
-      "vote_average": 6.411,
-      "vote_count": 1784,
-      "imdb_id": "tt2428170",
-      "primary_seed": "Sinister",
-      "seed_matches": [
-        "Sinister"
-      ],
-      "recommendation_score": 17.6,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.3,
-      "imdb_votes": 89513
-    },
-    {
-      "tmdb_id": 296096,
-      "title": "Me Before You",
-      "original_title": "Me Before You",
-      "original_language": "en",
-      "primary_release_date": "2016-06-01",
-      "poster_path": "/oo2Q3T8juOYFh2G1YJ3oSMAfUyq.jpg",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "runtime": 110,
-      "vote_average": 7.93,
-      "vote_count": 13759,
-      "imdb_id": "tt2674426",
-      "primary_seed": "The Notebook",
-      "seed_matches": [
-        "The Notebook"
-      ],
-      "recommendation_score": 23.1,
-      "taste_keyword_matches": [],
-      "imdb_rating": 7.4,
-      "imdb_votes": 348188
-    },
-    {
-      "tmdb_id": 168530,
-      "title": "Ride Along",
-      "original_title": "Ride Along",
-      "original_language": "en",
-      "primary_release_date": "2014-01-07",
-      "poster_path": "/qrt65VVaP5DEEBZgB5XYctA82Qv.jpg",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "runtime": 99,
-      "vote_average": 6.266,
-      "vote_count": 2543,
-      "imdb_id": "tt1408253",
-      "primary_seed": "The Other Guys",
-      "seed_matches": [
-        "The Other Guys"
-      ],
-      "recommendation_score": 29.9,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.2,
-      "imdb_votes": 131118
-    },
-    {
-      "tmdb_id": 2034,
-      "title": "Training Day",
-      "original_title": "Training Day",
-      "original_language": "en",
-      "primary_release_date": "2001-10-05",
-      "poster_path": "/bUeiwBQdupBLQthMCHKV7zv56uv.jpg",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "runtime": 122,
-      "vote_average": 7.538,
-      "vote_count": 7079,
-      "imdb_id": "tt0139654",
-      "primary_seed": "Molly's Game",
-      "seed_matches": [
-        "Molly's Game"
-      ],
-      "recommendation_score": 15.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 7.8,
-      "imdb_votes": 530992
-    },
-    {
-      "tmdb_id": 10074,
-      "title": "Hot Rod",
-      "original_title": "Hot Rod",
-      "original_language": "en",
-      "primary_release_date": "2007-08-03",
-      "poster_path": "/jRkt03dXCVKnbvcQm3ygU1cjg9Y.jpg",
-      "genres": [
-        "Comedy",
-        "Action"
-      ],
-      "runtime": 88,
-      "vote_average": 6.446,
-      "vote_count": 1176,
-      "imdb_id": "tt0787475",
-      "primary_seed": "Talladega Nights: The Ballad of Ricky Bobby",
-      "seed_matches": [
-        "Talladega Nights: The Ballad of Ricky Bobby"
-      ],
-      "recommendation_score": 18.75,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.7,
-      "imdb_votes": 100860
-    },
-    {
-      "tmdb_id": 22970,
-      "title": "The Cabin in the Woods",
-      "original_title": "The Cabin in the Woods",
-      "original_language": "en",
-      "primary_release_date": "2012-04-12",
-      "poster_path": "/zZZe5wn0udlhMtdlDjN4NB72R6e.jpg",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "runtime": 95,
-      "vote_average": 6.67,
-      "vote_count": 9014,
-      "imdb_id": "tt1259521",
-      "primary_seed": "Sinister",
-      "seed_matches": [
-        "Sinister"
-      ],
-      "recommendation_score": 8.8,
-      "taste_keyword_matches": [],
-      "imdb_rating": 7.0,
-      "imdb_votes": 500422
-    },
-    {
-      "tmdb_id": 84355,
-      "title": "Your Sister's Sister",
-      "original_title": "Your Sister's Sister",
-      "original_language": "en",
-      "primary_release_date": "2011-09-11",
-      "poster_path": "/yEyoOzOEUBMSofsTticDWBOOsv7.jpg",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime": 90,
-      "vote_average": 6.481,
-      "vote_count": 386,
-      "imdb_id": "tt1742336",
-      "primary_seed": "Dumb and Dumber",
-      "seed_matches": [
-        "Dumb and Dumber"
-      ],
-      "recommendation_score": 14.95,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.7,
-      "imdb_votes": 29325
-    },
-    {
-      "tmdb_id": 557950,
-      "title": "Mainstream",
-      "original_title": "Mainstream",
-      "original_language": "en",
-      "primary_release_date": "2021-05-07",
-      "poster_path": "/9vTf02WXyldeKN4kfwZRwwI4XbG.jpg",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": 95,
-      "vote_average": 6.3,
-      "vote_count": 392,
-      "imdb_id": "tt9224288",
+      "runtime": 101,
+      "vote_average": 6.867,
+      "vote_count": 2689,
+      "imdb_id": "tt1172049",
       "primary_seed": "Triangle of Sadness",
       "seed_matches": [
         "Triangle of Sadness"
       ],
-      "recommendation_score": 19.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 5.1,
-      "imdb_votes": 6774
-    },
-    {
-      "tmdb_id": 1035259,
-      "title": "The Naked Gun",
-      "original_title": "The Naked Gun",
-      "original_language": "en",
-      "primary_release_date": "2025-07-30",
-      "poster_path": "/rwla9vqzrKVVKVKiOuROTIXGsxj.jpg",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Action"
-      ],
-      "runtime": 85,
-      "vote_average": 6.337,
-      "vote_count": 2134,
-      "imdb_id": "tt3402138",
-      "primary_seed": "The Other Guys",
-      "seed_matches": [
-        "The Other Guys",
-        "Anchorman: The Legend of Ron Burgundy"
-      ],
-      "recommendation_score": 52.0,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.3,
-      "imdb_votes": 138326
-    },
-    {
-      "tmdb_id": 308640,
-      "title": "Songs My Brothers Taught Me",
-      "original_title": "Songs My Brothers Taught Me",
-      "original_language": "en",
-      "primary_release_date": "2015-09-09",
-      "poster_path": "/2DiiYoVGtNkvvM8mc5UMIalH7OC.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 93,
-      "vote_average": 6.856,
-      "vote_count": 125,
-      "imdb_id": "tt3566788",
-      "primary_seed": "Requiem for a Dream",
-      "seed_matches": [
-        "Requiem for a Dream"
-      ],
-      "recommendation_score": 8.05,
+      "recommendation_score": 9.6,
       "taste_keyword_matches": [],
       "imdb_rating": 7.0,
-      "imdb_votes": 4579
+      "imdb_votes": 142409
+    },
+    {
+      "tmdb_id": 1029281,
+      "title": "Strange Darling",
+      "original_title": "Strange Darling",
+      "original_language": "en",
+      "primary_release_date": "2024-08-22",
+      "poster_path": "/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime": 97,
+      "vote_average": 6.89,
+      "vote_count": 1135,
+      "imdb_id": "tt22375054",
+      "primary_seed": "The Substance",
+      "seed_matches": [
+        "The Substance"
+      ],
+      "recommendation_score": 27.5,
+      "taste_keyword_matches": [],
+      "imdb_rating": 7.0,
+      "imdb_votes": 74405
+    },
+    {
+      "tmdb_id": 232672,
+      "title": "Blended",
+      "original_title": "Blended",
+      "original_language": "en",
+      "primary_release_date": "2014-05-21",
+      "poster_path": "/o2YrH9jS7CAfWjETHFeL0tth79E.jpg",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 117,
+      "vote_average": 6.898,
+      "vote_count": 3970,
+      "imdb_id": "tt1086772",
+      "primary_seed": "Because I Said So",
+      "seed_matches": [
+        "Because I Said So"
+      ],
+      "recommendation_score": 18.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.5,
+      "imdb_votes": 161527
+    },
+    {
+      "tmdb_id": 695721,
+      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "original_title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "original_language": "en",
+      "primary_release_date": "2023-11-15",
+      "poster_path": "/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime": 157,
+      "vote_average": 6.9,
+      "vote_count": 3962,
+      "imdb_id": "tt10545296",
+      "primary_seed": "The Hunger Games",
+      "seed_matches": [
+        "The Hunger Games"
+      ],
+      "recommendation_score": 17.85,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.6,
+      "imdb_votes": 203083
+    },
+    {
+      "tmdb_id": 591274,
+      "title": "Fear Street: 1978",
+      "original_title": "Fear Street: 1978",
+      "original_language": "en",
+      "primary_release_date": "2021-07-08",
+      "poster_path": "/5dNTxhoGDTHHGqUTdxcr4H1dqlU.jpg",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Drama"
+      ],
+      "runtime": 111,
+      "vote_average": 7.154,
+      "vote_count": 2396,
+      "imdb_id": "tt9701940",
+      "primary_seed": "Midsommar",
+      "seed_matches": [
+        "Midsommar"
+      ],
+      "recommendation_score": 13.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.7,
+      "imdb_votes": 93963
+    },
+    {
+      "tmdb_id": 339964,
+      "title": "Valerian and the City of a Thousand Planets",
+      "original_title": "Valerian and the City of a Thousand Planets",
+      "original_language": "en",
+      "primary_release_date": "2017-07-19",
+      "poster_path": "/vlc95gl3PtrjxSEuM8RhTtSm2xU.jpg",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "runtime": 137,
+      "vote_average": 6.653,
+      "vote_count": 8376,
+      "imdb_id": "tt2239822",
+      "primary_seed": "Interstellar",
+      "seed_matches": [
+        "Interstellar",
+        "The Hunger Games"
+      ],
+      "recommendation_score": 17.3,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.4,
+      "imdb_votes": 212675
+    },
+    {
+      "tmdb_id": 11153,
+      "title": "National Lampoon's Vacation",
+      "original_title": "National Lampoon's Vacation",
+      "original_language": "en",
+      "primary_release_date": "1983-07-29",
+      "poster_path": "/q3DvoqY06yZnRp9faH6uge7n7VP.jpg",
+      "genres": [
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime": 99,
+      "vote_average": 7.098,
+      "vote_count": 1853,
+      "imdb_id": "tt0085995",
+      "primary_seed": "Talladega Nights: The Ballad of Ricky Bobby",
+      "seed_matches": [
+        "Talladega Nights: The Ballad of Ricky Bobby",
+        "Dumb and Dumber"
+      ],
+      "recommendation_score": 50.4,
+      "taste_keyword_matches": [],
+      "imdb_rating": 7.3,
+      "imdb_votes": 130557
     },
     {
       "tmdb_id": 667216,
@@ -1415,200 +1485,150 @@
       "imdb_votes": 76364
     },
     {
-      "tmdb_id": 339849,
-      "title": "Not Without Hope",
-      "original_title": "Not Without Hope",
+      "tmdb_id": 12877,
+      "title": "Dead Man's Shoes",
+      "original_title": "Dead Man's Shoes",
       "original_language": "en",
-      "primary_release_date": "2025-12-04",
-      "poster_path": "/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+      "primary_release_date": "2004-09-29",
+      "poster_path": "/sCbXlGHmonE3QEOeM7I2PRkG8y6.jpg",
       "genres": [
+        "Drama",
         "Thriller",
-        "Drama"
+        "Crime"
       ],
-      "runtime": 119,
-      "vote_average": 6.604,
-      "vote_count": 158,
-      "imdb_id": "tt3331548",
-      "primary_seed": "Triangle of Sadness",
+      "runtime": 90,
+      "vote_average": 7.127,
+      "vote_count": 655,
+      "imdb_id": "tt0419677",
+      "primary_seed": "Requiem for a Dream",
       "seed_matches": [
-        "Triangle of Sadness"
+        "Requiem for a Dream"
       ],
-      "recommendation_score": 8.4,
+      "recommendation_score": 12.65,
       "taste_keyword_matches": [],
-      "imdb_rating": 5.4,
-      "imdb_votes": 3329
+      "imdb_rating": 7.5,
+      "imdb_votes": 64549
     },
     {
-      "tmdb_id": 11676,
-      "title": "Nothing to Lose",
-      "original_title": "Nothing to Lose",
+      "tmdb_id": 9472,
+      "title": "DodgeBall: A True Underdog Story",
+      "original_title": "DodgeBall: A True Underdog Story",
       "original_language": "en",
-      "primary_release_date": "1997-07-18",
-      "poster_path": "/umbzQyRMeB1oHTKiymTlH591xNB.jpg",
+      "primary_release_date": "2004-06-18",
+      "poster_path": "/r8KbNHkkwFXLjV1suGwm0Qjure5.jpg",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Action",
-        "Adventure"
+        "Comedy"
       ],
-      "runtime": 97,
-      "vote_average": 6.608,
-      "vote_count": 784,
-      "imdb_id": "tt0119807",
-      "primary_seed": "Dumb and Dumber",
+      "runtime": 92,
+      "vote_average": 6.364,
+      "vote_count": 4045,
+      "imdb_id": "tt0364725",
+      "primary_seed": "Anchorman: The Legend of Ron Burgundy",
       "seed_matches": [
-        "Dumb and Dumber",
-        "The Other Guys",
+        "Anchorman: The Legend of Ron Burgundy",
         "Talladega Nights: The Ballad of Ricky Bobby"
       ],
-      "recommendation_score": 58.85,
+      "recommendation_score": 34.65,
       "taste_keyword_matches": [],
       "imdb_rating": 6.7,
-      "imdb_votes": 53242
+      "imdb_votes": 290791
     },
     {
-      "tmdb_id": 588,
-      "title": "Silent Hill",
-      "original_title": "Silent Hill",
+      "tmdb_id": 612706,
+      "title": "Work It",
+      "original_title": "Work It",
       "original_language": "en",
-      "primary_release_date": "2006-04-21",
-      "poster_path": "/6cZmJOZ6jpLF4jflBZqGCa2f4IP.jpg",
+      "primary_release_date": "2020-08-07",
+      "poster_path": "/b5XfICAvUe8beWExBz97i0Qw4Qh.jpg",
       "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "runtime": 125,
-      "vote_average": 6.641,
-      "vote_count": 5218,
-      "imdb_id": "tt0384537",
-      "primary_seed": "Hereditary",
-      "seed_matches": [
-        "Hereditary"
-      ],
-      "recommendation_score": 27.3,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.5,
-      "imdb_votes": 265443
-    },
-    {
-      "tmdb_id": 9871,
-      "title": "Ginger Snaps",
-      "original_title": "Ginger Snaps",
-      "original_language": "en",
-      "primary_release_date": "2000-12-11",
-      "poster_path": "/4NmAtQdttqG4d1jyIK3vJvuyMov.jpg",
-      "genres": [
-        "Horror",
-        "Fantasy"
-      ],
-      "runtime": 108,
-      "vote_average": 6.937,
-      "vote_count": 1068,
-      "imdb_id": "tt0210070",
-      "primary_seed": "The Substance",
-      "seed_matches": [
-        "The Substance"
-      ],
-      "recommendation_score": 25.0,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.8,
-      "imdb_votes": 59453
-    },
-    {
-      "tmdb_id": 537681,
-      "title": "Giant Little Ones",
-      "original_title": "Giant Little Ones",
-      "original_language": "en",
-      "primary_release_date": "2019-01-03",
-      "poster_path": "/j4U3nFK1JcvfCm9SyBta2g0eTwU.jpg",
-      "genres": [
-        "Drama"
+        "Comedy",
+        "Music"
       ],
       "runtime": 93,
-      "vote_average": 7.094,
-      "vote_count": 320,
-      "imdb_id": "tt4481066",
+      "vote_average": 7.5,
+      "vote_count": 1235,
+      "imdb_id": "tt10276470",
       "primary_seed": "Mean Girls",
       "seed_matches": [
         "Mean Girls"
       ],
-      "recommendation_score": 30.8,
+      "recommendation_score": 28.0,
       "taste_keyword_matches": [],
-      "imdb_rating": 7.2,
-      "imdb_votes": 11264
+      "imdb_rating": 6.1,
+      "imdb_votes": 18443
     },
     {
-      "tmdb_id": 2001,
-      "title": "We Own the Night",
-      "original_title": "We Own the Night",
+      "tmdb_id": 433252,
+      "title": "Our Souls at Night",
+      "original_title": "Our Souls at Night",
       "original_language": "en",
-      "primary_release_date": "2007-10-12",
-      "poster_path": "/rsKhSr3UNjG2DhVj2KPj0ARujez.jpg",
+      "primary_release_date": "2017-09-29",
+      "poster_path": "/e5qqikqIXqBzug3G6RCE8LFydKd.jpg",
       "genres": [
-        "Drama",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime": 118,
-      "vote_average": 6.684,
-      "vote_count": 1610,
-      "imdb_id": "tt0498399",
-      "primary_seed": "Molly's Game",
-      "seed_matches": [
-        "Molly's Game"
-      ],
-      "recommendation_score": 18.05,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.8,
-      "imdb_votes": 97649
-    },
-    {
-      "tmdb_id": 15058,
-      "title": "Speak",
-      "original_title": "Speak",
-      "original_language": "en",
-      "primary_release_date": "2004-01-20",
-      "poster_path": "/oRjQJG2PziTl2bUvzUCFS16ncfj.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": 93,
-      "vote_average": 7.092,
-      "vote_count": 565,
-      "imdb_id": "tt0378793",
-      "primary_seed": "Mean Girls",
-      "seed_matches": [
-        "Mean Girls"
-      ],
-      "recommendation_score": 25.2,
-      "taste_keyword_matches": [],
-      "imdb_rating": 7.2,
-      "imdb_votes": 33102
-    },
-    {
-      "tmdb_id": 449749,
-      "title": "The Leisure Seeker",
-      "original_title": "The Leisure Seeker",
-      "original_language": "en",
-      "primary_release_date": "2018-01-03",
-      "poster_path": "/1IOnJzgbgVj85vDEIf1fPmCQ7KP.jpg",
-      "genres": [
-        "Drama",
         "Romance",
-        "Adventure"
+        "Drama"
       ],
-      "runtime": 112,
-      "vote_average": 7.1,
-      "vote_count": 505,
-      "imdb_id": "tt3741632",
+      "runtime": 101,
+      "vote_average": 6.666,
+      "vote_count": 487,
+      "imdb_id": "tt5034266",
       "primary_seed": "The Notebook",
       "seed_matches": [
         "The Notebook"
       ],
-      "recommendation_score": 13.2,
+      "recommendation_score": 16.5,
       "taste_keyword_matches": [],
-      "imdb_rating": 6.7,
-      "imdb_votes": 10915
+      "imdb_rating": 6.9,
+      "imdb_votes": 17129
+    },
+    {
+      "tmdb_id": 1419826,
+      "title": "The World Will Tremble",
+      "original_title": "The World Will Tremble",
+      "original_language": "en",
+      "primary_release_date": "2025-03-14",
+      "poster_path": "/31CKSlZdsvdY8bysV5WeR2YvTim.jpg",
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "runtime": 109,
+      "vote_average": 7.417,
+      "vote_count": 126,
+      "imdb_id": "tt26595906",
+      "primary_seed": "Threads",
+      "seed_matches": [
+        "Threads"
+      ],
+      "recommendation_score": 18.75,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.8,
+      "imdb_votes": 3676
+    },
+    {
+      "tmdb_id": 50546,
+      "title": "Just Go with It",
+      "original_title": "Just Go with It",
+      "original_language": "en",
+      "primary_release_date": "2011-02-10",
+      "poster_path": "/5nr4n667HD80Wr7dYmqhIYi6CHN.jpg",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "runtime": 117,
+      "vote_average": 6.7,
+      "vote_count": 6350,
+      "imdb_id": "tt1564367",
+      "primary_seed": "50 First Dates",
+      "seed_matches": [
+        "50 First Dates"
+      ],
+      "recommendation_score": 27.6,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.4,
+      "imdb_votes": 296456
     },
     {
       "tmdb_id": 872585,
@@ -1624,163 +1644,140 @@
       ],
       "runtime": 181,
       "vote_average": 8.022,
-      "vote_count": 13051,
+      "vote_count": 13056,
       "imdb_id": "tt15398776",
       "primary_seed": "Threads",
       "seed_matches": [
         "Threads"
       ],
-      "recommendation_score": 13.75,
+      "recommendation_score": 15.0,
       "taste_keyword_matches": [],
       "imdb_rating": 8.2,
       "imdb_votes": 1116513
     },
     {
-      "tmdb_id": 736769,
-      "title": "They Cloned Tyrone",
-      "original_title": "They Cloned Tyrone",
+      "tmdb_id": 243935,
+      "title": "Rob the Mob",
+      "original_title": "Rob the Mob",
       "original_language": "en",
-      "primary_release_date": "2023-06-14",
-      "poster_path": "/hnzXoDaK346U4ByfvQenu2DZnTg.jpg",
+      "primary_release_date": "2014-03-21",
+      "poster_path": "/9wAHoj1yEkbWkLWR3IH6kxsUzgm.jpg",
       "genres": [
-        "Comedy",
-        "Science Fiction",
-        "Mystery"
-      ],
-      "runtime": 122,
-      "vote_average": 6.542,
-      "vote_count": 851,
-      "imdb_id": "tt9873892",
-      "primary_seed": "The Interview",
-      "seed_matches": [
-        "The Interview"
-      ],
-      "recommendation_score": 22.8,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.7,
-      "imdb_votes": 49629
-    },
-    {
-      "tmdb_id": 627,
-      "title": "Trainspotting",
-      "original_title": "Trainspotting",
-      "original_language": "en",
-      "primary_release_date": "1996-02-23",
-      "poster_path": "/1jUC02qsqS2NxBMFarbIhcQtazV.jpg",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "runtime": 94,
-      "vote_average": 7.958,
-      "vote_count": 10888,
-      "imdb_id": "tt0117951",
-      "primary_seed": "Requiem for a Dream",
-      "seed_matches": [
-        "Requiem for a Dream"
-      ],
-      "recommendation_score": 26.45,
-      "taste_keyword_matches": [],
-      "imdb_rating": 8.1,
-      "imdb_votes": 779028
-    },
-    {
-      "tmdb_id": 11431,
-      "title": "Fever Pitch",
-      "original_title": "Fever Pitch",
-      "original_language": "en",
-      "primary_release_date": "2005-04-06",
-      "poster_path": "/xwJBEOM5BVElAgQIA82KBLX10fu.jpg",
-      "genres": [
-        "Romance",
-        "Comedy"
+        "Crime",
+        "Drama"
       ],
       "runtime": 104,
-      "vote_average": 6.2,
-      "vote_count": 789,
-      "imdb_id": "tt0332047",
-      "primary_seed": "How to Lose a Guy in 10 Days",
+      "vote_average": 6.105,
+      "vote_count": 271,
+      "imdb_id": "tt2481480",
+      "primary_seed": "Molly's Game",
       "seed_matches": [
-        "How to Lose a Guy in 10 Days"
+        "Molly's Game"
       ],
-      "recommendation_score": 15.6,
+      "recommendation_score": 19.0,
       "taste_keyword_matches": [],
       "imdb_rating": 6.3,
-      "imdb_votes": 50656
+      "imdb_votes": 12496
     },
     {
-      "tmdb_id": 17609,
-      "title": "Antichrist",
-      "original_title": "Antichrist",
+      "tmdb_id": 440918,
+      "title": "Teen Spirit",
+      "original_title": "Teen Spirit",
       "original_language": "en",
-      "primary_release_date": "2009-05-20",
-      "poster_path": "/ge7zbYvpfsDP3luKi0iSpzOgncM.jpg",
+      "primary_release_date": "2019-04-12",
+      "poster_path": "/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
       "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
+        "Music",
+        "Drama"
       ],
-      "runtime": 104,
-      "vote_average": 6.606,
-      "vote_count": 2980,
-      "imdb_id": "tt0870984",
-      "primary_seed": "Midsommar",
-      "seed_matches": [
-        "Midsommar"
-      ],
-      "recommendation_score": 29.9,
-      "taste_keyword_matches": [],
-      "imdb_rating": 6.5,
-      "imdb_votes": 147073
-    },
-    {
-      "tmdb_id": 391713,
-      "title": "Lady Bird",
-      "original_title": "Lady Bird",
-      "original_language": "en",
-      "primary_release_date": "2017-09-01",
-      "poster_path": "/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "runtime": 94,
-      "vote_average": 7.247,
-      "vote_count": 9328,
-      "imdb_id": "tt4925292",
+      "runtime": 93,
+      "vote_average": 6.047,
+      "vote_count": 375,
+      "imdb_id": "tt6483364",
       "primary_seed": "Mean Girls",
       "seed_matches": [
         "Mean Girls"
       ],
-      "recommendation_score": 23.8,
+      "recommendation_score": 18.2,
       "taste_keyword_matches": [],
-      "imdb_rating": 7.4,
-      "imdb_votes": 371779
+      "imdb_rating": 6.1,
+      "imdb_votes": 10567
     },
     {
-      "tmdb_id": 11153,
-      "title": "National Lampoon's Vacation",
-      "original_title": "National Lampoon's Vacation",
+      "tmdb_id": 460885,
+      "title": "Mandy",
+      "original_title": "Mandy",
       "original_language": "en",
-      "primary_release_date": "1983-07-29",
-      "poster_path": "/q3DvoqY06yZnRp9faH6uge7n7VP.jpg",
+      "primary_release_date": "2018-09-13",
+      "poster_path": "/m0yf7J7HsKeK6E81SMRcX8vx6mH.jpg",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Horror"
+      ],
+      "runtime": 122,
+      "vote_average": 6.217,
+      "vote_count": 2305,
+      "imdb_id": "tt6998518",
+      "primary_seed": "The Substance",
+      "seed_matches": [
+        "The Substance",
+        "Kill Bill: Vol. 1"
+      ],
+      "recommendation_score": 27.75,
+      "taste_keyword_matches": [],
+      "imdb_rating": 6.5,
+      "imdb_votes": 100455
+    },
+    {
+      "tmdb_id": 320588,
+      "title": "Hello, My Name Is Doris",
+      "original_title": "Hello, My Name Is Doris",
+      "original_language": "en",
+      "primary_release_date": "2015-11-27",
+      "poster_path": "/tV7MKM6xFGzO3zhYTC7rDmx5B4Y.jpg",
       "genres": [
         "Comedy",
-        "Adventure"
+        "Drama",
+        "Romance"
       ],
-      "runtime": 99,
-      "vote_average": 7.098,
-      "vote_count": 1853,
-      "imdb_id": "tt0085995",
-      "primary_seed": "Talladega Nights: The Ballad of Ricky Bobby",
+      "runtime": 95,
+      "vote_average": 6.36,
+      "vote_count": 539,
+      "imdb_id": "tt3766394",
+      "primary_seed": "The Idea of You",
       "seed_matches": [
-        "Talladega Nights: The Ballad of Ricky Bobby",
-        "Dumb and Dumber"
+        "The Idea of You"
       ],
-      "recommendation_score": 46.95,
+      "recommendation_score": 19.0,
       "taste_keyword_matches": [],
-      "imdb_rating": 7.3,
-      "imdb_votes": 130557
+      "imdb_rating": 6.6,
+      "imdb_votes": 23991
+    },
+    {
+      "tmdb_id": 976734,
+      "title": "Canary Black",
+      "original_title": "Canary Black",
+      "original_language": "en",
+      "primary_release_date": "2024-10-10",
+      "poster_path": "/hhiR6uUbTYYvKoACkdAIQPS5c6f.jpg",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime": 103,
+      "vote_average": 6.18,
+      "vote_count": 557,
+      "imdb_id": "tt20048582",
+      "primary_seed": "The Interview",
+      "seed_matches": [
+        "The Interview"
+      ],
+      "recommendation_score": 24.0,
+      "taste_keyword_matches": [],
+      "imdb_rating": 5.4,
+      "imdb_votes": 14720
     }
   ],
   "movies": [
@@ -3246,7 +3243,7 @@
       ],
       "runtime": 131,
       "vote_average": 6.934,
-      "vote_count": 2101,
+      "vote_count": 2102,
       "imdb_id": "tt10655524",
       "trailer_youtube_key": "r-GQvSc5ZGw",
       "events": [
@@ -3549,7 +3546,7 @@
       ],
       "runtime": 128,
       "vote_average": 8.553,
-      "vote_count": 4838,
+      "vote_count": 4842,
       "imdb_id": "tt11378946",
       "trailer_youtube_key": "k-YAcjaLuSI",
       "events": [
@@ -3592,8 +3589,8 @@
         "Adventure"
       ],
       "runtime": 116,
-      "vote_average": 7.702,
-      "vote_count": 2839,
+      "vote_average": 7.701,
+      "vote_count": 2842,
       "imdb_id": "tt17490712",
       "trailer_youtube_key": "qGyIEis2T2o",
       "events": [
@@ -4104,8 +4101,8 @@
         "Adventure"
       ],
       "runtime": 102,
-      "vote_average": 8.228,
-      "vote_count": 2956,
+      "vote_average": 8.225,
+      "vote_count": 2959,
       "imdb_id": "tt29355505",
       "trailer_youtube_key": "QftAW9TTmuQ",
       "events": [
@@ -5495,8 +5492,8 @@
         "Action"
       ],
       "runtime": 123,
-      "vote_average": 6.672,
-      "vote_count": 662,
+      "vote_average": 6.666,
+      "vote_count": 664,
       "imdb_id": "tt32273171",
       "trailer_youtube_key": "tlSDDuWxO_0",
       "events": [
@@ -6536,7 +6533,7 @@
         "Mystery"
       ],
       "runtime": 90,
-      "vote_average": 5.951,
+      "vote_average": 6.0,
       "vote_count": 142,
       "imdb_id": "tt32332915",
       "trailer_youtube_key": "q5oWCPS3akw",
@@ -7543,8 +7540,8 @@
         "Romance"
       ],
       "runtime": 112,
-      "vote_average": 6.132,
-      "vote_count": 425,
+      "vote_average": 6.129,
+      "vote_count": 431,
       "imdb_id": "tt35298123",
       "trailer_youtube_key": "j9TsiTgYZGw",
       "events": [
@@ -8962,8 +8959,8 @@
         "Drama"
       ],
       "runtime": 132,
-      "vote_average": 8.071,
-      "vote_count": 13089,
+      "vote_average": 8.07,
+      "vote_count": 13092,
       "imdb_id": "tt5726616",
       "trailer_youtube_key": "Z9AYPxH5NTM",
       "events": [
@@ -9376,8 +9373,8 @@
         "Thriller"
       ],
       "runtime": 146,
-      "vote_average": 7.394,
-      "vote_count": 4137,
+      "vote_average": 7.393,
+      "vote_count": 4140,
       "imdb_id": "tt15047880",
       "trailer_youtube_key": "icDuEHSxE-w",
       "events": [
@@ -11088,8 +11085,8 @@
         "Mystery"
       ],
       "runtime": 106,
-      "vote_average": 5.271,
-      "vote_count": 952,
+      "vote_average": 5.266,
+      "vote_count": 954,
       "imdb_id": "tt22868010",
       "trailer_youtube_key": "z10cMFhKbW8",
       "events": [
@@ -12036,8 +12033,8 @@
         "Thriller"
       ],
       "runtime": 113,
-      "vote_average": 8.191,
-      "vote_count": 923,
+      "vote_average": 8.186,
+      "vote_count": 925,
       "imdb_id": "tt33311069",
       "trailer_youtube_key": "Avky8dVaqAI",
       "events": [
@@ -14726,8 +14723,8 @@
         "Drama"
       ],
       "runtime": 133,
-      "vote_average": 7.32,
-      "vote_count": 364,
+      "vote_average": 7.3,
+      "vote_count": 366,
       "imdb_id": "tt30343021",
       "trailer_youtube_key": "ssZU6xUM-YI",
       "events": [
@@ -15748,7 +15745,7 @@
       ],
       "runtime": 84,
       "vote_average": 7.532,
-      "vote_count": 3762,
+      "vote_count": 3763,
       "imdb_id": "tt0092991",
       "trailer_youtube_key": "s7WNgzilRBw",
       "events": [
@@ -16014,7 +16011,7 @@
       ],
       "runtime": 107,
       "vote_average": 6.325,
-      "vote_count": 933,
+      "vote_count": 934,
       "imdb_id": "tt2281587",
       "trailer_youtube_key": "Vcw2Aje5KU0",
       "events": [
@@ -17524,7 +17521,7 @@
         "Romance"
       ],
       "runtime": 101,
-      "vote_average": 7.386,
+      "vote_average": 7.4,
       "vote_count": 45,
       "imdb_id": "tt33219707",
       "trailer_youtube_key": "Egk_FWQgW4w",
@@ -17983,8 +17980,8 @@
         "War"
       ],
       "runtime": 101,
-      "vote_average": 7.651,
-      "vote_count": 582,
+      "vote_average": 7.649,
+      "vote_count": 584,
       "imdb_id": "tt32547691",
       "trailer_youtube_key": "jjdOSchcobk",
       "events": [
@@ -18210,8 +18207,8 @@
         "Animation"
       ],
       "runtime": 98,
-      "vote_average": 8.159,
-      "vote_count": 4031,
+      "vote_average": 8.158,
+      "vote_count": 4033,
       "imdb_id": "tt28650488",
       "trailer_youtube_key": "En5QZmL5R1s",
       "events": [
@@ -20505,8 +20502,8 @@
         "Adventure"
       ],
       "runtime": 157,
-      "vote_average": 8.6,
-      "vote_count": 9139,
+      "vote_average": 8.61,
+      "vote_count": 9148,
       "imdb_id": "tt12042730",
       "trailer_youtube_key": "Q2UjkMU_ZWQ",
       "events": [
@@ -23328,8 +23325,8 @@
         "Drama"
       ],
       "runtime": 119,
-      "vote_average": 8.274,
-      "vote_count": 1070,
+      "vote_average": 8.272,
+      "vote_count": 1072,
       "imdb_id": "tt10375624",
       "trailer_youtube_key": "9mi3YVYm3ZU",
       "events": [
@@ -25595,7 +25592,7 @@
       ],
       "runtime": 115,
       "vote_average": 7.929,
-      "vote_count": 14304,
+      "vote_count": 14305,
       "imdb_id": "tt0082971",
       "trailer_youtube_key": "0xQSIdSRlAk",
       "events": [
@@ -26654,7 +26651,7 @@
       ],
       "runtime": 108,
       "vote_average": 6.622,
-      "vote_count": 2798,
+      "vote_count": 2799,
       "imdb_id": "tt8814476",
       "trailer_youtube_key": "rbLyjarG_bU",
       "events": [
@@ -27900,8 +27897,8 @@
         "Crime"
       ],
       "runtime": 113,
-      "vote_average": 6.346,
-      "vote_count": 140,
+      "vote_average": 6.358,
+      "vote_count": 141,
       "imdb_id": "tt30827810",
       "trailer_youtube_key": "I1xZegSgN8w",
       "events": [
@@ -28806,8 +28803,8 @@
         "Fantasy"
       ],
       "runtime": 198,
-      "vote_average": 7.636,
-      "vote_count": 4771,
+      "vote_average": 7.635,
+      "vote_count": 4777,
       "imdb_id": "tt1757678",
       "trailer_youtube_key": "Ma1x7ikpid8",
       "events": [
@@ -29611,8 +29608,8 @@
         "Family"
       ],
       "runtime": 109,
-      "vote_average": 7.854,
-      "vote_count": 1986,
+      "vote_average": 7.853,
+      "vote_count": 1988,
       "imdb_id": "tt32565993",
       "trailer_youtube_key": "826SRt1CFbg",
       "events": [
@@ -29761,7 +29758,7 @@
       ],
       "runtime": 101,
       "vote_average": 5.5,
-      "vote_count": 1627,
+      "vote_count": 1628,
       "imdb_id": "tt4978420",
       "trailer_youtube_key": "Icnysn53neU",
       "events": [
@@ -30251,7 +30248,9 @@
       "original_language": "en",
       "primary_release_date": "2026-06-25",
       "poster_path": "/43VFSAAVqp5CdjVGQGjYbRpecfk.jpg",
-      "genres": [],
+      "genres": [
+        "Horror"
+      ],
       "runtime": 71,
       "vote_average": 0,
       "vote_count": 0,
@@ -31568,7 +31567,7 @@
         "Comedy"
       ],
       "runtime": 103,
-      "vote_average": 5.748,
+      "vote_average": 5.7,
       "vote_count": 121,
       "imdb_id": "tt30691214",
       "trailer_youtube_key": "0nyUCq9k7_0",
@@ -31795,8 +31794,8 @@
         "Action"
       ],
       "runtime": 102,
-      "vote_average": 6.388,
-      "vote_count": 89,
+      "vote_average": 6.383,
+      "vote_count": 90,
       "imdb_id": "tt19035928",
       "trailer_youtube_key": "vtEnjikCXyA",
       "events": [
@@ -33135,8 +33134,8 @@
         "Music"
       ],
       "runtime": 38,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 7.0,
+      "vote_count": 2,
       "imdb_id": null,
       "trailer_youtube_key": "9vwZoZvR9Dc",
       "events": [
@@ -34691,6 +34690,33 @@
       ],
       "imdb_rating": null,
       "imdb_votes": 0
+    },
+    {
+      "tmdb_id": 1770436,
+      "title": "Rogue",
+      "original_title": "Rogue",
+      "original_language": "en",
+      "primary_release_date": "2026-06-27",
+      "poster_path": "/ds8F9Gz6hliweUf9PWIZbxU1ZIA.jpg",
+      "genres": [
+        "Action"
+      ],
+      "runtime": 87,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt41052008",
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-06-27",
+          "types": [
+            4
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": 7.8,
+      "imdb_votes": 40
     },
     {
       "tmdb_id": 1527078,
@@ -37929,7 +37955,7 @@
         "Horror"
       ],
       "runtime": 110,
-      "vote_average": 7.533,
+      "vote_average": 7.5,
       "vote_count": 2002,
       "imdb_id": "tt31170389",
       "trailer_youtube_key": "RddZObTlmA8",
@@ -38275,8 +38301,8 @@
         "Thriller"
       ],
       "runtime": 109,
-      "vote_average": 8.153,
-      "vote_count": 6861,
+      "vote_average": 8.151,
+      "vote_count": 6875,
       "imdb_id": "tt37287335",
       "trailer_youtube_key": "gMC8kkwbIQQ",
       "events": [
@@ -38632,7 +38658,7 @@
       ],
       "runtime": 119,
       "vote_average": 6.999,
-      "vote_count": 2613,
+      "vote_count": 2614,
       "imdb_id": "tt33612209",
       "trailer_youtube_key": "PMd1at7OwiE",
       "events": [
@@ -39680,8 +39706,8 @@
         "Fantasy"
       ],
       "runtime": 90,
-      "vote_average": 7.5,
-      "vote_count": 1441,
+      "vote_average": 7.516,
+      "vote_count": 1442,
       "imdb_id": "tt32890033",
       "trailer_youtube_key": "V-O-uBaHk3c",
       "events": [
@@ -40910,8 +40936,8 @@
         "Science Fiction"
       ],
       "runtime": 111,
-      "vote_average": 6.978,
-      "vote_count": 4246,
+      "vote_average": 6.979,
+      "vote_count": 4253,
       "imdb_id": "tt26657236",
       "trailer_youtube_key": "0HjdiohVOik",
       "events": [
@@ -43463,7 +43489,7 @@
         "Thriller"
       ],
       "runtime": 80,
-      "vote_average": 5.683,
+      "vote_average": 5.7,
       "vote_count": 224,
       "imdb_id": "tt23621682",
       "trailer_youtube_key": "9Y_pZ3uXreM",
@@ -43533,7 +43559,7 @@
       ],
       "runtime": 125,
       "vote_average": 7.733,
-      "vote_count": 1805,
+      "vote_count": 1806,
       "imdb_id": "tt14905854",
       "trailer_youtube_key": "xYcgQMxQwmk",
       "events": [
@@ -43746,8 +43772,8 @@
         "Family"
       ],
       "runtime": 7,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 2.0,
+      "vote_count": 1,
       "imdb_id": null,
       "trailer_youtube_key": null,
       "events": [
@@ -43828,8 +43854,8 @@
         "Horror"
       ],
       "runtime": 84,
-      "vote_average": 4.895,
-      "vote_count": 1648,
+      "vote_average": 4.896,
+      "vote_count": 1649,
       "imdb_id": "tt19623240",
       "trailer_youtube_key": "dcpcwARBMJ4",
       "events": [
@@ -44044,8 +44070,8 @@
         "Thriller"
       ],
       "runtime": 85,
-      "vote_average": 5.873,
-      "vote_count": 118,
+      "vote_average": 5.858,
+      "vote_count": 120,
       "imdb_id": "tt32315584",
       "trailer_youtube_key": "y-nf8hUFd98",
       "events": [
@@ -44584,8 +44610,8 @@
         "Drama"
       ],
       "runtime": 105,
-      "vote_average": 6.9,
-      "vote_count": 2155,
+      "vote_average": 6.912,
+      "vote_count": 2159,
       "imdb_id": "tt33071426",
       "trailer_youtube_key": "0ZDzsH3XGFA",
       "events": [
@@ -44626,7 +44652,7 @@
       ],
       "runtime": 85,
       "vote_average": 7.26,
-      "vote_count": 4854,
+      "vote_count": 4856,
       "imdb_id": "tt0083907",
       "trailer_youtube_key": "0cQmKgV0cug",
       "events": [
@@ -46845,7 +46871,7 @@
       ],
       "runtime": 97,
       "vote_average": 5.6,
-      "vote_count": 167,
+      "vote_count": 168,
       "imdb_id": "tt14619456",
       "trailer_youtube_key": "D6ScdXrsTMo",
       "events": [
@@ -47957,8 +47983,8 @@
         "Thriller"
       ],
       "runtime": 106,
-      "vote_average": 7.274,
-      "vote_count": 4764,
+      "vote_average": 7.3,
+      "vote_count": 4766,
       "imdb_id": "tt15314262",
       "trailer_youtube_key": "CHKn-yDCE2w",
       "events": [
@@ -48169,7 +48195,7 @@
         "Horror"
       ],
       "runtime": 108,
-      "vote_average": 6.826,
+      "vote_average": 6.8,
       "vote_count": 2200,
       "imdb_id": "tt10374610",
       "trailer_youtube_key": "Toj3Zxun7aQ",
@@ -48528,7 +48554,7 @@
       ],
       "runtime": 119,
       "vote_average": 7.564,
-      "vote_count": 6468,
+      "vote_count": 6469,
       "imdb_id": "tt11083552",
       "trailer_youtube_key": "wo1kO8m2Nik",
       "events": [
@@ -49220,8 +49246,8 @@
         "Thriller"
       ],
       "runtime": 95,
-      "vote_average": 5.5,
-      "vote_count": 79,
+      "vote_average": 5.544,
+      "vote_count": 80,
       "imdb_id": "tt27844906",
       "trailer_youtube_key": "rmHD9gZbF7A",
       "events": [
@@ -50231,8 +50257,8 @@
         "Crime"
       ],
       "runtime": 110,
-      "vote_average": 5.7,
-      "vote_count": 244,
+      "vote_average": 5.747,
+      "vote_count": 245,
       "imdb_id": "tt33455099",
       "trailer_youtube_key": "ASH5vXpi3xA",
       "events": [
@@ -51260,7 +51286,7 @@
         "Thriller"
       ],
       "runtime": 91,
-      "vote_average": 7.175,
+      "vote_average": 7.2,
       "vote_count": 841,
       "imdb_id": "tt31195136",
       "trailer_youtube_key": "5OndK0w1lYY",
@@ -51621,8 +51647,8 @@
         "Fantasy"
       ],
       "runtime": 173,
-      "vote_average": 8.0,
-      "vote_count": 5805,
+      "vote_average": 8.037,
+      "vote_count": 5808,
       "imdb_id": "tt33764258",
       "trailer_youtube_key": "AyIZ9tiiN8I",
       "events": [
@@ -51662,13 +51688,14 @@
       "genres": [
         "Fantasy",
         "Action",
-        "Thriller"
+        "Thriller",
+        "Adventure"
       ],
       "runtime": 92,
       "vote_average": 1.0,
       "vote_count": 2,
       "imdb_id": "tt40188305",
-      "trailer_youtube_key": null,
+      "trailer_youtube_key": "rbZyez37B3Q",
       "events": [
         {
           "date": "2026-07-14",
@@ -53614,8 +53641,8 @@
         "Mystery"
       ],
       "runtime": 95,
-      "vote_average": 6.983,
-      "vote_count": 951,
+      "vote_average": 6.985,
+      "vote_count": 953,
       "imdb_id": "tt35222590",
       "trailer_youtube_key": "zzEDWwhtAHc",
       "events": [
@@ -53711,7 +53738,7 @@
         "Drama"
       ],
       "runtime": 110,
-      "vote_average": 7.227,
+      "vote_average": 7.2,
       "vote_count": 302,
       "imdb_id": "tt36619926",
       "trailer_youtube_key": "locuQ-skySE",
@@ -55763,7 +55790,7 @@
       ],
       "runtime": 142,
       "vote_average": 7.228,
-      "vote_count": 24213,
+      "vote_count": 24216,
       "imdb_id": "tt1392170",
       "trailer_youtube_key": "wLGOaKY5STw",
       "events": [
@@ -55791,7 +55818,7 @@
         "Science Fiction"
       ],
       "runtime": 146,
-      "vote_average": 7.429,
+      "vote_average": 7.4,
       "vote_count": 19226,
       "imdb_id": "tt1951264",
       "trailer_youtube_key": "zoKj7TdJk98",
@@ -55821,7 +55848,7 @@
       ],
       "runtime": 123,
       "vote_average": 6.817,
-      "vote_count": 17375,
+      "vote_count": 17379,
       "imdb_id": "tt1951265",
       "trailer_youtube_key": "IXshQ5mv1K8",
       "events": [
@@ -55878,7 +55905,7 @@
         "Adventure"
       ],
       "runtime": 157,
-      "vote_average": 6.944,
+      "vote_average": 6.9,
       "vote_count": 3962,
       "imdb_id": "tt10545296",
       "trailer_youtube_key": "NxW_X4kzeus",
@@ -57052,8 +57079,8 @@
         "Action"
       ],
       "runtime": 157,
-      "vote_average": 6.922,
-      "vote_count": 859,
+      "vote_average": 6.9,
+      "vote_count": 863,
       "imdb_id": "tt27369017",
       "trailer_youtube_key": "OFaJzL83y0Q",
       "events": [
@@ -57449,8 +57476,8 @@
         "Drama"
       ],
       "runtime": 137,
-      "vote_average": 6.58,
-      "vote_count": 1259,
+      "vote_average": 6.579,
+      "vote_count": 1260,
       "imdb_id": "tt19847976",
       "trailer_youtube_key": "R2Xubj7lazE",
       "events": [
@@ -58095,8 +58122,8 @@
         "Comedy"
       ],
       "runtime": 96,
-      "vote_average": 6.279,
-      "vote_count": 2184,
+      "vote_average": 6.278,
+      "vote_count": 2186,
       "imdb_id": "tt32093575",
       "trailer_youtube_key": "cGgWAHXuTKc",
       "events": [
@@ -58248,7 +58275,7 @@
       ],
       "runtime": 132,
       "vote_average": 7.428,
-      "vote_count": 2073,
+      "vote_count": 2074,
       "imdb_id": "tt30825738",
       "trailer_youtube_key": "uwild1rw7Aw",
       "events": [
@@ -60120,8 +60147,8 @@
         "Comedy"
       ],
       "runtime": 103,
-      "vote_average": 6.294,
-      "vote_count": 175,
+      "vote_average": 6.298,
+      "vote_count": 176,
       "imdb_id": "tt33499146",
       "trailer_youtube_key": "YyVNFzx5Pl8",
       "events": [
@@ -60431,7 +60458,7 @@
       ],
       "runtime": 99,
       "vote_average": 8.949,
-      "vote_count": 1494,
+      "vote_count": 1496,
       "imdb_id": "tt18259538",
       "trailer_youtube_key": "7b20GRFZBFE",
       "events": [
@@ -60627,8 +60654,8 @@
         "Horror"
       ],
       "runtime": 87,
-      "vote_average": 4.692,
-      "vote_count": 52,
+      "vote_average": 4.642,
+      "vote_count": 53,
       "imdb_id": "tt41604789",
       "trailer_youtube_key": "oZWDFelquX4",
       "events": [
@@ -61091,8 +61118,8 @@
         "Science Fiction"
       ],
       "runtime": 109,
-      "vote_average": 5.391,
-      "vote_count": 128,
+      "vote_average": 5.403,
+      "vote_count": 129,
       "imdb_id": "tt36629665",
       "trailer_youtube_key": "C7E-0t1TfzM",
       "events": [
@@ -61501,8 +61528,8 @@
         "Drama"
       ],
       "runtime": 104,
-      "vote_average": 6.402,
-      "vote_count": 198,
+      "vote_average": 6.4,
+      "vote_count": 199,
       "imdb_id": "tt2012616",
       "trailer_youtube_key": "t6RklhKu9os",
       "events": [
@@ -61808,8 +61835,8 @@
         "Mystery"
       ],
       "runtime": 82,
-      "vote_average": 6.29,
-      "vote_count": 186,
+      "vote_average": 6.3,
+      "vote_count": 188,
       "imdb_id": "tt30887701",
       "trailer_youtube_key": "Y4lZewE6JMI",
       "events": [
@@ -62101,6 +62128,36 @@
       ],
       "imdb_rating": 5.4,
       "imdb_votes": 3117
+    },
+    {
+      "tmdb_id": 1184918,
+      "title": "The Wild Robot",
+      "original_title": "The Wild Robot",
+      "original_language": "en",
+      "primary_release_date": "2024-09-12",
+      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime": 102,
+      "vote_average": 8.305,
+      "vote_count": 6932,
+      "imdb_id": "tt29623480",
+      "trailer_youtube_key": "VUCNBAmse04",
+      "events": [
+        {
+          "date": "2026-07-24",
+          "types": [
+            4
+          ],
+          "certification": "PG"
+        }
+      ],
+      "imdb_rating": 8.1,
+      "imdb_votes": 244125
     },
     {
       "tmdb_id": 1789601,
@@ -62914,9 +62971,9 @@
       "primary_release_date": "2024-11-01",
       "poster_path": "/1yQZflwRQavzVYD98M0G5v2TA4K.jpg",
       "genres": [
-        "TV Movie",
         "Romance",
-        "Comedy"
+        "Comedy",
+        "TV Movie"
       ],
       "runtime": 87,
       "vote_average": 5.5,
@@ -64828,8 +64885,8 @@
         "Adventure"
       ],
       "runtime": 145,
-      "vote_average": 8.443,
-      "vote_count": 7336,
+      "vote_average": 8.442,
+      "vote_count": 7352,
       "imdb_id": "tt22084616",
       "trailer_youtube_key": "P3uI5sLosKU",
       "events": [
@@ -65062,8 +65119,8 @@
         "Drama"
       ],
       "runtime": 158,
-      "vote_average": 7.066,
-      "vote_count": 1657,
+      "vote_average": 7.068,
+      "vote_count": 1658,
       "imdb_id": "tt14444726",
       "trailer_youtube_key": "Na6gA1RehsU",
       "events": [
@@ -65170,8 +65227,8 @@
         "Fantasy"
       ],
       "runtime": 156,
-      "vote_average": 8.798,
-      "vote_count": 2417,
+      "vote_average": 8.797,
+      "vote_count": 2418,
       "imdb_id": "tt32820897",
       "trailer_youtube_key": "EpAlHmuA2YM",
       "events": [
@@ -69994,8 +70051,8 @@
         "Comedy"
       ],
       "runtime": 89,
-      "vote_average": 6.1,
-      "vote_count": 2234,
+      "vote_average": 6.143,
+      "vote_count": 2235,
       "imdb_id": "tt0144120",
       "trailer_youtube_key": "VNpqr8GfNRg",
       "events": [
@@ -70051,8 +70108,8 @@
         "Fantasy"
       ],
       "runtime": 96,
-      "vote_average": 6.68,
-      "vote_count": 341,
+      "vote_average": 6.673,
+      "vote_count": 343,
       "imdb_id": "tt37281055",
       "trailer_youtube_key": null,
       "events": [
@@ -70141,7 +70198,7 @@
       ],
       "runtime": 90,
       "vote_average": 5.923,
-      "vote_count": 1865,
+      "vote_count": 1866,
       "imdb_id": "tt0103956",
       "trailer_youtube_key": "3No1jTRSvg8",
       "events": [
@@ -71306,7 +71363,7 @@
         "Science Fiction"
       ],
       "runtime": 71,
-      "vote_average": 5.222,
+      "vote_average": 5.2,
       "vote_count": 9,
       "imdb_id": "tt42003599",
       "trailer_youtube_key": "_n9T5dpQsAU",
@@ -72640,8 +72697,8 @@
         "Comedy"
       ],
       "runtime": 154,
-      "vote_average": 8.479,
-      "vote_count": 31471,
+      "vote_average": 8.48,
+      "vote_count": 31477,
       "imdb_id": "tt0110912",
       "trailer_youtube_key": "tGpTpVyI_OQ",
       "events": [
@@ -72779,8 +72836,8 @@
         "Comedy"
       ],
       "runtime": 100,
-      "vote_average": 7.482,
-      "vote_count": 4173,
+      "vote_average": 7.483,
+      "vote_count": 4175,
       "imdb_id": "tt0067992",
       "trailer_youtube_key": "2WKPKnggJqk",
       "events": [
@@ -73007,8 +73064,8 @@
         "Thriller"
       ],
       "runtime": 104,
-      "vote_average": 6.6,
-      "vote_count": 1271,
+      "vote_average": 6.564,
+      "vote_count": 1272,
       "imdb_id": "tt30274401",
       "trailer_youtube_key": "NQypHE9_Fm4",
       "events": [
@@ -73063,8 +73120,8 @@
         "Thriller"
       ],
       "runtime": 86,
-      "vote_average": 5.279,
-      "vote_count": 376,
+      "vote_average": 5.268,
+      "vote_count": 377,
       "imdb_id": "tt36893729",
       "trailer_youtube_key": "Cgw3zNmFtRo",
       "events": [
@@ -73114,7 +73171,7 @@
       ],
       "runtime": 169,
       "vote_average": 8.494,
-      "vote_count": 42136,
+      "vote_count": 42144,
       "imdb_id": "tt0816692",
       "trailer_youtube_key": "LY19rHKAaAg",
       "events": [
@@ -73409,8 +73466,8 @@
         "Music"
       ],
       "runtime": 11,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 5.0,
+      "vote_count": 1,
       "imdb_id": null,
       "trailer_youtube_key": null,
       "events": [
@@ -76457,6 +76514,31 @@
       "imdb_votes": 0
     },
     {
+      "tmdb_id": 1744465,
+      "title": "The Screams of the Butterfly",
+      "original_title": "The Screams of the Butterfly",
+      "original_language": "en",
+      "primary_release_date": "2026-08-06",
+      "poster_path": "/aX0yHwcHvlSkY7gQs4FsqXjipEa.jpg",
+      "genres": [],
+      "runtime": 64,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt42029017",
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-08-06",
+          "types": [
+            4
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
       "tmdb_id": 1714135,
       "title": "The Seeds We Carry",
       "original_title": "The Seeds We Carry",
@@ -78784,8 +78866,8 @@
         "Drama"
       ],
       "runtime": 107,
-      "vote_average": 6.1,
-      "vote_count": 8,
+      "vote_average": 6.222,
+      "vote_count": 9,
       "imdb_id": "tt33837526",
       "trailer_youtube_key": "MLA088_Ideo",
       "events": [
@@ -78872,8 +78954,8 @@
         "Science Fiction"
       ],
       "runtime": 110,
-      "vote_average": 6.733,
-      "vote_count": 1622,
+      "vote_average": 6.731,
+      "vote_count": 1623,
       "imdb_id": "tt32268156",
       "trailer_youtube_key": "MLxgaz2Zp1k",
       "events": [
@@ -79115,8 +79197,8 @@
         "Comedy"
       ],
       "runtime": 107,
-      "vote_average": 7.194,
-      "vote_count": 273,
+      "vote_average": 7.188,
+      "vote_count": 276,
       "imdb_id": "tt33095251",
       "trailer_youtube_key": "k1MVnzd2aVc",
       "events": [
@@ -82251,7 +82333,7 @@
         "Drama"
       ],
       "runtime": 119,
-      "vote_average": 7.397,
+      "vote_average": 7.4,
       "vote_count": 1322,
       "imdb_id": "tt0102587",
       "trailer_youtube_key": "7eeZVdOs2Vc",
@@ -83837,8 +83919,8 @@
         "Thriller"
       ],
       "runtime": 108,
-      "vote_average": 6.8,
-      "vote_count": 1123,
+      "vote_average": 6.804,
+      "vote_count": 1125,
       "imdb_id": "tt35672862",
       "trailer_youtube_key": "qU_i5e48KzQ",
       "events": [
@@ -84205,8 +84287,8 @@
         "Comedy"
       ],
       "runtime": 104,
-      "vote_average": 6.831,
-      "vote_count": 2166,
+      "vote_average": 6.834,
+      "vote_count": 2167,
       "imdb_id": "tt0120791",
       "trailer_youtube_key": "R7uixLkpjPs",
       "events": [
@@ -86164,7 +86246,7 @@
         "Romance"
       ],
       "runtime": 13,
-      "vote_average": 10.0,
+      "vote_average": 8.0,
       "vote_count": 1,
       "imdb_id": "tt39398961",
       "trailer_youtube_key": "7rYcuY7XRbM",
@@ -87175,8 +87257,8 @@
         "Drama"
       ],
       "runtime": 96,
-      "vote_average": 7.1,
-      "vote_count": 174,
+      "vote_average": 7.157,
+      "vote_count": 175,
       "imdb_id": "tt36590417",
       "trailer_youtube_key": "bvWqHSFkO5s",
       "events": [
@@ -88224,8 +88306,8 @@
         "Drama"
       ],
       "runtime": 103,
-      "vote_average": 5.643,
-      "vote_count": 21,
+      "vote_average": 5.8,
+      "vote_count": 22,
       "imdb_id": "tt33269988",
       "trailer_youtube_key": "LeSzEsiVu4g",
       "events": [
@@ -88378,8 +88460,8 @@
         "Thriller"
       ],
       "runtime": 100,
-      "vote_average": 7.0,
-      "vote_count": 2668,
+      "vote_average": 6.964,
+      "vote_count": 2674,
       "imdb_id": "tt27165187",
       "trailer_youtube_key": "u4tgctWuHc0",
       "events": [
@@ -88589,8 +88671,8 @@
         "Crime"
       ],
       "runtime": 131,
-      "vote_average": 6.646,
-      "vote_count": 151,
+      "vote_average": 6.657,
+      "vote_count": 153,
       "imdb_id": "tt27706593",
       "trailer_youtube_key": "GwSvAyaMGMo",
       "events": [
@@ -88695,8 +88777,8 @@
         "Adventure"
       ],
       "runtime": 113,
-      "vote_average": 6.413,
-      "vote_count": 63,
+      "vote_average": 6.469,
+      "vote_count": 64,
       "imdb_id": "tt36454145",
       "trailer_youtube_key": null,
       "events": [
@@ -88766,8 +88848,8 @@
         "Adventure"
       ],
       "runtime": 118,
-      "vote_average": 7.748,
-      "vote_count": 8984,
+      "vote_average": 7.749,
+      "vote_count": 8987,
       "imdb_id": "tt5700672",
       "trailer_youtube_key": "4qm59Rcq1Fw",
       "events": [
@@ -90922,8 +91004,8 @@
         "Romance"
       ],
       "runtime": 129,
-      "vote_average": 7.89,
-      "vote_count": 18834,
+      "vote_average": 7.9,
+      "vote_count": 18835,
       "imdb_id": "tt3783958",
       "trailer_youtube_key": "Zfy4rGzZDes",
       "events": [
@@ -92372,7 +92454,7 @@
         "Thriller"
       ],
       "runtime": 106,
-      "vote_average": 7.629,
+      "vote_average": 7.6,
       "vote_count": 1147,
       "imdb_id": "tt32393988",
       "trailer_youtube_key": "gXjurDkYnEM",
@@ -93399,8 +93481,8 @@
         "Horror"
       ],
       "runtime": 111,
-      "vote_average": 5.743,
-      "vote_count": 1384,
+      "vote_average": 5.7,
+      "vote_count": 1385,
       "imdb_id": "tt1340094",
       "trailer_youtube_key": "4CLE3pWAAr8",
       "events": [
@@ -94199,7 +94281,7 @@
         "Romance"
       ],
       "runtime": 107,
-      "vote_average": 8.204,
+      "vote_average": 8.2,
       "vote_count": 113,
       "imdb_id": "tt37284855",
       "trailer_youtube_key": "bMM-vqUyO3w",
@@ -95301,8 +95383,8 @@
         "Horror"
       ],
       "runtime": 112,
-      "vote_average": 5.7,
-      "vote_count": 240,
+      "vote_average": 5.713,
+      "vote_count": 242,
       "imdb_id": "tt27200708",
       "trailer_youtube_key": "aqYHOsuje1E",
       "events": [
@@ -95371,8 +95453,8 @@
         "Thriller"
       ],
       "runtime": 96,
-      "vote_average": 7.559,
-      "vote_count": 1167,
+      "vote_average": 7.551,
+      "vote_count": 1171,
       "imdb_id": "tt32338669",
       "trailer_youtube_key": "2Iqvbe98Gb4",
       "events": [
@@ -95991,7 +96073,7 @@
       ],
       "runtime": 106,
       "vote_average": 7.025,
-      "vote_count": 11394,
+      "vote_count": 11397,
       "imdb_id": "tt0232500",
       "trailer_youtube_key": "iIU1xlDbbQk",
       "events": [
@@ -96762,8 +96844,8 @@
         "History"
       ],
       "runtime": 121,
-      "vote_average": 8.289,
-      "vote_count": 716,
+      "vote_average": 8.288,
+      "vote_count": 718,
       "imdb_id": "tt31514146",
       "trailer_youtube_key": "10ynpduiRpM",
       "events": [
@@ -99967,7 +100049,7 @@
       ],
       "runtime": 86,
       "vote_average": 6.851,
-      "vote_count": 5028,
+      "vote_count": 5029,
       "imdb_id": "tt3289956",
       "trailer_youtube_key": "BNxsaFCzqxc",
       "events": [
@@ -100242,8 +100324,8 @@
         "Adventure"
       ],
       "runtime": 109,
-      "vote_average": 6.7,
-      "vote_count": 4721,
+      "vote_average": 6.657,
+      "vote_count": 4725,
       "imdb_id": "tt16366836",
       "trailer_youtube_key": "FKBN1qAzW3s",
       "events": [
@@ -101169,8 +101251,8 @@
         "Comedy"
       ],
       "runtime": 124,
-      "vote_average": 8.741,
-      "vote_count": 27,
+      "vote_average": 8.714,
+      "vote_count": 28,
       "imdb_id": "tt37931873",
       "trailer_youtube_key": null,
       "events": [
@@ -101911,7 +101993,7 @@
         "History"
       ],
       "runtime": 105,
-      "vote_average": 7.141,
+      "vote_average": 7.1,
       "vote_count": 103,
       "imdb_id": "tt43706402",
       "trailer_youtube_key": null,
@@ -102658,7 +102740,7 @@
       ],
       "runtime": 100,
       "vote_average": 6.3,
-      "vote_count": 97,
+      "vote_count": 98,
       "imdb_id": "tt6628920",
       "trailer_youtube_key": "UoAf0LNAn30",
       "events": [
@@ -102778,8 +102860,8 @@
         "Crime"
       ],
       "runtime": 97,
-      "vote_average": 5.725,
-      "vote_count": 80,
+      "vote_average": 5.728,
+      "vote_count": 81,
       "imdb_id": "tt36948232",
       "trailer_youtube_key": "LfpPh2pW0Oo",
       "events": [
@@ -103271,8 +103353,8 @@
         "Science Fiction"
       ],
       "runtime": 137,
-      "vote_average": 8.179,
-      "vote_count": 15285,
+      "vote_average": 8.18,
+      "vote_count": 15290,
       "imdb_id": "tt0103064",
       "trailer_youtube_key": "BuBD2s2NmEM",
       "events": [
@@ -103357,8 +103439,8 @@
         "Science Fiction"
       ],
       "runtime": 119,
-      "vote_average": 7.167,
-      "vote_count": 1144,
+      "vote_average": 7.166,
+      "vote_count": 1149,
       "imdb_id": "tt21285562",
       "trailer_youtube_key": "-xSxaE1ClEE",
       "events": [
@@ -103639,7 +103721,7 @@
         "Thriller"
       ],
       "runtime": 111,
-      "vote_average": 6.77,
+      "vote_average": 6.8,
       "vote_count": 1069,
       "imdb_id": "tt11561116",
       "trailer_youtube_key": "ZHRR-1CKYIQ",
@@ -106549,8 +106631,8 @@
         "Science Fiction"
       ],
       "runtime": 91,
-      "vote_average": 8.5,
-      "vote_count": 2,
+      "vote_average": 6.0,
+      "vote_count": 3,
       "imdb_id": "tt23053766",
       "trailer_youtube_key": null,
       "events": [
@@ -108382,8 +108464,8 @@
         "Comedy"
       ],
       "runtime": 130,
-      "vote_average": 7.2,
-      "vote_count": 424,
+      "vote_average": 7.151,
+      "vote_count": 426,
       "imdb_id": "tt32588798",
       "trailer_youtube_key": "5T3wi3NXjnw",
       "events": [
@@ -109234,7 +109316,7 @@
       ],
       "runtime": 105,
       "vote_average": 6.86,
-      "vote_count": 8555,
+      "vote_count": 8556,
       "imdb_id": "tt2381941",
       "trailer_youtube_key": "6vY9UPiI4eQ",
       "events": [
@@ -110576,8 +110658,8 @@
         "Thriller"
       ],
       "runtime": 98,
-      "vote_average": 7.195,
-      "vote_count": 940,
+      "vote_average": 7.189,
+      "vote_count": 941,
       "imdb_id": "tt31192372",
       "trailer_youtube_key": "Krs0VDIjhmE",
       "events": [
@@ -110727,8 +110809,8 @@
         "Action"
       ],
       "runtime": 50,
-      "vote_average": 6.422,
-      "vote_count": 45,
+      "vote_average": 6.435,
+      "vote_count": 46,
       "imdb_id": "tt43679852",
       "trailer_youtube_key": "NEqBkXeEpkk",
       "events": [
@@ -111002,8 +111084,8 @@
         "Action"
       ],
       "runtime": 86,
-      "vote_average": 6.642,
-      "vote_count": 741,
+      "vote_average": 6.637,
+      "vote_count": 742,
       "imdb_id": "tt34564059",
       "trailer_youtube_key": "zz4rsZLcauY",
       "events": [
@@ -111086,8 +111168,8 @@
         "History"
       ],
       "runtime": 128,
-      "vote_average": 7.647,
-      "vote_count": 450,
+      "vote_average": 7.6,
+      "vote_count": 451,
       "imdb_id": "tt36983905",
       "trailer_youtube_key": "lyhCxZN4Ro8",
       "events": [
@@ -111635,7 +111717,7 @@
       ],
       "runtime": 111,
       "vote_average": 7.78,
-      "vote_count": 1120,
+      "vote_count": 1121,
       "imdb_id": "tt28014327",
       "trailer_youtube_key": "om5Un9X720M",
       "events": [
@@ -111982,7 +112064,7 @@
       ],
       "runtime": 127,
       "vote_average": 6.598,
-      "vote_count": 2477,
+      "vote_count": 2478,
       "imdb_id": "tt29268110",
       "trailer_youtube_key": "FU_bAopCcSE",
       "events": [
@@ -112338,8 +112420,8 @@
         "Action"
       ],
       "runtime": 124,
-      "vote_average": 7.936,
-      "vote_count": 5156,
+      "vote_average": 7.937,
+      "vote_count": 5158,
       "imdb_id": "tt0094625",
       "trailer_youtube_key": "Jq4ER-P6NCQ",
       "events": [
@@ -112560,8 +112642,8 @@
         "Thriller"
       ],
       "runtime": 107,
-      "vote_average": 6.7,
-      "vote_count": 134,
+      "vote_average": 6.755,
+      "vote_count": 137,
       "imdb_id": "tt34379051",
       "trailer_youtube_key": "fvnyrBnUx4E",
       "events": [
@@ -112697,8 +112779,8 @@
         "Drama"
       ],
       "runtime": 122,
-      "vote_average": 7.945,
-      "vote_count": 64,
+      "vote_average": 8.0,
+      "vote_count": 67,
       "imdb_id": "tt38058097",
       "trailer_youtube_key": "guKEdb_iRXw",
       "events": [
@@ -113509,8 +113591,8 @@
         "Thriller"
       ],
       "runtime": 96,
-      "vote_average": 7.108,
-      "vote_count": 557,
+      "vote_average": 7.109,
+      "vote_count": 558,
       "imdb_id": "tt31189814",
       "trailer_youtube_key": "1aNywiElPSY",
       "events": [
@@ -114590,8 +114672,8 @@
         "Horror"
       ],
       "runtime": 89,
-      "vote_average": 5.432,
-      "vote_count": 88,
+      "vote_average": 5.382,
+      "vote_count": 89,
       "imdb_id": "tt43640339",
       "trailer_youtube_key": "M1vupS1Tzfg",
       "events": [
@@ -115443,8 +115525,8 @@
         "Romance"
       ],
       "runtime": 95,
-      "vote_average": 5.646,
-      "vote_count": 3275,
+      "vote_average": 5.647,
+      "vote_count": 3276,
       "imdb_id": "tt0117218",
       "trailer_youtube_key": "FFVbS0qm0TI",
       "events": [
@@ -115953,8 +116035,8 @@
         "Thriller"
       ],
       "runtime": 117,
-      "vote_average": 7.911,
-      "vote_count": 376,
+      "vote_average": 7.912,
+      "vote_count": 379,
       "imdb_id": "tt15799564",
       "trailer_youtube_key": "kqxuamKxRTo",
       "events": [
@@ -116129,7 +116211,7 @@
       ],
       "runtime": 149,
       "vote_average": 8.043,
-      "vote_count": 13226,
+      "vote_count": 13228,
       "imdb_id": "tt0062622",
       "trailer_youtube_key": "kR2r-A9H3Kg",
       "events": [
@@ -117085,8 +117167,8 @@
         "War"
       ],
       "runtime": 159,
-      "vote_average": 7.8,
-      "vote_count": 289,
+      "vote_average": 7.821,
+      "vote_count": 290,
       "imdb_id": "tt35511966",
       "trailer_youtube_key": "lBVxKt0gKDY",
       "events": [
@@ -118129,8 +118211,8 @@
         "Adventure"
       ],
       "runtime": 126,
-      "vote_average": 8.111,
-      "vote_count": 333,
+      "vote_average": 8.117,
+      "vote_count": 334,
       "imdb_id": "tt6262770",
       "trailer_youtube_key": "KkYCY5YR12U",
       "events": [
@@ -119398,8 +119480,8 @@
         "Documentary"
       ],
       "runtime": 175,
-      "vote_average": 8.429,
-      "vote_count": 386,
+      "vote_average": 8.407,
+      "vote_count": 397,
       "imdb_id": "tt45368240",
       "trailer_youtube_key": "IEx8D1Wb__U",
       "events": [
@@ -119901,8 +119983,8 @@
         "Thriller"
       ],
       "runtime": 98,
-      "vote_average": 8.1,
-      "vote_count": 920,
+      "vote_average": 8.105,
+      "vote_count": 921,
       "imdb_id": "tt31349844",
       "trailer_youtube_key": "B6Z9MM1LhEA",
       "events": [
@@ -120281,7 +120363,7 @@
       ],
       "runtime": 139,
       "vote_average": 8.438,
-      "vote_count": 33520,
+      "vote_count": 33522,
       "imdb_id": "tt0137523",
       "trailer_youtube_key": "dfeUzm6KF4g",
       "events": [
@@ -120823,8 +120905,8 @@
         "Thriller"
       ],
       "runtime": null,
-      "vote_average": 3.6,
-      "vote_count": 7,
+      "vote_average": 4.125,
+      "vote_count": 8,
       "imdb_id": "tt30851456",
       "trailer_youtube_key": "dVV_i081kI8",
       "events": [
@@ -122420,8 +122502,8 @@
         "Drama"
       ],
       "runtime": 127,
-      "vote_average": 7.536,
-      "vote_count": 5451,
+      "vote_average": 7.537,
+      "vote_count": 5454,
       "imdb_id": "tt0335345",
       "trailer_youtube_key": "ezOafmA21NY",
       "events": [
@@ -123529,7 +123611,7 @@
       ],
       "runtime": 183,
       "vote_average": 7.7,
-      "vote_count": 492,
+      "vote_count": 494,
       "imdb_id": "tt0058279",
       "trailer_youtube_key": "CWcyccePme4",
       "events": [
@@ -125125,8 +125207,8 @@
         "Crime"
       ],
       "runtime": 97,
-      "vote_average": 7.504,
-      "vote_count": 1258,
+      "vote_average": 7.5,
+      "vote_count": 1261,
       "imdb_id": "tt27681354",
       "trailer_youtube_key": "nufP15iN4GE",
       "events": [
@@ -128184,8 +128266,8 @@
         "Thriller"
       ],
       "runtime": 102,
-      "vote_average": 7.937,
-      "vote_count": 1398,
+      "vote_average": 7.93,
+      "vote_count": 1410,
       "imdb_id": "tt7526136",
       "trailer_youtube_key": "UkMuGKqAux4",
       "events": [
@@ -129810,8 +129892,8 @@
         "Adventure"
       ],
       "runtime": 94,
-      "vote_average": 7.5,
-      "vote_count": 2767,
+      "vote_average": 7.524,
+      "vote_count": 2775,
       "imdb_id": "tt35538033",
       "trailer_youtube_key": "mNd1gb19A-c",
       "events": [
@@ -130207,8 +130289,8 @@
         "Mystery"
       ],
       "runtime": 111,
-      "vote_average": 6.784,
-      "vote_count": 190,
+      "vote_average": 6.77,
+      "vote_count": 191,
       "imdb_id": "tt32358390",
       "trailer_youtube_key": "m8vcBN8uza8",
       "events": [
@@ -130343,8 +130425,8 @@
         "Family"
       ],
       "runtime": 85,
-      "vote_average": 7.2,
-      "vote_count": 661,
+      "vote_average": 7.148,
+      "vote_count": 662,
       "imdb_id": "tt0092106",
       "trailer_youtube_key": "OtgnqWLYqHo",
       "events": [
@@ -130667,8 +130749,8 @@
         "Comedy"
       ],
       "runtime": 112,
-      "vote_average": 5.755,
-      "vote_count": 102,
+      "vote_average": 5.796,
+      "vote_count": 103,
       "imdb_id": "tt16478058",
       "trailer_youtube_key": "PuNATO-6a9U",
       "events": [
@@ -131288,7 +131370,7 @@
       ],
       "runtime": 83,
       "vote_average": 7.929,
-      "vote_count": 4180,
+      "vote_count": 4181,
       "imdb_id": "tt0113568",
       "trailer_youtube_key": "R1K__7QhLaA",
       "events": [
@@ -132004,8 +132086,8 @@
         "Documentary"
       ],
       "runtime": 238,
-      "vote_average": 6.7,
-      "vote_count": 50,
+      "vote_average": 6.765,
+      "vote_count": 51,
       "imdb_id": "tt27041231",
       "trailer_youtube_key": "eY_8SyndC10",
       "events": [
@@ -132500,7 +132582,7 @@
         "Family"
       ],
       "runtime": 81,
-      "vote_average": 7.243,
+      "vote_average": 7.2,
       "vote_count": 68,
       "imdb_id": "tt36841161",
       "trailer_youtube_key": "daZMq0AyOMc",
@@ -133181,8 +133263,8 @@
         "Thriller"
       ],
       "runtime": 114,
-      "vote_average": 7.0,
-      "vote_count": 152,
+      "vote_average": 7.042,
+      "vote_count": 153,
       "imdb_id": "tt10794054",
       "trailer_youtube_key": "7YpuMymmiJ8",
       "events": [
@@ -133991,7 +134073,7 @@
       ],
       "runtime": 126,
       "vote_average": 7.236,
-      "vote_count": 8997,
+      "vote_count": 8999,
       "imdb_id": "tt0096895",
       "trailer_youtube_key": "ygK7sAavO0c",
       "events": [
@@ -135958,7 +136040,7 @@
       ],
       "runtime": 104,
       "vote_average": 7.268,
-      "vote_count": 5699,
+      "vote_count": 5701,
       "imdb_id": "tt4116284",
       "trailer_youtube_key": "rGQUKzSDhrg",
       "events": [
@@ -136467,8 +136549,8 @@
         "Mystery"
       ],
       "runtime": 77,
-      "vote_average": 7.521,
-      "vote_count": 1340,
+      "vote_average": 7.522,
+      "vote_count": 1342,
       "imdb_id": "tt0106364",
       "trailer_youtube_key": "imtYrQEZ4H8",
       "events": [
@@ -137563,8 +137645,8 @@
         "Crime"
       ],
       "runtime": 110,
-      "vote_average": 6.661,
-      "vote_count": 545,
+      "vote_average": 6.665,
+      "vote_count": 547,
       "imdb_id": "tt34206385",
       "trailer_youtube_key": "C0NZa01qTRU",
       "events": [
@@ -138675,8 +138757,8 @@
         "Fantasy"
       ],
       "runtime": 162,
-      "vote_average": 6.904,
-      "vote_count": 3367,
+      "vote_average": 6.903,
+      "vote_count": 3371,
       "imdb_id": "tt1262426",
       "trailer_youtube_key": "pqi45Qhq3CI",
       "events": [
@@ -139670,8 +139752,8 @@
         "Drama"
       ],
       "runtime": 131,
-      "vote_average": 8.153,
-      "vote_count": 12010,
+      "vote_average": 8.154,
+      "vote_count": 12011,
       "imdb_id": "tt1745960",
       "trailer_youtube_key": "Klc__shdj88",
       "events": [
@@ -140400,7 +140482,7 @@
         "Mystery"
       ],
       "runtime": 120,
-      "vote_average": 9.083,
+      "vote_average": 9.1,
       "vote_count": 6,
       "imdb_id": "tt18270542",
       "trailer_youtube_key": "oAmCTknTA6I",
@@ -140669,7 +140751,7 @@
       ],
       "runtime": 112,
       "vote_average": 7.825,
-      "vote_count": 782,
+      "vote_count": 784,
       "imdb_id": "tt22526100",
       "trailer_youtube_key": "xwdamnfS6IM",
       "events": [
@@ -140788,8 +140870,8 @@
         "Thriller"
       ],
       "runtime": 112,
-      "vote_average": 6.532,
-      "vote_count": 110,
+      "vote_average": 6.545,
+      "vote_count": 111,
       "imdb_id": "tt35856037",
       "trailer_youtube_key": "uEcoV-ngH38",
       "events": [
@@ -141217,14 +141299,14 @@
       "original_title": "I Play Rocky",
       "original_language": "en",
       "primary_release_date": "2026-11-06",
-      "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+      "poster_path": "/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
       "genres": [
         "Drama",
         "History"
       ],
       "runtime": 128,
       "vote_average": 8.3,
-      "vote_count": 118,
+      "vote_count": 119,
       "imdb_id": "tt11995650",
       "trailer_youtube_key": "jq5oCjhQtIc",
       "events": [
@@ -142335,7 +142417,7 @@
       ],
       "runtime": 181,
       "vote_average": 8.247,
-      "vote_count": 29608,
+      "vote_count": 29609,
       "imdb_id": "tt4154796",
       "trailer_youtube_key": "L2NAh3CIdig",
       "events": [
@@ -143863,8 +143945,8 @@
         "Thriller"
       ],
       "runtime": 115,
-      "vote_average": 7.0,
-      "vote_count": 62,
+      "vote_average": 6.992,
+      "vote_count": 64,
       "imdb_id": "tt34385689",
       "trailer_youtube_key": "dUxQ3ltEEwU",
       "events": [
@@ -144191,8 +144273,8 @@
         "Romance"
       ],
       "runtime": 130,
-      "vote_average": 6.066,
-      "vote_count": 1450,
+      "vote_average": 6.065,
+      "vote_count": 1451,
       "imdb_id": "tt0371246",
       "trailer_youtube_key": "GtzwDv0lrBg",
       "events": [
@@ -144879,8 +144961,8 @@
         "Crime"
       ],
       "runtime": 101,
-      "vote_average": 6.582,
-      "vote_count": 642,
+      "vote_average": 6.581,
+      "vote_count": 645,
       "imdb_id": "tt6933238",
       "trailer_youtube_key": "B3tR6qQjbgI",
       "events": [
@@ -146464,8 +146546,8 @@
         "Action"
       ],
       "runtime": 135,
-      "vote_average": 7.633,
-      "vote_count": 338,
+      "vote_average": 7.635,
+      "vote_count": 340,
       "imdb_id": "tt34384661",
       "trailer_youtube_key": "XbWoyfA44qA",
       "events": [
@@ -149009,8 +149091,8 @@
         "Crime"
       ],
       "runtime": 106,
-      "vote_average": 7.245,
-      "vote_count": 55,
+      "vote_average": 7.2,
+      "vote_count": 56,
       "imdb_id": "tt14129116",
       "trailer_youtube_key": "2AMYg6UmmjM",
       "events": [
@@ -149849,7 +149931,7 @@
         "Drama"
       ],
       "runtime": 100,
-      "vote_average": 8.288,
+      "vote_average": 8.3,
       "vote_count": 73,
       "imdb_id": "tt39094466",
       "trailer_youtube_key": "DeIUm7m_4q4",
@@ -150268,13 +150350,13 @@
       "original_title": "가능한 사랑",
       "original_language": "ko",
       "primary_release_date": "2026-09-23",
-      "poster_path": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "poster_path": "/pkDKSTElSxp1lDksHElwlrnRQcf.jpg",
       "genres": [
         "Drama"
       ],
       "runtime": 167,
-      "vote_average": 7.152,
-      "vote_count": 122,
+      "vote_average": 7.156,
+      "vote_count": 125,
       "imdb_id": "tt37803364",
       "trailer_youtube_key": "zd3qXH9qN70",
       "events": [
@@ -152518,8 +152600,8 @@
         "Thriller"
       ],
       "runtime": 117,
-      "vote_average": 6.951,
-      "vote_count": 837,
+      "vote_average": 6.95,
+      "vote_count": 839,
       "imdb_id": "tt32261958",
       "trailer_youtube_key": "xdPMKhjMSFs",
       "events": [
@@ -153437,8 +153519,8 @@
         "Comedy"
       ],
       "runtime": 78,
-      "vote_average": 4.5,
-      "vote_count": 51,
+      "vote_average": 4.394,
+      "vote_count": 52,
       "imdb_id": "tt43750202",
       "trailer_youtube_key": "8m_tYyAG3Ps",
       "events": [
@@ -153856,8 +153938,8 @@
         "Documentary"
       ],
       "runtime": 91,
-      "vote_average": 6.675,
-      "vote_count": 40,
+      "vote_average": 6.537,
+      "vote_count": 41,
       "imdb_id": "tt44568097",
       "trailer_youtube_key": "2Xn881UkR3s",
       "events": [
@@ -154378,8 +154460,8 @@
         "Comedy"
       ],
       "runtime": 159,
-      "vote_average": 8.1,
-      "vote_count": 28,
+      "vote_average": 8.069,
+      "vote_count": 29,
       "imdb_id": "tt44090278",
       "trailer_youtube_key": "SQp3Li13tw0",
       "events": [
@@ -154536,7 +154618,7 @@
         "Thriller"
       ],
       "runtime": 103,
-      "vote_average": 6.68,
+      "vote_average": 6.679,
       "vote_count": 2152,
       "imdb_id": "tt14858658",
       "trailer_youtube_key": "jmCCQ80iAf8",
@@ -154812,7 +154894,7 @@
       ],
       "runtime": 132,
       "vote_average": 6.906,
-      "vote_count": 2996,
+      "vote_count": 2997,
       "imdb_id": "tt16426418",
       "trailer_youtube_key": "-2N3hmRmwHQ",
       "events": [
@@ -154868,8 +154950,8 @@
         "Drama"
       ],
       "runtime": null,
-      "vote_average": 6.25,
-      "vote_count": 16,
+      "vote_average": 6.235,
+      "vote_count": 17,
       "imdb_id": "tt43738050",
       "trailer_youtube_key": "oDBUdMDfq30",
       "events": [
@@ -155282,8 +155364,8 @@
         "Adventure"
       ],
       "runtime": 106,
-      "vote_average": 6.54,
-      "vote_count": 2275,
+      "vote_average": 6.539,
+      "vote_count": 2276,
       "imdb_id": "tt6654210",
       "trailer_youtube_key": "a3RDnD9YVxA",
       "events": [
@@ -156175,7 +156257,7 @@
       "title": "The Hedonist",
       "original_title": "The Hedonist",
       "original_language": "en",
-      "primary_release_date": "2027-01-13",
+      "primary_release_date": "2026-12-03",
       "poster_path": "/j2t1BzgqKszVREDAwrp4CbR7t0g.jpg",
       "genres": [
         "Comedy"
@@ -156252,8 +156334,8 @@
         "Drama"
       ],
       "runtime": 116,
-      "vote_average": 7.22,
-      "vote_count": 2096,
+      "vote_average": 7.219,
+      "vote_count": 2097,
       "imdb_id": "tt9466114",
       "trailer_youtube_key": "pz6qx4n2Ewc",
       "events": [
@@ -156454,7 +156536,7 @@
       ],
       "runtime": 103,
       "vote_average": 6.888,
-      "vote_count": 3362,
+      "vote_count": 3363,
       "imdb_id": "tt13375076",
       "trailer_youtube_key": "YJXqvnT_rsk",
       "events": [
@@ -156536,8 +156618,8 @@
         "Science Fiction"
       ],
       "runtime": 142,
-      "vote_average": 7.128,
-      "vote_count": 6873,
+      "vote_average": 7.127,
+      "vote_count": 6876,
       "imdb_id": "tt17526714",
       "trailer_youtube_key": "lR5nlovVgvQ",
       "events": [
@@ -157328,8 +157410,8 @@
         "Drama"
       ],
       "runtime": 127,
-      "vote_average": 6.8,
-      "vote_count": 12,
+      "vote_average": 6.9,
+      "vote_count": 14,
       "imdb_id": "tt36415529",
       "trailer_youtube_key": "I6tMFYT9s7E",
       "events": [
@@ -157653,8 +157735,8 @@
         "Science Fiction"
       ],
       "runtime": 129,
-      "vote_average": 7.5,
-      "vote_count": 546,
+      "vote_average": 7.466,
+      "vote_count": 548,
       "imdb_id": "tt31450459",
       "trailer_youtube_key": "job8V254NAE",
       "events": [
@@ -157799,7 +157881,7 @@
       ],
       "runtime": 114,
       "vote_average": 7.759,
-      "vote_count": 14040,
+      "vote_count": 14041,
       "imdb_id": "tt0246578",
       "trailer_youtube_key": "iVdehGAy4zA",
       "events": [
@@ -158676,7 +158758,7 @@
         "Crime"
       ],
       "runtime": 120,
-      "vote_average": 8.636,
+      "vote_average": 8.6,
       "vote_count": 11,
       "imdb_id": "tt32321285",
       "trailer_youtube_key": "d7NLG3IfowQ",
@@ -159065,7 +159147,7 @@
       ],
       "runtime": 112,
       "vote_average": 7.349,
-      "vote_count": 7798,
+      "vote_count": 7800,
       "imdb_id": "tt4975722",
       "trailer_youtube_key": "9NJj12tJzqc",
       "events": [
@@ -159176,8 +159258,8 @@
         "Thriller"
       ],
       "runtime": 112,
-      "vote_average": 6.431,
-      "vote_count": 1997,
+      "vote_average": 6.432,
+      "vote_count": 2000,
       "imdb_id": "tt4712810",
       "trailer_youtube_key": "lLWESUfW-0A",
       "events": [
@@ -160087,8 +160169,8 @@
         "Family"
       ],
       "runtime": 76,
-      "vote_average": 7.9,
-      "vote_count": 10996,
+      "vote_average": 7.86,
+      "vote_count": 10997,
       "imdb_id": "tt0107688",
       "trailer_youtube_key": "IoYahD_xNR0",
       "events": [
@@ -161193,7 +161275,7 @@
       "original_title": "Bunker",
       "original_language": "en",
       "primary_release_date": "2026-12-11",
-      "poster_path": "/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
+      "poster_path": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
       "genres": [
         "Drama",
         "Thriller"
@@ -164388,8 +164470,8 @@
         "Drama"
       ],
       "runtime": 109,
-      "vote_average": 6.7,
-      "vote_count": 271,
+      "vote_average": 6.73,
+      "vote_count": 272,
       "imdb_id": "tt34384900",
       "trailer_youtube_key": "HzGx48E64Xg",
       "events": [
@@ -164905,8 +164987,8 @@
         "Thriller"
       ],
       "runtime": 113,
-      "vote_average": 6.8,
-      "vote_count": 248,
+      "vote_average": 6.784,
+      "vote_count": 255,
       "imdb_id": "tt37510326",
       "trailer_youtube_key": "R8ANzYpaZaY",
       "events": [
@@ -165066,8 +165148,8 @@
         "Comedy"
       ],
       "runtime": 105,
-      "vote_average": 7.568,
-      "vote_count": 118,
+      "vote_average": 7.578,
+      "vote_count": 129,
       "imdb_id": "tt29611136",
       "trailer_youtube_key": "kA9NfV4pM_Q",
       "events": [
@@ -165274,7 +165356,7 @@
       ],
       "runtime": 144,
       "vote_average": 7.581,
-      "vote_count": 12318,
+      "vote_count": 12320,
       "imdb_id": "tt0381061",
       "trailer_youtube_key": "p7D4U5YsZlM",
       "events": [
@@ -165584,8 +165666,8 @@
         "Adventure"
       ],
       "runtime": 127,
-      "vote_average": 7.45,
-      "vote_count": 705,
+      "vote_average": 7.44,
+      "vote_count": 708,
       "imdb_id": "tt28498219",
       "trailer_youtube_key": "7xfqITrMDcI",
       "events": [
@@ -165845,7 +165927,7 @@
         "Drama",
         "Crime"
       ],
-      "runtime": 164,
+      "runtime": 167,
       "vote_average": 6.1,
       "vote_count": 14,
       "imdb_id": "tt21188986",
@@ -166709,7 +166791,7 @@
         "Drama"
       ],
       "runtime": 150,
-      "vote_average": 8.048,
+      "vote_average": 8.0,
       "vote_count": 21,
       "imdb_id": "tt39390582",
       "trailer_youtube_key": "YpGhCA2X3gU",
@@ -167197,7 +167279,7 @@
         "Thriller"
       ],
       "runtime": 99,
-      "vote_average": 5.4,
+      "vote_average": 5.39,
       "vote_count": 73,
       "imdb_id": "tt29256561",
       "trailer_youtube_key": "5ckqV_uf8E0",
@@ -167265,8 +167347,8 @@
         "Thriller"
       ],
       "runtime": 96,
-      "vote_average": 6.002,
-      "vote_count": 2841,
+      "vote_average": 6.003,
+      "vote_count": 2842,
       "imdb_id": "tt0115798",
       "trailer_youtube_key": "rhhI_qYOacw",
       "events": [
@@ -168182,8 +168264,8 @@
         "Romance"
       ],
       "runtime": 132,
-      "vote_average": 7.229,
-      "vote_count": 194,
+      "vote_average": 7.228,
+      "vote_count": 195,
       "imdb_id": "tt13609648",
       "trailer_youtube_key": "OFLyW0lxFU0",
       "events": [
@@ -169696,7 +169778,7 @@
         "Romance"
       ],
       "runtime": 91,
-      "vote_average": 4.8,
+      "vote_average": 4.75,
       "vote_count": 12,
       "imdb_id": "tt31383175",
       "trailer_youtube_key": "lvW8JtqjqYc",
@@ -170264,8 +170346,8 @@
         "History"
       ],
       "runtime": 108,
-      "vote_average": 8.5,
-      "vote_count": 2,
+      "vote_average": 6.0,
+      "vote_count": 3,
       "imdb_id": "tt43682722",
       "trailer_youtube_key": "xO92LnyDxQg",
       "events": [
@@ -170479,8 +170561,8 @@
         "Romance"
       ],
       "runtime": 105,
-      "vote_average": 7.97,
-      "vote_count": 33,
+      "vote_average": 7.943,
+      "vote_count": 35,
       "imdb_id": "tt39850240",
       "trailer_youtube_key": "3hwFBZ6475g",
       "events": [
@@ -170509,8 +170591,8 @@
         "Crime"
       ],
       "runtime": 106,
-      "vote_average": 6.8,
-      "vote_count": 807,
+      "vote_average": 6.778,
+      "vote_count": 809,
       "imdb_id": "tt31049299",
       "trailer_youtube_key": "ZkN2M4ODdys",
       "events": [
@@ -171099,7 +171181,7 @@
         "Horror"
       ],
       "runtime": 95,
-      "vote_average": 6.392,
+      "vote_average": 6.4,
       "vote_count": 3633,
       "imdb_id": "tt0080761",
       "trailer_youtube_key": "8nYuu5jpWVs",
@@ -171366,7 +171448,7 @@
       "original_title": "Monster Mia",
       "original_language": "en",
       "primary_release_date": "2026-09-03",
-      "poster_path": "/rlAFhlAdaUoujDxWRxBCVwM8esY.jpg",
+      "poster_path": "/t6XnZqHGq6dCLixjHTjEb0q73tX.jpg",
       "genres": [
         "Animation",
         "Fantasy",
@@ -171545,8 +171627,8 @@
         "War"
       ],
       "runtime": 141,
-      "vote_average": 8.681,
-      "vote_count": 69,
+      "vote_average": 8.7,
+      "vote_count": 70,
       "imdb_id": "tt34386754",
       "trailer_youtube_key": "TYKHXxCdGiU",
       "events": [
@@ -171599,8 +171681,8 @@
         "Horror"
       ],
       "runtime": 93,
-      "vote_average": 6.579,
-      "vote_count": 727,
+      "vote_average": 6.6,
+      "vote_count": 732,
       "imdb_id": "tt36586020",
       "trailer_youtube_key": "-mnTITqqiT0",
       "events": [
@@ -171868,8 +171950,8 @@
         "Thriller"
       ],
       "runtime": 116,
-      "vote_average": 7.1,
-      "vote_count": 12,
+      "vote_average": 7.231,
+      "vote_count": 13,
       "imdb_id": "tt47657999",
       "trailer_youtube_key": "GgGNG9XEJds",
       "events": [
@@ -172523,7 +172605,7 @@
       "vote_average": 6.857,
       "vote_count": 21,
       "imdb_id": "tt38775487",
-      "trailer_youtube_key": null,
+      "trailer_youtube_key": "ALXUTDhSm18",
       "events": [
         {
           "date": "2026-10-09",
@@ -176100,8 +176182,8 @@
         "Music"
       ],
       "runtime": 98,
-      "vote_average": 8.5,
-      "vote_count": 2,
+      "vote_average": 6.0,
+      "vote_count": 3,
       "imdb_id": "tt37108970",
       "trailer_youtube_key": "s6NUEu1x64I",
       "events": [
@@ -176208,8 +176290,8 @@
         "Romance"
       ],
       "runtime": 130,
-      "vote_average": 7.276,
-      "vote_count": 1626,
+      "vote_average": 7.277,
+      "vote_count": 1627,
       "imdb_id": "tt31434030",
       "trailer_youtube_key": "hverb7siYJ8",
       "events": [
@@ -176590,8 +176672,8 @@
         "Horror"
       ],
       "runtime": 13,
-      "vote_average": 7.4,
-      "vote_count": 18,
+      "vote_average": 7.421,
+      "vote_count": 19,
       "imdb_id": "tt49058294",
       "trailer_youtube_key": null,
       "events": [
@@ -177202,8 +177284,8 @@
         "Science Fiction"
       ],
       "runtime": 109,
-      "vote_average": 7.55,
-      "vote_count": 606,
+      "vote_average": 7.551,
+      "vote_count": 616,
       "imdb_id": "tt34890576",
       "trailer_youtube_key": "f7jlCqdtwdM",
       "events": [
@@ -179776,8 +179858,8 @@
         "Comedy"
       ],
       "runtime": 100,
-      "vote_average": 4.5,
-      "vote_count": 8,
+      "vote_average": 4.333,
+      "vote_count": 9,
       "imdb_id": "tt42588704",
       "trailer_youtube_key": "IsGccGqcNNE",
       "events": [
@@ -180356,8 +180438,8 @@
         "Thriller"
       ],
       "runtime": 95,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 8.0,
+      "vote_count": 1,
       "imdb_id": "tt41568029",
       "trailer_youtube_key": "dwuXRSyM1ok",
       "events": [
@@ -182024,8 +182106,8 @@
         "Family"
       ],
       "runtime": 104,
-      "vote_average": 7.972,
-      "vote_count": 1874,
+      "vote_average": 7.973,
+      "vote_count": 1877,
       "imdb_id": "tt8864596",
       "trailer_youtube_key": "jaVcDaozGgc",
       "events": [
@@ -182573,7 +182655,7 @@
       ],
       "runtime": 102,
       "vote_average": 7.399,
-      "vote_count": 13089,
+      "vote_count": 13092,
       "imdb_id": "tt0144084",
       "trailer_youtube_key": "81mibtQWWBg",
       "events": [
@@ -185340,7 +185422,7 @@
         "Action"
       ],
       "runtime": 100,
-      "vote_average": 5.5,
+      "vote_average": 5.438,
       "vote_count": 177,
       "imdb_id": "tt32268992",
       "trailer_youtube_key": "u5qW1gMMSVI",
@@ -185764,8 +185846,8 @@
         "Fantasy"
       ],
       "runtime": 120,
-      "vote_average": 6.4,
-      "vote_count": 528,
+      "vote_average": 6.434,
+      "vote_count": 534,
       "imdb_id": "tt27419420",
       "trailer_youtube_key": "U6sbm1OaJb8",
       "events": [
@@ -186836,7 +186918,7 @@
       "original_title": "L'Espèce explosive",
       "original_language": "fr",
       "primary_release_date": "2026-10-07",
-      "poster_path": "/myXEa3yLlTrZF28diJ5AnXo9Wvz.jpg",
+      "poster_path": "/hOB3qNerOdWvDrJcn9rfA4SvNNs.jpg",
       "genres": [
         "Comedy"
       ],
@@ -186876,8 +186958,8 @@
         "Comedy"
       ],
       "runtime": 111,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 6.0,
+      "vote_count": 1,
       "imdb_id": "tt31456607",
       "trailer_youtube_key": "X4zhhkpI3oY",
       "events": [
@@ -187032,8 +187114,8 @@
         "Thriller"
       ],
       "runtime": 106,
-      "vote_average": 7.113,
-      "vote_count": 328,
+      "vote_average": 7.161,
+      "vote_count": 344,
       "imdb_id": "tt28535715",
       "trailer_youtube_key": "1dyCLoB0-nA",
       "events": [
@@ -189470,7 +189552,7 @@
       ],
       "runtime": 125,
       "vote_average": 8.537,
-      "vote_count": 19345,
+      "vote_count": 19348,
       "imdb_id": "tt0245429",
       "trailer_youtube_key": "GAp2_0JJskk",
       "events": [
@@ -189644,7 +189726,7 @@
       ],
       "runtime": 123,
       "vote_average": 6.911,
-      "vote_count": 1901,
+      "vote_count": 1902,
       "imdb_id": "tt0899043",
       "trailer_youtube_key": "DCWcK4c-F8Q",
       "events": [
@@ -191044,8 +191126,8 @@
         "History"
       ],
       "runtime": 133,
-      "vote_average": 7.0,
-      "vote_count": 2,
+      "vote_average": 7.167,
+      "vote_count": 3,
       "imdb_id": "tt26758789",
       "trailer_youtube_key": null,
       "events": [
@@ -191794,7 +191876,7 @@
         "Thriller"
       ],
       "runtime": 103,
-      "vote_average": 6.098,
+      "vote_average": 6.1,
       "vote_count": 1114,
       "imdb_id": "tt4216984",
       "trailer_youtube_key": "kAw4PH2IQgo",
@@ -192320,8 +192402,8 @@
         "Comedy"
       ],
       "runtime": 103,
-      "vote_average": 6.731,
-      "vote_count": 3343,
+      "vote_average": 6.73,
+      "vote_count": 3345,
       "imdb_id": "tt26047818",
       "trailer_youtube_key": "biOxRfgF8Rs",
       "events": [
@@ -192499,7 +192581,7 @@
       ],
       "runtime": 159,
       "vote_average": 7.48,
-      "vote_count": 7521,
+      "vote_count": 7524,
       "imdb_id": "tt0120663",
       "trailer_youtube_key": "qku0sbMkFZo",
       "events": [
@@ -192558,7 +192640,7 @@
       "vote_average": 0,
       "vote_count": 0,
       "imdb_id": "tt39308609",
-      "trailer_youtube_key": null,
+      "trailer_youtube_key": "Yu7aKPaO_p8",
       "events": [
         {
           "date": "2026-10-20",
@@ -193682,8 +193764,8 @@
         "Drama"
       ],
       "runtime": 148,
-      "vote_average": 6.575,
-      "vote_count": 4947,
+      "vote_average": 6.574,
+      "vote_count": 4949,
       "imdb_id": "tt9218128",
       "trailer_youtube_key": "TQwSz88ITAE",
       "events": [
@@ -195875,8 +195957,8 @@
         "Drama"
       ],
       "runtime": 129,
-      "vote_average": 7.503,
-      "vote_count": 180,
+      "vote_average": 7.505,
+      "vote_count": 185,
       "imdb_id": "tt36413910",
       "trailer_youtube_key": "F6YDzPfjH4I",
       "events": [
@@ -197594,8 +197676,8 @@
         "History"
       ],
       "runtime": 123,
-      "vote_average": 6.686,
-      "vote_count": 3067,
+      "vote_average": 6.7,
+      "vote_count": 3068,
       "imdb_id": "tt0422720",
       "trailer_youtube_key": "fD7Uu2UU_nU",
       "events": [
@@ -198426,8 +198508,8 @@
         "Fantasy"
       ],
       "runtime": 127,
-      "vote_average": 6.025,
-      "vote_count": 730,
+      "vote_average": 6.028,
+      "vote_count": 731,
       "imdb_id": "tt30851137",
       "trailer_youtube_key": "-oLJmEFK14k",
       "events": [
@@ -199092,8 +199174,8 @@
         "Fantasy"
       ],
       "runtime": 132,
-      "vote_average": 8.453,
-      "vote_count": 348,
+      "vote_average": 8.5,
+      "vote_count": 349,
       "imdb_id": "tt2056785",
       "trailer_youtube_key": "bJQGtSeLPII",
       "events": [
@@ -199687,8 +199769,8 @@
         "Drama"
       ],
       "runtime": 20,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 8.0,
+      "vote_count": 1,
       "imdb_id": null,
       "trailer_youtube_key": "1GU54rdWXT4",
       "events": [
@@ -201754,7 +201836,7 @@
     },
     {
       "tmdb_id": 1688795,
-      "title": "TOMORROW X TOGETHER WORLD TOUR 'ACT : TOMORROW'",
+      "title": "TOMORROW X TOGETHER WORLD TOUR [ACT : TOMORROW] IN CINEMAS",
       "original_title": "투모로우바이투게더 월드 투어 ‘액트 : 투모로우'",
       "original_language": "ko",
       "primary_release_date": "2026-10-24",
@@ -202917,8 +202999,8 @@
         "Comedy"
       ],
       "runtime": 108,
-      "vote_average": 7.425,
-      "vote_count": 40,
+      "vote_average": 7.415,
+      "vote_count": 41,
       "imdb_id": "tt2321555",
       "trailer_youtube_key": "tkZpcypT8Z4",
       "events": [
@@ -203015,8 +203097,8 @@
         "Comedy"
       ],
       "runtime": 132,
-      "vote_average": 6.5,
-      "vote_count": 14,
+      "vote_average": 6.1,
+      "vote_count": 15,
       "imdb_id": "tt43741215",
       "trailer_youtube_key": "kLFZrwE4b7M",
       "events": [
@@ -204404,8 +204486,8 @@
         "Horror"
       ],
       "runtime": 150,
-      "vote_average": 7.6,
-      "vote_count": 4133,
+      "vote_average": 7.587,
+      "vote_count": 4136,
       "imdb_id": "tt1312221",
       "trailer_youtube_key": "9WZllcEgWrM",
       "events": [
@@ -204882,7 +204964,7 @@
         "Drama"
       ],
       "runtime": 193,
-      "vote_average": 7.4,
+      "vote_average": 7.451,
       "vote_count": 82,
       "imdb_id": "tt27988879",
       "trailer_youtube_key": "AYkPRN874m8",
@@ -205689,8 +205771,8 @@
         "Thriller"
       ],
       "runtime": 97,
-      "vote_average": 7.0,
-      "vote_count": 76,
+      "vote_average": 7.084,
+      "vote_count": 77,
       "imdb_id": "tt9213874",
       "trailer_youtube_key": "9MeILB0M274",
       "events": [
@@ -207610,8 +207692,8 @@
         "Comedy"
       ],
       "runtime": 107,
-      "vote_average": 6.119,
-      "vote_count": 63,
+      "vote_average": 6.1,
+      "vote_count": 65,
       "imdb_id": "tt38504402",
       "trailer_youtube_key": "XjUt3Fv_f-Y",
       "events": [
@@ -207781,8 +207863,8 @@
         "Horror"
       ],
       "runtime": 96,
-      "vote_average": 6.15,
-      "vote_count": 283,
+      "vote_average": 6.164,
+      "vote_count": 284,
       "imdb_id": "tt37522541",
       "trailer_youtube_key": "BIEzwpyawtw",
       "events": [
@@ -208033,7 +208115,7 @@
         "Crime"
       ],
       "runtime": 122,
-      "vote_average": 6.254,
+      "vote_average": 6.3,
       "vote_count": 142,
       "imdb_id": "tt38793125",
       "trailer_youtube_key": "8hVLhaK619k",
@@ -208221,7 +208303,7 @@
         "Documentary"
       ],
       "runtime": 115,
-      "vote_average": 6.333,
+      "vote_average": 6.3,
       "vote_count": 6,
       "imdb_id": "tt38691481",
       "trailer_youtube_key": "q6XUlPdTuto",
@@ -208988,7 +209070,7 @@
       ],
       "runtime": 162,
       "vote_average": 7.416,
-      "vote_count": 15669,
+      "vote_count": 15671,
       "imdb_id": "tt7131622",
       "trailer_youtube_key": "vKgITiP1UMg",
       "events": [
@@ -210189,8 +210271,8 @@
         "Thriller"
       ],
       "runtime": 99,
-      "vote_average": 6.6,
-      "vote_count": 297,
+      "vote_average": 6.611,
+      "vote_count": 298,
       "imdb_id": "tt13611778",
       "trailer_youtube_key": "aHrMFtt40_Q",
       "events": [
@@ -210833,8 +210915,8 @@
         "Mystery"
       ],
       "runtime": 28,
-      "vote_average": 6.648,
-      "vote_count": 159,
+      "vote_average": 6.66,
+      "vote_count": 162,
       "imdb_id": "tt50389959",
       "trailer_youtube_key": null,
       "events": [
@@ -214365,8 +214447,8 @@
         "Comedy"
       ],
       "runtime": 115,
-      "vote_average": 7.492,
-      "vote_count": 258,
+      "vote_average": 7.49,
+      "vote_count": 259,
       "imdb_id": "tt38773219",
       "trailer_youtube_key": "D-n-lqKVr78",
       "events": [
@@ -215512,8 +215594,8 @@
         "Family"
       ],
       "runtime": 99,
-      "vote_average": 6.838,
-      "vote_count": 148,
+      "vote_average": 6.826,
+      "vote_count": 149,
       "imdb_id": "tt2347285",
       "trailer_youtube_key": "SlB3K_PS7Hc",
       "events": [
@@ -215596,8 +215678,8 @@
         "Drama"
       ],
       "runtime": 94,
-      "vote_average": 6.9,
-      "vote_count": 23,
+      "vote_average": 6.3,
+      "vote_count": 35,
       "imdb_id": "tt34382912",
       "trailer_youtube_key": "2ZW9QDB_PHA",
       "events": [
@@ -215901,7 +215983,7 @@
       ],
       "runtime": 132,
       "vote_average": 7.899,
-      "vote_count": 16249,
+      "vote_count": 16250,
       "imdb_id": "tt0434409",
       "trailer_youtube_key": "krWn5ta9RG4",
       "events": [
@@ -216168,8 +216250,8 @@
         "Thriller"
       ],
       "runtime": 94,
-      "vote_average": 6.378,
-      "vote_count": 1478,
+      "vote_average": 6.381,
+      "vote_count": 1482,
       "imdb_id": "tt30988739",
       "trailer_youtube_key": "n_56L6WzLT8",
       "events": [
@@ -217310,8 +217392,8 @@
         "Animation"
       ],
       "runtime": 96,
-      "vote_average": 7.957,
-      "vote_count": 3408,
+      "vote_average": 7.956,
+      "vote_count": 3411,
       "imdb_id": "tt14205554",
       "trailer_youtube_key": "AzCAwdp1uIQ",
       "events": [
@@ -217471,7 +217553,7 @@
       "original_title": "Sárkányok Kabul felett",
       "original_language": "hu",
       "primary_release_date": "2025-11-20",
-      "poster_path": "/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+      "poster_path": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
       "genres": [
         "Action",
         "History",
@@ -217479,8 +217561,8 @@
         "War"
       ],
       "runtime": 97,
-      "vote_average": 6.4,
-      "vote_count": 4,
+      "vote_average": 4.917,
+      "vote_count": 6,
       "imdb_id": "tt34375721",
       "trailer_youtube_key": "N7Gu6GUfazA",
       "events": [
@@ -217817,8 +217899,8 @@
         "Thriller"
       ],
       "runtime": 142,
-      "vote_average": 8.4,
-      "vote_count": 1644,
+      "vote_average": 8.362,
+      "vote_count": 1646,
       "imdb_id": "tt34610311",
       "trailer_youtube_key": "HZXVnn6GnVM",
       "events": [
@@ -217881,7 +217963,7 @@
       ],
       "runtime": 102,
       "vote_average": 6.959,
-      "vote_count": 110,
+      "vote_count": 111,
       "imdb_id": "tt38515310",
       "trailer_youtube_key": "L18ih13Bf-U",
       "events": [
@@ -219234,7 +219316,7 @@
         "Romance"
       ],
       "runtime": 91,
-      "vote_average": 6.1,
+      "vote_average": 6.278,
       "vote_count": 9,
       "imdb_id": "tt44568283",
       "trailer_youtube_key": "syrk8co1qog",
@@ -220582,8 +220664,8 @@
         "Mystery"
       ],
       "runtime": 139,
-      "vote_average": 5.74,
-      "vote_count": 73,
+      "vote_average": 5.77,
+      "vote_count": 74,
       "imdb_id": "tt36646880",
       "trailer_youtube_key": "y3BV9KeJzGM",
       "events": [
@@ -222577,8 +222659,8 @@
         "Drama"
       ],
       "runtime": 119,
-      "vote_average": 7.805,
-      "vote_count": 9179,
+      "vote_average": 7.806,
+      "vote_count": 9182,
       "imdb_id": "tt0075148",
       "trailer_youtube_key": "dmd9tEt9F30",
       "events": [
@@ -224746,8 +224828,8 @@
     },
     {
       "tmdb_id": 1814100,
-      "title": "Craig Simons is James Acaster",
-      "original_title": "Craig Simons is James Acaster",
+      "title": "Craig Simons Is James Acaster",
+      "original_title": "Craig Simons Is James Acaster",
       "original_language": "en",
       "primary_release_date": "2026-11-09",
       "poster_path": "/2rfHv4lMczVOdMj3BXDd2sTmsEe.jpg",
@@ -224921,8 +225003,8 @@
         "Romance"
       ],
       "runtime": 83,
-      "vote_average": 5.656,
-      "vote_count": 434,
+      "vote_average": 5.646,
+      "vote_count": 437,
       "imdb_id": "tt30788842",
       "trailer_youtube_key": "y7_gi1-bIJs",
       "events": [
@@ -226253,8 +226335,8 @@
         "Drama"
       ],
       "runtime": 132,
-      "vote_average": 6.0,
-      "vote_count": 5,
+      "vote_average": 5.667,
+      "vote_count": 6,
       "imdb_id": "tt46082332",
       "trailer_youtube_key": "IH5e1E3XXF4",
       "events": [
@@ -226419,8 +226501,8 @@
         "Thriller"
       ],
       "runtime": 90,
-      "vote_average": 8.552,
-      "vote_count": 48,
+      "vote_average": 8.59,
+      "vote_count": 50,
       "imdb_id": "tt38686316",
       "trailer_youtube_key": "UKaWzMf9Ybc",
       "events": [
@@ -227336,6 +227418,35 @@
       "imdb_votes": 863
     },
     {
+      "tmdb_id": 1844385,
+      "title": "The Veteran Affairs",
+      "original_title": "The Veteran Affairs",
+      "original_language": "en",
+      "primary_release_date": "2026-11-11",
+      "poster_path": "/bDEurQ8Ju3zsMSemTmKr5yEYBNm.jpg",
+      "genres": [
+        "War",
+        "Action",
+        "Drama"
+      ],
+      "runtime": null,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt44862820",
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-11-11",
+          "types": [
+            4
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
       "tmdb_id": 1827996,
       "title": "To the Moon and the Sun",
       "original_title": "To the Moon and the Sun",
@@ -228010,8 +228121,8 @@
         "Comedy"
       ],
       "runtime": 103,
-      "vote_average": 6.5,
-      "vote_count": 88,
+      "vote_average": 6.522,
+      "vote_count": 91,
       "imdb_id": "tt38077943",
       "trailer_youtube_key": "9ke5KSOUl-U",
       "events": [
@@ -228537,8 +228648,8 @@
         "Family"
       ],
       "runtime": 33,
-      "vote_average": 7.859,
-      "vote_count": 39,
+      "vote_average": 7.813,
+      "vote_count": 40,
       "imdb_id": "tt47791876",
       "trailer_youtube_key": "xUQh-Yj__bA",
       "events": [
@@ -228709,8 +228820,8 @@
         "Comedy"
       ],
       "runtime": 103,
-      "vote_average": 6.5,
-      "vote_count": 91,
+      "vote_average": 6.527,
+      "vote_count": 92,
       "imdb_id": "tt39313557",
       "trailer_youtube_key": null,
       "events": [
@@ -229585,7 +229696,7 @@
       ],
       "runtime": 155,
       "vote_average": 7.788,
-      "vote_count": 16125,
+      "vote_count": 16124,
       "imdb_id": "tt1160419",
       "trailer_youtube_key": "w0HgHet0sxg",
       "events": [
@@ -229612,8 +229723,8 @@
         "Adventure"
       ],
       "runtime": 167,
-      "vote_average": 8.145,
-      "vote_count": 9132,
+      "vote_average": 8.1,
+      "vote_count": 9138,
       "imdb_id": "tt15239678",
       "trailer_youtube_key": "U2Qp5pL3ovA",
       "events": [
@@ -229757,8 +229868,8 @@
         "Thriller"
       ],
       "runtime": 122,
-      "vote_average": 6.589,
-      "vote_count": 79,
+      "vote_average": 6.594,
+      "vote_count": 80,
       "imdb_id": "tt35866986",
       "trailer_youtube_key": "MVvWKh336m4",
       "events": [
@@ -230177,8 +230288,8 @@
         "Fantasy"
       ],
       "runtime": 103,
-      "vote_average": 8.2,
-      "vote_count": 7,
+      "vote_average": 7.938,
+      "vote_count": 8,
       "imdb_id": "tt35669487",
       "trailer_youtube_key": "FWHydpn9xIM",
       "events": [
@@ -230731,7 +230842,7 @@
       ],
       "runtime": 97,
       "vote_average": 6.299,
-      "vote_count": 4225,
+      "vote_count": 4226,
       "imdb_id": "tt1985949",
       "trailer_youtube_key": "Hksyh33N5dg",
       "events": [
@@ -231469,7 +231580,7 @@
         "Documentary"
       ],
       "runtime": 38,
-      "vote_average": 7.75,
+      "vote_average": 7.8,
       "vote_count": 4,
       "imdb_id": "tt38492571",
       "trailer_youtube_key": "-9a1oiAXYH4",
@@ -234548,8 +234659,8 @@
         "Adventure"
       ],
       "runtime": 159,
-      "vote_average": 7.662,
-      "vote_count": 572,
+      "vote_average": 7.7,
+      "vote_count": 583,
       "imdb_id": "tt32558705",
       "trailer_youtube_key": "Dr060OLTodE",
       "events": [
@@ -236132,8 +236243,8 @@
         "Comedy"
       ],
       "runtime": 109,
-      "vote_average": 6.705,
-      "vote_count": 215,
+      "vote_average": 6.681,
+      "vote_count": 221,
       "imdb_id": "tt6611324",
       "trailer_youtube_key": "mFvtVPMa5ak",
       "events": [
@@ -236475,7 +236586,7 @@
       "original_title": "Scenskräck",
       "original_language": "sv",
       "primary_release_date": "2026-12-10",
-      "poster_path": "/evtmA9WhEK2rPyvZyzgsht72f4K.jpg",
+      "poster_path": "/uqUUkH8cOlYij1btaFEzuKMrbzn.jpg",
       "genres": [
         "Drama",
         "Romance",
@@ -238017,7 +238128,7 @@
         "Family"
       ],
       "runtime": 93,
-      "vote_average": 7.2,
+      "vote_average": 7.232,
       "vote_count": 1508,
       "imdb_id": "tt0085334",
       "trailer_youtube_key": "ptbPSR9pAB8",
@@ -238156,8 +238267,8 @@
         "Crime"
       ],
       "runtime": 91,
-      "vote_average": 6.15,
-      "vote_count": 20,
+      "vote_average": 5.955,
+      "vote_count": 22,
       "imdb_id": "tt38258118",
       "trailer_youtube_key": "JQsr_JLAiq0",
       "events": [
@@ -238294,8 +238405,8 @@
         "Drama"
       ],
       "runtime": 100,
-      "vote_average": 6.863,
-      "vote_count": 135,
+      "vote_average": 6.816,
+      "vote_count": 136,
       "imdb_id": "tt20315818",
       "trailer_youtube_key": "lIAvkyGy8vQ",
       "events": [
@@ -239270,8 +239381,8 @@
         "Science Fiction"
       ],
       "runtime": 120,
-      "vote_average": 6.981,
-      "vote_count": 3328,
+      "vote_average": 6.982,
+      "vote_count": 3332,
       "imdb_id": "tt0468492",
       "trailer_youtube_key": "0Zq5fL6BQjw",
       "events": [
@@ -239422,7 +239533,7 @@
       ],
       "runtime": 105,
       "vote_average": 6.65,
-      "vote_count": 836,
+      "vote_count": 837,
       "imdb_id": "tt31973693",
       "trailer_youtube_key": "rb3x45F6mrQ",
       "events": [
@@ -239911,7 +240022,7 @@
       ],
       "runtime": 119,
       "vote_average": 7.152,
-      "vote_count": 5115,
+      "vote_count": 5117,
       "imdb_id": "tt18412256",
       "trailer_youtube_key": "x0XDEhP4MQs",
       "events": [
@@ -240008,15 +240119,15 @@
     },
     {
       "tmdb_id": 1820083,
-      "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
-      "original_title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
+      "title": "BTS WORLD TOUR [ARIRANG] in Kaohsiung",
+      "original_title": "BTS WORLD TOUR [ARIRANG] in Kaohsiung",
       "original_language": "ko",
       "primary_release_date": "2026-11-21",
       "poster_path": "/kbwAR849GqMmZs01Uwm5MXL6CWd.jpg",
       "genres": [
         "Music"
       ],
-      "runtime": 195,
+      "runtime": 180,
       "vote_average": 0,
       "vote_count": 0,
       "imdb_id": "tt50486016",
@@ -241052,7 +241163,7 @@
       ],
       "runtime": 136,
       "vote_average": 7.855,
-      "vote_count": 11652,
+      "vote_count": 11653,
       "imdb_id": "tt0268978",
       "trailer_youtube_key": "WFJgUm7iOKw",
       "events": [
@@ -241794,8 +241905,8 @@
         "Comedy"
       ],
       "runtime": 110,
-      "vote_average": 6.229,
-      "vote_count": 140,
+      "vote_average": 6.224,
+      "vote_count": 145,
       "imdb_id": "tt39316936",
       "trailer_youtube_key": "nOyT9RkGRn4",
       "events": [
@@ -242382,8 +242493,8 @@
         "Horror"
       ],
       "runtime": 96,
-      "vote_average": 6.267,
-      "vote_count": 1989,
+      "vote_average": 6.269,
+      "vote_count": 1990,
       "imdb_id": "tt0078935",
       "trailer_youtube_key": "cZ-Xp6VC7RQ",
       "events": [
@@ -242709,7 +242820,7 @@
         "Horror"
       ],
       "runtime": 92,
-      "vote_average": 5.8,
+      "vote_average": 5.75,
       "vote_count": 4,
       "imdb_id": "tt36461726",
       "trailer_youtube_key": "Fwre-0u2vwk",
@@ -242964,8 +243075,8 @@
         "Drama"
       ],
       "runtime": 107,
-      "vote_average": 7.89,
-      "vote_count": 146,
+      "vote_average": 7.842,
+      "vote_count": 155,
       "imdb_id": "tt32213169",
       "trailer_youtube_key": "R1ECMLrwDYQ",
       "events": [
@@ -243152,8 +243263,8 @@
         "Romance"
       ],
       "runtime": 105,
-      "vote_average": 7.21,
-      "vote_count": 88,
+      "vote_average": 7.125,
+      "vote_count": 96,
       "imdb_id": "tt34966140",
       "trailer_youtube_key": "9CKu3WoMYCg",
       "events": [
@@ -243490,8 +243601,8 @@
         "Crime"
       ],
       "runtime": 141,
-      "vote_average": 7.7,
-      "vote_count": 40,
+      "vote_average": 7.8,
+      "vote_count": 42,
       "imdb_id": "tt36408401",
       "trailer_youtube_key": "fJH-wfSXnWg",
       "events": [
@@ -243680,7 +243791,7 @@
       ],
       "runtime": 78,
       "vote_average": 7.04,
-      "vote_count": 2009,
+      "vote_count": 2010,
       "imdb_id": "tt0113198",
       "trailer_youtube_key": "_IY7_iCuINo",
       "events": [
@@ -244090,8 +244201,8 @@
         "TV Movie"
       ],
       "runtime": 110,
-      "vote_average": 4.1,
-      "vote_count": 4,
+      "vote_average": 5.3,
+      "vote_count": 5,
       "imdb_id": "tt46076014",
       "trailer_youtube_key": "vgFVNNaoh5U",
       "events": [
@@ -244119,8 +244230,8 @@
         "Thriller"
       ],
       "runtime": 90,
-      "vote_average": 4.0,
-      "vote_count": 2,
+      "vote_average": 5.0,
+      "vote_count": 3,
       "imdb_id": "tt28769441",
       "trailer_youtube_key": "woGL6MqlcT8",
       "events": [
@@ -244340,7 +244451,7 @@
         "Comedy"
       ],
       "runtime": 45,
-      "vote_average": 4.917,
+      "vote_average": 4.9,
       "vote_count": 6,
       "imdb_id": "tt39367834",
       "trailer_youtube_key": null,
@@ -244644,6 +244755,33 @@
       "imdb_votes": 0
     },
     {
+      "tmdb_id": 1861033,
+      "title": "I Get What I Want",
+      "original_title": "I Get What I Want",
+      "original_language": "en",
+      "primary_release_date": "2026-11-27",
+      "poster_path": "/a3qFqUVCYVY64R2g3VuADImAvMI.jpg",
+      "genres": [
+        "Thriller"
+      ],
+      "runtime": 90,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt38047301",
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-11-27",
+          "types": [
+            3
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
       "tmdb_id": 1479478,
       "title": "I Hope They Serve Soda in Heaven",
       "original_title": "I Hope They Serve Soda in Heaven",
@@ -244741,7 +244879,7 @@
         "Comedy"
       ],
       "runtime": 27,
-      "vote_average": 7.792,
+      "vote_average": 7.8,
       "vote_count": 12,
       "imdb_id": "tt43589736",
       "trailer_youtube_key": "EtAQ-tzZI4E",
@@ -244995,8 +245133,8 @@
         "Drama"
       ],
       "runtime": 106,
-      "vote_average": 7.825,
-      "vote_count": 20,
+      "vote_average": 7.738,
+      "vote_count": 21,
       "imdb_id": "tt36823912",
       "trailer_youtube_key": "vsXs3Km6UDw",
       "events": [
@@ -245024,8 +245162,8 @@
         "TV Movie"
       ],
       "runtime": 84,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 6.5,
+      "vote_count": 2,
       "imdb_id": "tt43655245",
       "trailer_youtube_key": null,
       "events": [
@@ -245108,8 +245246,8 @@
         "Drama"
       ],
       "runtime": 106,
-      "vote_average": 6.647,
-      "vote_count": 126,
+      "vote_average": 6.649,
+      "vote_count": 131,
       "imdb_id": "tt37267166",
       "trailer_youtube_key": "eBfPTW1YaAQ",
       "events": [
@@ -245247,7 +245385,7 @@
         "Drama"
       ],
       "runtime": 103,
-      "vote_average": 6.833,
+      "vote_average": 6.8,
       "vote_count": 3,
       "imdb_id": "tt50307351",
       "trailer_youtube_key": "jb01qWUn62A",
@@ -245415,8 +245553,8 @@
         "TV Movie"
       ],
       "runtime": null,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 6.0,
+      "vote_count": 1,
       "imdb_id": "tt43768739",
       "trailer_youtube_key": null,
       "events": [
@@ -245666,8 +245804,8 @@
         "TV Movie"
       ],
       "runtime": 85,
-      "vote_average": 7.464,
-      "vote_count": 28,
+      "vote_average": 7.471,
+      "vote_count": 34,
       "imdb_id": "tt39126701",
       "trailer_youtube_key": "WZmH1-hTKM4",
       "events": [
@@ -246114,8 +246252,8 @@
         "Drama"
       ],
       "runtime": null,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 5.0,
+      "vote_count": 1,
       "imdb_id": "tt43746550",
       "trailer_youtube_key": "gUQ-TvkiibA",
       "events": [
@@ -246474,8 +246612,8 @@
         "Documentary"
       ],
       "runtime": 35,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 8.0,
+      "vote_count": 1,
       "imdb_id": "tt51875522",
       "trailer_youtube_key": "9d8XBITmQhs",
       "events": [
@@ -246786,8 +246924,8 @@
         "Drama"
       ],
       "runtime": 107,
-      "vote_average": 7.8,
-      "vote_count": 168,
+      "vote_average": 7.808,
+      "vote_count": 169,
       "imdb_id": "tt32600395",
       "trailer_youtube_key": "GNgK75OZ0mQ",
       "events": [
@@ -247028,8 +247166,8 @@
         "Action"
       ],
       "runtime": 116,
-      "vote_average": 7.076,
-      "vote_count": 3065,
+      "vote_average": 7.073,
+      "vote_count": 3067,
       "imdb_id": "tt11145118",
       "trailer_youtube_key": "xTaIZo8OJYE",
       "events": [
@@ -247084,8 +247222,8 @@
         "Action"
       ],
       "runtime": 89,
-      "vote_average": 7.354,
-      "vote_count": 411,
+      "vote_average": 7.351,
+      "vote_count": 412,
       "imdb_id": "tt10954718",
       "trailer_youtube_key": "QaJbAennB_Q",
       "events": [
@@ -247552,7 +247690,7 @@
       ],
       "runtime": 140,
       "vote_average": 8.343,
-      "vote_count": 9643,
+      "vote_count": 9644,
       "imdb_id": "tt9362722",
       "trailer_youtube_key": "yFrxzaBLDQM",
       "events": [
@@ -247935,8 +248073,8 @@
         "Comedy"
       ],
       "runtime": 110,
-      "vote_average": 7.1,
-      "vote_count": 25,
+      "vote_average": 7.019,
+      "vote_count": 26,
       "imdb_id": "tt32432428",
       "trailer_youtube_key": "FmM2giDwLAE",
       "events": [
@@ -248018,7 +248156,7 @@
       "original_title": "94th Annual Christmas in Rockefeller Center",
       "original_language": "en",
       "primary_release_date": "2026-12-02",
-      "poster_path": null,
+      "poster_path": "/k5i1ax6yse05OcFZ7bujml4N4Hf.jpg",
       "genres": [],
       "runtime": null,
       "vote_average": 0,
@@ -248319,15 +248457,15 @@
       "original_title": "In a Holidaze",
       "original_language": "en",
       "primary_release_date": "2026-12-02",
-      "poster_path": "/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "poster_path": "/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
       "genres": [
         "Romance",
         "Comedy",
         "Fantasy"
       ],
       "runtime": 107,
-      "vote_average": 6.932,
-      "vote_count": 37,
+      "vote_average": 6.788,
+      "vote_count": 41,
       "imdb_id": "tt34691287",
       "trailer_youtube_key": "5f1H5Rk9l4o",
       "events": [
@@ -248832,8 +248970,8 @@
         "Fantasy"
       ],
       "runtime": 114,
-      "vote_average": 6.252,
-      "vote_count": 125,
+      "vote_average": 6.236,
+      "vote_count": 138,
       "imdb_id": "tt16995302",
       "trailer_youtube_key": "PEVkJHLq4rQ",
       "events": [
@@ -248909,15 +249047,15 @@
       "original_title": "長篇怪獣映画ウルトラマン",
       "original_language": "ja",
       "primary_release_date": "1967-07-22",
-      "poster_path": "/zNVwKWtIKNh5U8R2b7kO2JlYt9K.jpg",
+      "poster_path": "/fENfaUTP6ymEenFXMoC96MjOlAQ.jpg",
       "genres": [
         "Action",
         "Science Fiction",
         "Adventure"
       ],
       "runtime": 79,
-      "vote_average": 7.0,
-      "vote_count": 10,
+      "vote_average": 6.9,
+      "vote_count": 11,
       "imdb_id": "tt0204714",
       "trailer_youtube_key": null,
       "events": [
@@ -248995,7 +249133,7 @@
       "title": "1-DAY ADULT",
       "original_title": "1-DAY ADULT",
       "original_language": "en",
-      "primary_release_date": "2026-12-03",
+      "primary_release_date": "2026-01-01",
       "poster_path": "/2e7POokAUpMkAasTmfXDdMOZZna.jpg",
       "genres": [
         "Documentary"
@@ -249186,7 +249324,7 @@
       "title": "Goodnight, Operator",
       "original_title": "Goodnight, Operator",
       "original_language": "en",
-      "primary_release_date": "",
+      "primary_release_date": "2026-12-03",
       "poster_path": "/hxxeKSRYEojhlT2kSz5YnSeR2k9.jpg",
       "genres": [],
       "runtime": 63,
@@ -249357,7 +249495,7 @@
       ],
       "runtime": 99,
       "vote_average": 6.1,
-      "vote_count": 5,
+      "vote_count": 6,
       "imdb_id": "tt39107065",
       "trailer_youtube_key": "kDRfF7H4B7Q",
       "events": [
@@ -249371,6 +249509,34 @@
       ],
       "imdb_rating": 6.1,
       "imdb_votes": 81
+    },
+    {
+      "tmdb_id": 1861055,
+      "title": "Needle Road",
+      "original_title": "Needle Road",
+      "original_language": "en",
+      "primary_release_date": "2026-12-03",
+      "poster_path": "/bw5XNE5DtqoF7G4JUP5hxAZ7EQO.jpg",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "runtime": 18,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt38504050",
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-12-03",
+          "types": [
+            1
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
     },
     {
       "tmdb_id": 1856495,
@@ -249466,8 +249632,8 @@
         "Drama"
       ],
       "runtime": 129,
-      "vote_average": 7.2,
-      "vote_count": 5,
+      "vote_average": 5.5,
+      "vote_count": 7,
       "imdb_id": "tt39370903",
       "trailer_youtube_key": "sp3iPAOs0UQ",
       "events": [
@@ -249526,7 +249692,7 @@
       "vote_average": 0,
       "vote_count": 0,
       "imdb_id": "tt44127243",
-      "trailer_youtube_key": null,
+      "trailer_youtube_key": "gdyNQbzzFnk",
       "events": [
         {
           "date": "2026-12-03",
@@ -249697,8 +249863,8 @@
         "Science Fiction"
       ],
       "runtime": 87,
-      "vote_average": 7.0,
-      "vote_count": 3,
+      "vote_average": 6.2,
+      "vote_count": 4,
       "imdb_id": "tt29634374",
       "trailer_youtube_key": "uO4wsV7HEUY",
       "events": [
@@ -249809,8 +249975,8 @@
         "History"
       ],
       "runtime": 159,
-      "vote_average": 7.884,
-      "vote_count": 267,
+      "vote_average": 7.877,
+      "vote_count": 268,
       "imdb_id": "tt35856133",
       "trailer_youtube_key": "J6MRNchmZkY",
       "events": [
@@ -249868,8 +250034,8 @@
         "Family"
       ],
       "runtime": 74,
-      "vote_average": 4.3,
-      "vote_count": 3,
+      "vote_average": 5.6,
+      "vote_count": 5,
       "imdb_id": "tt48503221",
       "trailer_youtube_key": "O8JuMijNEAU",
       "events": [
@@ -249904,6 +250070,35 @@
           "date": "2026-12-04",
           "types": [
             3
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
+      "tmdb_id": 1860352,
+      "title": "English",
+      "original_title": "Jagun Jagun 2 (War of Warriors)",
+      "original_language": "yo",
+      "primary_release_date": "2026-12-04",
+      "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "runtime": 162,
+      "vote_average": 9.5,
+      "vote_count": 2,
+      "imdb_id": "tt52219324",
+      "trailer_youtube_key": "9j-NO0VFCH0",
+      "events": [
+        {
+          "date": "2026-12-04",
+          "types": [
+            4
           ],
           "certification": "NR"
         }
@@ -249980,8 +250175,8 @@
         "Comedy"
       ],
       "runtime": 92,
-      "vote_average": 6.5,
-      "vote_count": 13,
+      "vote_average": 6.571,
+      "vote_count": 14,
       "imdb_id": "tt11662534",
       "trailer_youtube_key": "wFfvJtE4uBg",
       "events": [
@@ -250275,35 +250470,6 @@
       "imdb_votes": 0
     },
     {
-      "tmdb_id": 1860352,
-      "title": "Jagun Jagun 2 (War of Warriors)",
-      "original_title": "Jagun Jagun 2 (War of Warriors)",
-      "original_language": "en",
-      "primary_release_date": "2026-12-04",
-      "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "History"
-      ],
-      "runtime": 162,
-      "vote_average": 6.5,
-      "vote_count": 3,
-      "imdb_id": "tt52219324",
-      "trailer_youtube_key": "9j-NO0VFCH0",
-      "events": [
-        {
-          "date": "2026-12-04",
-          "types": [
-            4
-          ],
-          "certification": "NR"
-        }
-      ],
-      "imdb_rating": null,
-      "imdb_votes": 0
-    },
-    {
       "tmdb_id": 1596312,
       "title": "Jane Elliott Against the World",
       "original_title": "Jane Elliott Against the World",
@@ -250329,6 +250495,35 @@
       ],
       "imdb_rating": 8.2,
       "imdb_votes": 87
+    },
+    {
+      "tmdb_id": 1742631,
+      "title": "Lucky Us",
+      "original_title": "Lucky Us",
+      "original_language": "en",
+      "primary_release_date": "",
+      "poster_path": "/7Rf7wNP0G98tXFFWsHFJj7VCi4y.jpg",
+      "genres": [
+        "Thriller",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 17,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt38050057",
+      "trailer_youtube_key": "PZTvYfIdq-8",
+      "events": [
+        {
+          "date": "2026-12-04",
+          "types": [
+            4
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
     },
     {
       "tmdb_id": 1244711,
@@ -250737,7 +250932,7 @@
       ],
       "runtime": 151,
       "vote_average": 8.16,
-      "vote_count": 17036,
+      "vote_count": 17041,
       "imdb_id": "tt0407887",
       "trailer_youtube_key": "r-MiSNsCdQ4",
       "events": [
@@ -250905,8 +251100,8 @@
         "Music"
       ],
       "runtime": 103,
-      "vote_average": 6.676,
-      "vote_count": 1768,
+      "vote_average": 6.675,
+      "vote_count": 1769,
       "imdb_id": "tt1204342",
       "trailer_youtube_key": "Mq5LfuvRBVM",
       "events": [
@@ -251177,10 +251372,13 @@
       "title": "verity cruelty love story",
       "original_title": "verity cruelty love story",
       "original_language": "en",
-      "primary_release_date": "",
+      "primary_release_date": "2026-12-04",
       "poster_path": null,
-      "genres": [],
-      "runtime": null,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": 14,
       "vote_average": 0,
       "vote_count": 0,
       "imdb_id": null,
@@ -251238,8 +251436,8 @@
         "Crime"
       ],
       "runtime": 99,
-      "vote_average": 7.0,
-      "vote_count": 1,
+      "vote_average": 5.833,
+      "vote_count": 3,
       "imdb_id": "tt50819963",
       "trailer_youtube_key": "DETBsFN1iqg",
       "events": [
@@ -251536,6 +251734,34 @@
       "imdb_votes": 0
     },
     {
+      "tmdb_id": 1861324,
+      "title": "Gingerbread House 2",
+      "original_title": "Gingerbread House 2",
+      "original_language": "en",
+      "primary_release_date": "2026-12-05",
+      "poster_path": "/stTnahmwXrIfwdFrWRDhZ0j9ZnM.jpg",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "runtime": 4,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": null,
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-12-05",
+          "types": [
+            1
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
       "tmdb_id": 1848085,
       "title": "Jet Lag: The Game - Hide + Seek Italy",
       "original_title": "Jet Lag: The Game - Hide + Seek Italy",
@@ -251736,7 +251962,7 @@
       "original_title": "An Angel in My Stocking",
       "original_language": "en",
       "primary_release_date": "2026-12-06",
-      "poster_path": "/wHRRdgxUKJFdG8rGxPuzMrK3aGi.jpg",
+      "poster_path": "/sk2kU5bXAfW3sgt8Brs8lNsfk5m.jpg",
       "genres": [
         "Romance",
         "TV Movie"
@@ -251991,7 +252217,7 @@
       ],
       "runtime": 122,
       "vote_average": 6.24,
-      "vote_count": 499,
+      "vote_count": 500,
       "imdb_id": "tt21815562",
       "trailer_youtube_key": "1aayuOp0AnE",
       "events": [
@@ -252199,6 +252425,33 @@
       "imdb_votes": 0
     },
     {
+      "tmdb_id": 1861484,
+      "title": "Lifeline",
+      "original_title": "Lifeline",
+      "original_language": "en",
+      "primary_release_date": "2026-12-07",
+      "poster_path": "/pY1h1zEwMiktaC4yzlQgQ0O9GSZ.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 8,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": "tt52744523",
+      "trailer_youtube_key": null,
+      "events": [
+        {
+          "date": "2026-12-07",
+          "types": [
+            1
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
       "tmdb_id": 1794619,
       "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
       "original_title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
@@ -252209,7 +252462,7 @@
         "Animation",
         "Comedy"
       ],
-      "runtime": null,
+      "runtime": 7,
       "vote_average": 0,
       "vote_count": 0,
       "imdb_id": "tt43711668",
@@ -252240,7 +252493,7 @@
       ],
       "runtime": 107,
       "vote_average": 7.675,
-      "vote_count": 2080,
+      "vote_count": 2081,
       "imdb_id": "tt32357218",
       "trailer_youtube_key": "auHiLFjaIc0",
       "events": [
@@ -252829,33 +253082,6 @@
       "imdb_votes": 0
     },
     {
-      "tmdb_id": 1737734,
-      "title": "a laugh, a dance, a cry",
-      "original_title": "a laugh, a dance, a cry",
-      "original_language": "ru",
-      "primary_release_date": "2026-10-17",
-      "poster_path": "/8wDiuZsc1pZl925XJiEOLnbPDXP.jpg",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime": 12,
-      "vote_average": 10.0,
-      "vote_count": 1,
-      "imdb_id": "tt41981865",
-      "trailer_youtube_key": "SiWXonTETHs",
-      "events": [
-        {
-          "date": "2026-12-10",
-          "types": [
-            4
-          ],
-          "certification": "NR"
-        }
-      ],
-      "imdb_rating": null,
-      "imdb_votes": 0
-    },
-    {
       "tmdb_id": 1733009,
       "title": "Breaking the ICE",
       "original_title": "Breaking the ICE",
@@ -252953,8 +253179,8 @@
         "Mystery"
       ],
       "runtime": 101,
-      "vote_average": 6.5,
-      "vote_count": 3082,
+      "vote_average": 6.518,
+      "vote_count": 3085,
       "imdb_id": "tt23468450",
       "trailer_youtube_key": "FXOtkvx25gI",
       "events": [
@@ -253443,6 +253669,35 @@
       "imdb_votes": 0
     },
     {
+      "tmdb_id": 881212,
+      "title": "Fixation",
+      "original_title": "Fixation",
+      "original_language": "en",
+      "primary_release_date": "2022-09-09",
+      "poster_path": "/jcTkdmxkYRsi4AttiY7zciMpVPt.jpg",
+      "genres": [
+        "Horror",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime": 101,
+      "vote_average": 4.0,
+      "vote_count": 1,
+      "imdb_id": "tt13460398",
+      "trailer_youtube_key": "o4K1c5546CE",
+      "events": [
+        {
+          "date": "2026-12-11",
+          "types": [
+            4
+          ],
+          "certification": "R"
+        }
+      ],
+      "imdb_rating": 7.3,
+      "imdb_votes": 106
+    },
+    {
       "tmdb_id": 1649403,
       "title": "George Michael: The Faith Tour",
       "original_title": "George Michael: The Faith Tour",
@@ -253838,7 +254093,7 @@
         "Romance"
       ],
       "runtime": 136,
-      "vote_average": 7.099,
+      "vote_average": 7.1,
       "vote_count": 5888,
       "imdb_id": "tt0457939",
       "trailer_youtube_key": "NLVLsyE4uUA",
@@ -254539,7 +254794,7 @@
       ],
       "runtime": 115,
       "vote_average": 6.92,
-      "vote_count": 4253,
+      "vote_count": 4256,
       "imdb_id": "tt10676052",
       "trailer_youtube_key": "LJa5wv93YGM",
       "events": [
@@ -254587,7 +254842,7 @@
       "original_title": "Avengers: Doomsday",
       "original_language": "en",
       "primary_release_date": "2026-12-16",
-      "poster_path": "/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "genres": [
         "Science Fiction",
         "Action",
@@ -254935,7 +255190,7 @@
       "title": "Knight and the Snail",
       "original_title": "Knight and the Snail",
       "original_language": "en",
-      "primary_release_date": "",
+      "primary_release_date": "2026-12-15",
       "poster_path": "/354fHSuQiekigtciy7O63NaqAbK.jpg",
       "genres": [
         "Adventure"
@@ -255385,8 +255640,8 @@
         "Drama"
       ],
       "runtime": 101,
-      "vote_average": 7.6,
-      "vote_count": 1158,
+      "vote_average": 7.593,
+      "vote_count": 1161,
       "imdb_id": "tt0923811",
       "trailer_youtube_key": "q9tcjD5GrBQ",
       "events": [
@@ -255416,7 +255671,7 @@
       ],
       "runtime": 112,
       "vote_average": 7.815,
-      "vote_count": 1070,
+      "vote_count": 1071,
       "imdb_id": "tt0860906",
       "trailer_youtube_key": "e2K-l0t3hvY",
       "events": [
@@ -255445,8 +255700,8 @@
         "Drama"
       ],
       "runtime": 96,
-      "vote_average": 7.2,
-      "vote_count": 987,
+      "vote_average": 7.194,
+      "vote_count": 988,
       "imdb_id": "tt0860907",
       "trailer_youtube_key": "pwLw2hNNz2M",
       "events": [
@@ -255476,7 +255731,7 @@
       ],
       "runtime": 155,
       "vote_average": 8.214,
-      "vote_count": 1017,
+      "vote_count": 1018,
       "imdb_id": "tt2458948",
       "trailer_youtube_key": "Vjl9ApttZE8",
       "events": [
@@ -255566,7 +255821,8 @@
         {
           "date": "2026-12-18",
           "types": [
-            4
+            4,
+            6
           ],
           "certification": "NR"
         }
@@ -256150,6 +256406,33 @@
           "date": "2026-12-21",
           "types": [
             4
+          ],
+          "certification": "NR"
+        }
+      ],
+      "imdb_rating": null,
+      "imdb_votes": 0
+    },
+    {
+      "tmdb_id": 1726370,
+      "title": "The Greatest Showdown",
+      "original_title": "The Greatest Showdown",
+      "original_language": "tl",
+      "primary_release_date": "2026-12-22",
+      "poster_path": "/sPGkHD6mF3IFmNHfSw7EkjbGw2F.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime": null,
+      "vote_average": 0,
+      "vote_count": 0,
+      "imdb_id": null,
+      "trailer_youtube_key": "uosbfIfX704",
+      "events": [
+        {
+          "date": "2026-12-22",
+          "types": [
+            3
           ],
           "certification": "NR"
         }
@@ -258297,7 +258580,7 @@
       "original_title": "Pendulum",
       "original_language": "en",
       "primary_release_date": "2026-12-31",
-      "poster_path": "/shu3m0eShymGekTJW3X5ffEhlLB.jpg",
+      "poster_path": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
       "genres": [
         "Horror",
         "Mystery"
@@ -260355,35 +260638,6 @@
       "imdb_votes": 0
     },
     {
-      "tmdb_id": 1115030,
-      "title": "Animal Friends",
-      "original_title": "Animal Friends",
-      "original_language": "en",
-      "primary_release_date": "2027-01-21",
-      "poster_path": "/AfJldsj8a42yeg9Ued3MdgbfWnC.jpg",
-      "genres": [
-        "Comedy",
-        "Adventure",
-        "Animation"
-      ],
-      "runtime": null,
-      "vote_average": 0,
-      "vote_count": 0,
-      "imdb_id": "tt16911616",
-      "trailer_youtube_key": null,
-      "events": [
-        {
-          "date": "2027-01-22",
-          "types": [
-            3
-          ],
-          "certification": "R"
-        }
-      ],
-      "imdb_rating": null,
-      "imdb_votes": 0
-    },
-    {
       "tmdb_id": 1124006,
       "title": "Lords of War",
       "original_title": "Lords of War",
@@ -261081,7 +261335,7 @@
       ],
       "runtime": 131,
       "vote_average": 8.214,
-      "vote_count": 18578,
+      "vote_count": 18584,
       "imdb_id": "tt0482571",
       "trailer_youtube_key": "ijXruSzfGEc",
       "events": [
