@@ -1131,9 +1131,8 @@
       "poster": "https://image.tmdb.org/t/p/w185/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
       "posterShape": "poster",
       "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction"
+        "Science Fiction",
+        "Thriller"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 4, 2026 • Theatrical • R • IMDb 4.6",
@@ -1604,7 +1603,7 @@
       "id": "tt0204714",
       "type": "movie",
       "name": "Ultraman the Movie",
-      "poster": "https://image.tmdb.org/t/p/w185/fENfaUTP6ymEenFXMoC96MjOlAQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/bHOBmG7s8HAmXRtCnhIuVub18O5.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
@@ -1869,7 +1868,7 @@
       "id": "tt34691287",
       "type": "movie",
       "name": "In a Holidaze",
-      "poster": "https://image.tmdb.org/t/p/w185/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "posterShape": "poster",
       "genres": [
         "Romance",
@@ -1890,7 +1889,7 @@
       "id": "tt31378509",
       "type": "movie",
       "name": "Dune: Part Three",
-      "poster": "https://image.tmdb.org/t/p/w185/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "posterShape": "poster",
       "genres": [
         "Science Fiction",
@@ -2226,6 +2225,26 @@
       "trailers": [
         {
           "source": "cvG3aJCfcdY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32338669",
+      "type": "movie",
+      "name": "Mutiny",
+      "poster": "https://image.tmdb.org/t/p/w185/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 1, 2026 • Digital / TV • R • IMDb 5.7",
+      "imdbRating": "5.7",
+      "trailers": [
+        {
+          "source": "2Iqvbe98Gb4",
           "type": "Trailer"
         }
       ]
@@ -4747,6 +4766,26 @@
       ]
     },
     {
+      "id": "tt52076529",
+      "type": "movie",
+      "name": "Dine & Dash",
+      "poster": "https://image.tmdb.org/t/p/w185/xx95luHMP20rvmBg41Yb7FcaYvC.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 22, 2026 • Digital • NR • IMDb 9.0",
+      "imdbRating": "9.0",
+      "trailers": [
+        {
+          "source": "o0Y8tQaECEQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt44116764",
       "type": "movie",
       "name": "Becoming Buffalo",
@@ -6082,7 +6121,7 @@
       "id": "tt38258118",
       "type": "movie",
       "name": "Best Pancakes in the County",
-      "poster": "https://image.tmdb.org/t/p/w185/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
@@ -7334,6 +7373,28 @@
       ]
     },
     {
+      "id": "tt35487769",
+      "type": "movie",
+      "name": "Dive in Wonderland",
+      "poster": "https://image.tmdb.org/t/p/w185/2spTqDZIEQybOI3evqcymH8Qjo8.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Family"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 16, 2026 • Limited theatrical • NR • IMDb 6.2",
+      "imdbRating": "6.2",
+      "trailers": [
+        {
+          "source": "Y6fNuySFktc",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt51201053",
       "type": "movie",
       "name": "Darius Rucker: They Called Me Hootie",
@@ -7365,28 +7426,6 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: November 16, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt35487769",
-      "type": "movie",
-      "name": "Alice in Wonderland –Dive in Wonderland–",
-      "poster": "https://image.tmdb.org/t/p/w185/zrCBryoilZXicuzsABw3JUntfB4.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Limited theatrical • NR • IMDb 6.2",
-      "imdbRating": "6.2",
-      "trailers": [
-        {
-          "source": "Y6fNuySFktc",
-          "type": "Trailer"
-        }
-      ]
     },
     {
       "id": "tt41593304",
@@ -9140,7 +9179,9 @@
       "name": "Don't Quit",
       "poster": "https://image.tmdb.org/t/p/w185/4YlIEU7TdolAbC3N0oobMxwAg1U.jpg",
       "posterShape": "poster",
-      "genres": [],
+      "genres": [
+        "Action"
+      ],
       "releaseInfo": "2026",
       "description": "US release: November 13, 2026 • Theatrical • NR • IMDb 5.1",
       "imdbRating": "5.1"
@@ -9988,7 +10029,7 @@
       "id": "tt15095848",
       "type": "movie",
       "name": "Being Heumann",
-      "poster": "https://image.tmdb.org/t/p/w185/yUblYllZeZIGYKGuY56Ixl81ZYi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
       "posterShape": "poster",
       "genres": [
         "Drama",
@@ -10447,6 +10488,17 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt33343053",
+      "type": "movie",
+      "name": "Legado",
+      "poster": "https://image.tmdb.org/t/p/w185/4tYLaXbfGCpxCu8EumgAAGn8JAm.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: November 11, 2026 • Theatrical • NR • IMDb 4.8",
+      "imdbRating": "4.8"
     },
     {
       "id": "tt7138186",
@@ -12635,7 +12687,7 @@
       "id": "tt15799564",
       "type": "movie",
       "name": "Wild Horse Nine",
-      "poster": "https://image.tmdb.org/t/p/w185/n33XZt7W59bkBSPKIIRpr3LCdvw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
       "posterShape": "poster",
       "genres": [
         "Comedy",
@@ -13049,7 +13101,7 @@
       "id": "tt37803364",
       "type": "movie",
       "name": "Possible Love",
-      "poster": "https://image.tmdb.org/t/p/w185/pkDKSTElSxp1lDksHElwlrnRQcf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
       "posterShape": "poster",
       "genres": [
         "Drama"
@@ -13200,7 +13252,7 @@
       "id": "tt32909364",
       "type": "movie",
       "name": "Mookuthi Amman 2",
-      "poster": "https://image.tmdb.org/t/p/w185/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
       "posterShape": "poster",
       "genres": [
         "Fantasy",
