@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1434435",
-      "type": "movie",
-      "name": "Mother's Day",
-      "poster": "https://image.tmdb.org/t/p/w185/ykoZhok4DVEJI8q1st7c3VZ5SvD.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Crime",
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Jake's Picks • Adjacent to: The Texas Chain Saw Massacre, Martyrs, Funny Games • IMDb 6.2",
-      "releaseInfo": "2010",
-      "imdbRating": "6.2"
-    },
-    {
       "id": "tt0462322",
       "type": "movie",
       "name": "Grindhouse",
@@ -26,22 +11,24 @@
         "Action",
         "Horror"
       ],
-      "description": "Jake's Picks • Adjacent to: Wolf Creek 2, Hatchet III, The Texas Chainsaw Massacre • IMDb 7.5",
+      "description": "Jake's Picks • Adjacent to: Wolf Creek 2, Green Room, Hatchet II • IMDb 7.5",
       "releaseInfo": "2007",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0083972",
+      "id": "tt1434435",
       "type": "movie",
-      "name": "Friday the 13th Part III",
-      "poster": "https://image.tmdb.org/t/p/w185/9kukTSlgFgXnQGdpcHvHcpTDiUc.jpg",
+      "name": "Mother's Day",
+      "poster": "https://image.tmdb.org/t/p/w185/ykoZhok4DVEJI8q1st7c3VZ5SvD.jpg",
       "posterShape": "poster",
       "genres": [
-        "Horror"
+        "Crime",
+        "Horror",
+        "Thriller"
       ],
-      "description": "Jake's Picks • Adjacent to: Wolf Creek 2, The Texas Chainsaw Massacre: The Beginning, Texas Chainsaw Massacre • IMDb 5.6",
-      "releaseInfo": "1982",
-      "imdbRating": "5.6"
+      "description": "Jake's Picks • Adjacent to: The Texas Chain Saw Massacre, Funny Games, Martyrs • IMDb 6.2",
+      "releaseInfo": "2010",
+      "imdbRating": "6.2"
     },
     {
       "id": "tt3348730",
@@ -59,33 +46,6 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt34793095",
-      "type": "movie",
-      "name": "Play Dead",
-      "poster": "https://image.tmdb.org/t/p/w185/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Jake's Picks • Adjacent to: The Descent, Hostel, The Evil Dead • IMDb 3.8",
-      "releaseInfo": "2025",
-      "imdbRating": "3.8"
-    },
-    {
-      "id": "tt0804555",
-      "type": "movie",
-      "name": "Wrong Turn 2: Dead End",
-      "poster": "https://image.tmdb.org/t/p/w185/iQ37ygxcpJNZp1XdHMantumylmw.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Jake's Picks • Adjacent to: The Hills Have Eyes, The Descent, Victor Crowley • IMDb 5.5",
-      "releaseInfo": "2007",
-      "imdbRating": "5.5"
-    },
-    {
       "id": "tt0251736",
       "type": "movie",
       "name": "House of 1000 Corpses",
@@ -99,6 +59,34 @@
       "imdbRating": "6.0"
     },
     {
+      "id": "tt0095271",
+      "type": "movie",
+      "name": "Halloween 4: The Return of Michael Myers",
+      "poster": "https://image.tmdb.org/t/p/w185/eFSOkXF9n9hsfGv45MDsPixiOyx.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Jake's Picks • Adjacent to: The Texas Chainsaw Massacre, The Hills Have Eyes, Texas Chainsaw Massacre • IMDb 5.8",
+      "releaseInfo": "1988",
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt0804555",
+      "type": "movie",
+      "name": "Wrong Turn 2: Dead End",
+      "poster": "https://image.tmdb.org/t/p/w185/iQ37ygxcpJNZp1XdHMantumylmw.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Jake's Picks • Adjacent to: The Hills Have Eyes, The Descent, Wolf Creek 2 • IMDb 5.5",
+      "releaseInfo": "2007",
+      "imdbRating": "5.5"
+    },
+    {
       "id": "tt8883524",
       "type": "movie",
       "name": "Bloodline",
@@ -108,7 +96,7 @@
         "Horror",
         "Thriller"
       ],
-      "description": "Jake's Picks • Adjacent to: The Texas Chainsaw Massacre, Funny Games, The Texas Chainsaw Massacre: The Beginning • IMDb 6.0",
+      "description": "Jake's Picks • Adjacent to: Funny Games, The Texas Chainsaw Massacre: The Beginning, The Texas Chainsaw Massacre • IMDb 6.0",
       "releaseInfo": "2019",
       "imdbRating": "6.0"
     },
@@ -127,6 +115,19 @@
       "imdbRating": "5.0"
     },
     {
+      "id": "tt34793095",
+      "type": "movie",
+      "name": "Play Dead",
+      "poster": "https://image.tmdb.org/t/p/w185/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Jake's Picks • Adjacent to: The Descent, Hostel, The Evil Dead • IMDb 3.8",
+      "releaseInfo": "2025",
+      "imdbRating": "3.8"
+    },
+    {
       "id": "tt0329101",
       "type": "movie",
       "name": "Freddy vs. Jason",
@@ -135,23 +136,24 @@
       "genres": [
         "Horror"
       ],
-      "description": "Jake's Picks • Adjacent to: Texas Chainsaw Massacre, The Texas Chainsaw Massacre, The Hills Have Eyes • IMDb 5.8",
+      "description": "Jake's Picks • Adjacent to: Texas Chainsaw Massacre, The Hills Have Eyes, The Texas Chainsaw Massacre: The Beginning • IMDb 5.8",
       "releaseInfo": "2003",
       "imdbRating": "5.8"
     },
     {
-      "id": "tt0093177",
+      "id": "tt10314450",
       "type": "movie",
-      "name": "Hellraiser",
-      "poster": "https://image.tmdb.org/t/p/w185/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg",
+      "name": "Becky",
+      "poster": "https://image.tmdb.org/t/p/w185/9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg",
       "posterShape": "poster",
       "genres": [
+        "Thriller",
         "Horror",
-        "Thriller"
+        "Action"
       ],
-      "description": "Jake's Picks • Adjacent to: Hostel, The Descent, Hereditary • IMDb 6.9",
-      "releaseInfo": "1987",
-      "imdbRating": "6.9"
+      "description": "Jake's Picks • Adjacent to: Carver, Eden Lake, Green Room • IMDb 6.1",
+      "releaseInfo": "2020",
+      "imdbRating": "6.1"
     },
     {
       "id": "tt0489270",
@@ -167,6 +169,20 @@
       "description": "Jake's Picks • Adjacent to: Saw, Hatchet III, The Human Centipede (First Sequence) • IMDb 6.2",
       "releaseInfo": "2006",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt0093177",
+      "type": "movie",
+      "name": "Hellraiser",
+      "poster": "https://image.tmdb.org/t/p/w185/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Jake's Picks • Adjacent to: Hostel, Hereditary, The Descent • IMDb 6.9",
+      "releaseInfo": "1987",
+      "imdbRating": "6.9"
     },
     {
       "id": "tt0082495",
@@ -192,22 +208,84 @@
         "Horror",
         "Thriller"
       ],
-      "description": "Jake's Picks • Adjacent to: The Texas Chainsaw Massacre, Hatchet III, Hatchet II • IMDb 6.3",
+      "description": "Jake's Picks • Adjacent to: Hatchet II, Hatchet III, The Texas Chainsaw Massacre • IMDb 6.3",
       "releaseInfo": "2009",
       "imdbRating": "6.3"
     },
     {
-      "id": "tt10403420",
+      "id": "tt2458106",
       "type": "movie",
-      "name": "Terrifier 2",
-      "poster": "https://image.tmdb.org/t/p/w185/qEAlwXbYk6IHA4ztoS2XFFaa7Xo.jpg",
+      "name": "Ninja: Shadow of a Tear",
+      "poster": "https://image.tmdb.org/t/p/w185/f4i1wzuyFXv6NHREAy4fPPGSH7E.jpg",
       "posterShape": "poster",
       "genres": [
-        "Horror"
+        "Action",
+        "Crime",
+        "Thriller"
       ],
-      "description": "Jake's Picks • Adjacent to: Terrifier, Evil Dead, The Evil Dead • IMDb 6.0",
-      "releaseInfo": "2022",
-      "imdbRating": "6.0"
+      "description": "Jake's Picks • Adjacent to: Pineapple Express • IMDb 6.2",
+      "releaseInfo": "2013",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt0116367",
+      "type": "movie",
+      "name": "From Dusk Till Dawn",
+      "poster": "https://image.tmdb.org/t/p/w185/sV3kIAmvJ9tPz4Lq5fuf9LLMxte.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Horror",
+        "Crime"
+      ],
+      "description": "Jake's Picks • Adjacent to: Hostel • IMDb 7.2",
+      "releaseInfo": "1996",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt20048582",
+      "type": "movie",
+      "name": "Canary Black",
+      "poster": "https://image.tmdb.org/t/p/w185/hhiR6uUbTYYvKoACkdAIQPS5c6f.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Jake's Picks • Adjacent to: The Interview • IMDb 5.4",
+      "releaseInfo": "2024",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt4943998",
+      "type": "movie",
+      "name": "Deadwood: The Movie",
+      "poster": "https://image.tmdb.org/t/p/w185/fCQ13cqd02dop7Chkov0fPl4r3t.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Western",
+        "Drama",
+        "TV Movie"
+      ],
+      "description": "Jake's Picks • Adjacent to: Bone Tomahawk • IMDb 7.3",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0489664",
+      "type": "movie",
+      "name": "Butterfly on a Wheel",
+      "poster": "https://image.tmdb.org/t/p/w185/qcjjYcMaaSKD2C8xn0hy6o6yj2L.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Jake's Picks • Adjacent to: The Coffee Table • IMDb 6.6",
+      "releaseInfo": "2007",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt3289956",
@@ -238,120 +316,47 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt7347846",
+      "id": "tt0080641",
       "type": "movie",
-      "name": "The Lodge",
-      "poster": "https://image.tmdb.org/t/p/w185/yake2myhbW7c6dKbmwYDy1i40bm.jpg",
+      "name": "The Dogs of War",
+      "poster": "https://image.tmdb.org/t/p/w185/zAVFOLcjqYoEDYBF7UPNY4DIV2I.jpg",
       "posterShape": "poster",
       "genres": [
-        "Horror",
-        "Mystery"
+        "Thriller",
+        "Action",
+        "Adventure"
       ],
-      "description": "Jake's Picks • Adjacent to: Midsommar • IMDb 6.0",
-      "releaseInfo": "2020",
-      "imdbRating": "6.0"
+      "description": "Jake's Picks • Adjacent to: Tropic Thunder • IMDb 6.3",
+      "releaseInfo": "1980",
+      "imdbRating": "6.3"
     },
     {
-      "id": "tt0482606",
+      "id": "tt2580382",
       "type": "movie",
-      "name": "The Strangers",
-      "poster": "https://image.tmdb.org/t/p/w185/gwsg4qFmLOvlhwXj4OZuxfFUdP0.jpg",
+      "name": "The Survivalist",
+      "poster": "https://image.tmdb.org/t/p/w185/hd491WgKPxeQus2LnvFbYmyUFmt.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "description": "Jake's Picks • Adjacent to: Threads • IMDb 6.4",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt33763941",
+      "type": "movie",
+      "name": "Passenger",
+      "poster": "https://image.tmdb.org/t/p/w185/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
       "posterShape": "poster",
       "genres": [
         "Horror"
       ],
-      "description": "Jake's Picks • Adjacent to: Carver • IMDb 6.1",
-      "releaseInfo": "2008",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt4943998",
-      "type": "movie",
-      "name": "Deadwood: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w185/fCQ13cqd02dop7Chkov0fPl4r3t.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Western",
-        "Drama",
-        "TV Movie"
-      ],
-      "description": "Jake's Picks • Adjacent to: Bone Tomahawk • IMDb 7.3",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt3613314",
-      "type": "movie",
-      "name": "The Ghoul",
-      "poster": "https://image.tmdb.org/t/p/w185/1qbonhVXGKTEH6JenZRqc1XNz1D.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Jake's Picks • Adjacent to: Requiem for a Dream • IMDb 5.6",
-      "releaseInfo": "2017",
-      "imdbRating": "5.6"
-    },
-    {
-      "id": "tt1713476",
-      "type": "movie",
-      "name": "The Bay",
-      "poster": "https://image.tmdb.org/t/p/w185/fnmYgr4AOOE09zKa7omPW1FWT8K.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "Jake's Picks • Adjacent to: District 9 • IMDb 5.7",
-      "releaseInfo": "2012",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt1413492",
-      "type": "movie",
-      "name": "12 Strong",
-      "poster": "https://image.tmdb.org/t/p/w185/37Qwani2g0jVPU7N4OkkTZ7aERz.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "War",
-        "Action",
-        "History"
-      ],
-      "description": "Jake's Picks • Adjacent to: Men Behind the Sun • IMDb 6.6",
-      "releaseInfo": "2018",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt2503154",
-      "type": "movie",
-      "name": "The Den",
-      "poster": "https://image.tmdb.org/t/p/w185/o0cHa11nmOUaF4kYQ7vh1Xtssek.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "Jake's Picks • Adjacent to: Saw • IMDb 6.0",
-      "releaseInfo": "2013",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt1226229",
-      "type": "movie",
-      "name": "Get Him to the Greek",
-      "poster": "https://image.tmdb.org/t/p/w185/6g0li87w8LIK77QRUtOkQkM6bD7.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Music"
-      ],
-      "description": "Jake's Picks • Adjacent to: Tenacious D in The Pick of Destiny • IMDb 6.3",
-      "releaseInfo": "2010",
-      "imdbRating": "6.3"
+      "description": "Jake's Picks • Adjacent to: Wolf Creek • IMDb 5.5",
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
     }
   ]
 }
