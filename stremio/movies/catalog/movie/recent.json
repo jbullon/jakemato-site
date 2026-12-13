@@ -19,6 +19,16 @@
       ]
     },
     {
+      "id": "tt53269876",
+      "type": "movie",
+      "name": "La Llorona",
+      "poster": "https://image.tmdb.org/t/p/w185/ly6oxZGHQ07VAcwr2kytEZTFq7u.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 13, 2026 • Premiere • NR"
+    },
+    {
       "id": "tt22077112",
       "type": "movie",
       "name": "Countercurrents",
@@ -55,7 +65,7 @@
       "id": "tt42694116",
       "type": "movie",
       "name": "the eternal sunshine tour",
-      "poster": "https://image.tmdb.org/t/p/w185/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/1wt4OrNcwtZnrYx0iC7jTZ2kH3o.jpg",
       "posterShape": "poster",
       "genres": [
         "Music"
@@ -88,9 +98,17 @@
       "name": "Picture Show",
       "poster": "https://image.tmdb.org/t/p/w185/vjzPYM4myd0WMD6lbcizdNlJRma.jpg",
       "posterShape": "poster",
-      "genres": [],
+      "genres": [
+        "Comedy"
+      ],
       "releaseInfo": "2026",
-      "description": "US release: December 12, 2026 • Digital • NR"
+      "description": "US release: December 12, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "WRAmUY7ZuWM",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt39367996",
@@ -349,6 +367,18 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt53391972",
+      "type": "movie",
+      "name": "Terrain",
+      "poster": "https://image.tmdb.org/t/p/w185/dktRrQS9Hq6s7Ipiyzi0IlgorIt.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 11, 2026 • Digital • NR"
     },
     {
       "id": "tt35638092",
@@ -975,6 +1005,18 @@
       ]
     },
     {
+      "id": "tt53223199",
+      "type": "movie",
+      "name": "Under Control",
+      "poster": "https://image.tmdb.org/t/p/w185/1jeonabNSmpzDL4d6jlqpE7r7gz.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 10, 2026 • Digital • NR"
+    },
+    {
       "id": "tt52573627",
       "type": "movie",
       "name": "Twenty One Pilots - Live In London: All Points East",
@@ -984,7 +1026,13 @@
         "Music"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 10, 2026 • Digital • NR"
+      "description": "US release: December 10, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "Ttt__j0iH98",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt37371373",
@@ -1018,6 +1066,27 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: December 10, 2026 • Premiere • NR"
+    },
+    {
+      "id": "tt32557122",
+      "type": "movie",
+      "name": "The Angry Birds Movie 3",
+      "poster": "https://image.tmdb.org/t/p/w185/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 10, 2026 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "FjYzudbOzlY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt32235639",
@@ -1192,6 +1261,19 @@
       "description": "US release: December 10, 2026 • Premiere • NR"
     },
     {
+      "id": "tt52001485",
+      "type": "movie",
+      "name": "Violet Hearts",
+      "poster": "https://image.tmdb.org/t/p/w185/sE3LjgmH5TYvGyhfqijhtpzfB5z.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 9, 2026 • Limited theatrical • NR"
+    },
+    {
       "id": "tt53142050",
       "type": "movie",
       "name": "Sing: Holiday Dance-Off",
@@ -1232,6 +1314,20 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt53070221",
+      "type": "movie",
+      "name": "Ingkong",
+      "poster": "https://image.tmdb.org/t/p/w185/iodKWDhvGVncBx1RA8rFxo2Czbj.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary",
+        "Drama",
+        "Family"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 9, 2026 • Premiere • NR"
     },
     {
       "id": "tt10939740",
@@ -1806,27 +1902,6 @@
       ]
     },
     {
-      "id": "tt32557122",
-      "type": "movie",
-      "name": "The Angry Birds Movie 3",
-      "poster": "https://image.tmdb.org/t/p/w185/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 6, 2026 • Theatrical • PG",
-      "trailers": [
-        {
-          "source": "FjYzudbOzlY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt21815562",
       "type": "movie",
       "name": "The Alto Knights",
@@ -1981,6 +2056,21 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: December 5, 2026 • Theatrical • NR"
+    },
+    {
+      "id": "tt53094856",
+      "type": "movie",
+      "name": "Deadly Indecency",
+      "poster": "https://image.tmdb.org/t/p/w185/qRlWhdfxZyPHzh2UOCUkZVb6pvu.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 5, 2026 • Limited theatrical • NR"
     },
     {
       "id": "tt41857868",
@@ -3068,7 +3158,7 @@
       "id": "tt37547793",
       "type": "movie",
       "name": "Titans",
-      "poster": "https://image.tmdb.org/t/p/w185/sjVZFosphZzsiTHjMaUM5aR9Lrt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/fbFHIHtNbtG7BAZaPKRL7x2X4hX.jpg",
       "posterShape": "poster",
       "genres": [
         "Fantasy",
@@ -3439,10 +3529,25 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt0204714",
+      "type": "movie",
+      "name": "Ultraman the Movie",
+      "poster": "https://image.tmdb.org/t/p/w185/bHOBmG7s8HAmXRtCnhIuVub18O5.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 2, 2026 • Digital • NR • IMDb 7.0",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt0204715",
       "type": "movie",
-      "name": "Ultraman: An Akio Jissoji Film",
-      "poster": "https://image.tmdb.org/t/p/w185/9Ll2NpVpUsQtftvkjWU670IaCUF.jpg",
+      "name": "Ultraman",
+      "poster": "https://image.tmdb.org/t/p/w185/pitk5UaDy1MuGuTn9E6eMCj06LE.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
@@ -3458,21 +3563,6 @@
           "type": "Trailer"
         }
       ]
-    },
-    {
-      "id": "tt0204714",
-      "type": "movie",
-      "name": "Ultraman the Movie",
-      "poster": "https://image.tmdb.org/t/p/w185/bHOBmG7s8HAmXRtCnhIuVub18O5.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 2, 2026 • Digital • NR • IMDb 7.0",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt43564240",
@@ -3690,7 +3780,7 @@
       "id": "tt35511966",
       "type": "movie",
       "name": "LA BOLA NEGRA",
-      "poster": "https://image.tmdb.org/t/p/w185/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
       "posterShape": "poster",
       "genres": [
         "Drama",
@@ -3751,7 +3841,7 @@
         "Adventure"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 2, 2026 • Premiere • PG-13",
+      "description": "US release: December 2, 2026 • Premiere • NR",
       "trailers": [
         {
           "source": "uJqaGLmZpGo",
@@ -5196,6 +5286,25 @@
       ]
     },
     {
+      "id": "tt43715317",
+      "type": "movie",
+      "name": "Loan Me a Dime",
+      "poster": "https://image.tmdb.org/t/p/w185/iWNgpjlVXXEONTxOZ6AQao25SQI.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 27, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "QgzU0upud_0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt38047301",
       "type": "movie",
       "name": "I Get What I Want",
@@ -6572,6 +6681,22 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: November 22, 2026 • Premiere • NR"
+    },
+    {
+      "id": "tt43294063",
+      "type": "movie",
+      "name": "The Scarlet Tamagochi",
+      "poster": "https://image.tmdb.org/t/p/w185/kfhZ7UOJtbvcjjZr6N7K58x9g1M.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Crime",
+        "Animation"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 22, 2026 • Theatrical • NR • IMDb 7.2",
+      "imdbRating": "7.2"
     },
     {
       "id": "tt43335977",
@@ -8161,7 +8286,7 @@
       "id": "tt38984184",
       "type": "movie",
       "name": "418",
-      "poster": "https://image.tmdb.org/t/p/w185/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
       "posterShape": "poster",
       "genres": [
         "Horror",
@@ -8577,7 +8702,9 @@
       "name": "Maybe Tomorrow",
       "poster": "https://image.tmdb.org/t/p/w185/weRaZKiUen7jcb3LV9eCJKkGBV2.jpg",
       "posterShape": "poster",
-      "genres": [],
+      "genres": [
+        "Documentary"
+      ],
       "releaseInfo": "2026",
       "description": "US release: November 18, 2026 • Premiere • NR • IMDb 7.5",
       "imdbRating": "7.5"
@@ -8619,7 +8746,7 @@
       "id": "tt6611324",
       "type": "movie",
       "name": "Guarding Stars",
-      "poster": "https://image.tmdb.org/t/p/w185/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/mZcYrgNoEqmLexNiP3bcRHQc3NK.jpg",
       "posterShape": "poster",
       "genres": [
         "Romance",
@@ -10143,15 +10270,15 @@
       "posterShape": "poster",
       "genres": [
         "Mystery",
-        "Science Fiction",
-        "Thriller"
+        "Thriller",
+        "Science Fiction"
       ],
       "releaseInfo": "2026",
       "description": "US release: November 14, 2026 • Premiere • NR • IMDb 7.0",
       "imdbRating": "7.0",
       "trailers": [
         {
-          "source": "KPt2iZg7M50",
+          "source": "9fEpUHdhUwM",
           "type": "Trailer"
         }
       ]
@@ -11105,7 +11232,7 @@
       "id": "tt6637222",
       "type": "movie",
       "name": "Crush It.",
-      "poster": "https://image.tmdb.org/t/p/w185/z9xrLNIJwpiYdzRDOGx4ivjToU8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/fWRoeOG943ygSJUb1A8Y0NAGDiQ.jpg",
       "posterShape": "poster",
       "genres": [],
       "releaseInfo": "2026",
