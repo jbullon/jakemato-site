@@ -412,6 +412,26 @@ def pick_preference_multiplier(movie, config):
     return multiplier, positive_matches, negative_matches
 
 
+def previous_profile_pick_ids(profile_key):
+    if not profile_key or not OUTPUT.exists():
+        return set()
+
+    try:
+        old = json.loads(OUTPUT.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return set()
+
+    generated_date = str(old.get("generated_at") or "")[:10]
+    if generated_date == date.today().isoformat():
+        return set()
+
+    return {
+        movie.get("tmdb_id")
+        for movie in old.get(profile_key, [])
+        if movie.get("tmdb_id")
+    }
+
+
 def select_ranked_profile_picks(candidates, config, rng, limit):
     mix = config.get("selection_mix") or {}
     high_target = int(mix.get("high_confidence", max(0, limit - 5)))
@@ -427,8 +447,9 @@ def select_ranked_profile_picks(candidates, config, rng, limit):
         config.get("franchise_overlap_exception", 2)
     )
 
+    jitter_amount = max(0.0, min(0.75, float(config.get("daily_rank_jitter", 0.08))))
     for candidate in candidates:
-        jitter = rng.uniform(0.92, 1.08)
+        jitter = rng.uniform(1.0 - jitter_amount, 1.0 + jitter_amount)
         candidate["_daily_rank"] = candidate["final_score"] * jitter
         if candidate["seed_match_count"] >= 2 or candidate["final_score"] >= high_score:
             candidate["confidence_tier"] = "high"
@@ -459,12 +480,24 @@ def select_ranked_profile_picks(candidates, config, rng, limit):
     selected_ids = set()
     seed_usage = defaultdict(int)
     collection_usage = defaultdict(int)
+    previous_day_usage = 0
+    max_previous_day_repeats = int(
+        config.get("max_previous_day_repeats", limit)
+    )
     default_seed_cap = int(config.get("default_max_picks_per_seed", 6))
 
-    def try_add(candidate):
+    def try_add(candidate, allow_repeat_overflow=False):
+        nonlocal previous_day_usage
         movie = candidate["movie"]
         movie_id = movie["tmdb_id"]
         if movie_id in selected_ids:
+            return False
+
+        if (
+            candidate.get("was_previous_day")
+            and previous_day_usage >= max_previous_day_repeats
+            and not allow_repeat_overflow
+        ):
             return False
 
         eligible_seeds = [
@@ -487,6 +520,8 @@ def select_ranked_profile_picks(candidates, config, rng, limit):
         seed_usage[primary_seed] += 1
         if collection_id:
             collection_usage[collection_id] += 1
+        if candidate.get("was_previous_day"):
+            previous_day_usage += 1
 
         movie["primary_seed"] = primary_seed
         movie["seed_matches"] = candidate["ordered_seeds"]
@@ -527,7 +562,7 @@ def select_ranked_profile_picks(candidates, config, rng, limit):
         for candidate in leftovers:
             if len(selected) >= limit:
                 break
-            try_add(candidate)
+            try_add(candidate, allow_repeat_overflow=True)
 
     return selected, seed_usage
 
@@ -710,6 +745,12 @@ def build_profile_picks(movies, genre_map, config_path, profile_name, random_nam
     weighted_candidates.sort(reverse=True)
 
     post_detail_ranking = bool(config.get("post_detail_ranking", False))
+    previous_pick_ids = previous_profile_pick_ids(
+        config.get("previous_output_key")
+    )
+    previous_day_repeat_multiplier = float(
+        config.get("previous_day_repeat_multiplier", 1.0)
+    )
     ranked_candidates = []
     picks = []
     seed_usage = defaultdict(int)
@@ -775,12 +816,16 @@ def build_profile_picks(movies, genre_map, config_path, profile_name, random_nam
             candidate_scores[movie_id],
         )
         final_score = base_adjusted_score * preference_multiplier
+        was_previous_day = movie_id in previous_pick_ids
+        if was_previous_day:
+            final_score *= previous_day_repeat_multiplier
 
         if post_detail_ranking:
             ranked_candidates.append(
                 {
                     "movie": pick,
                     "final_score": final_score,
+                    "was_previous_day": was_previous_day,
                     "seed_match_count": len(seed_scores),
                     "ordered_seeds": ordered_seeds,
                     "positive_matches": positive_matches,
