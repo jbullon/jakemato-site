@@ -92,3 +92,17 @@ Family and Romance are excluded. Anime and musicals are keyword exclusions. Spor
 The Dark Knight remains a weak seed because its tension, bleakness and villain are the relevant signals rather than superhero material.
 
 The Hot Chick is not a negative signal for Jake. Its negative-seed treatment exists only in Mandy's profile.
+
+
+## Jake's Picks daily rotation
+
+Jake's Picks intentionally stays stable within a single UTC day, even if the workflow is manually re-run.
+
+On the first successful run of a new UTC day:
+- movies that appeared in the prior day's Jake list receive a score multiplier of 0.55,
+- no more than 8 prior-day movies are normally allowed into the new 25-movie list,
+- daily rank jitter is widened to 18% so similarly scored high-confidence candidates rotate more visibly.
+
+If the candidate pool is too small to fill 25 slots, the repeat cap can relax as a safety fallback rather than returning a short catalog.
+
+This keeps the list taste-accurate while ensuring that most of the row is genuinely refreshed each day.
