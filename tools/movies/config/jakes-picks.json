@@ -456,5 +456,9 @@
   "exclude_genres": [
     "Family",
     "Romance"
-  ]
+  ],
+  "previous_output_key": "jakes_picks",
+  "previous_day_repeat_multiplier": 0.55,
+  "max_previous_day_repeats": 8,
+  "daily_rank_jitter": 0.18
 }
