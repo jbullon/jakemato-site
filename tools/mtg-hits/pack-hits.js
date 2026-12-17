@@ -6,6 +6,7 @@ const minimum = el("minimumPrice"), thresholdHint = el("thresholdHint"), updated
 const statusBox = el("status"), results = el("results"), title = el("resultsTitle"), count = el("resultsCount");
 const grid = el("hitsGrid"), more = el("showMore"), purchasePanel = el("purchasePanel");
 const sealedSelect = el("sealedSelect"), sealedDetails = el("sealedDetails"), sealedRetailers = el("sealedRetailers");
+const headlinerSection = el("headliners"), headlinerGrid = el("headlinerGrid"), sealedReference = el("sealedReference");
 let products = [], catalog = null, setHits = null, selectedVersion = 0, filtered = [], shown = 0;
 const PAGE_SIZE = 40;
 const cachedSets = new Map();
@@ -72,12 +73,31 @@ function retailerRows(target, quotes, sealed = false) {
     target.append(row);
   }
 }
+function renderSealedReference(quote) {
+  sealedReference.replaceChildren();
+  if (!Number.isFinite(quote?.price) || quote.price <= 0) {
+    sealedReference.hidden = true;
+    return;
+  }
+  sealedReference.hidden = false;
+  sealedReference.append(node("strong", money(quote.price) + " · Lowest reported US store price"));
+  sealedReference.append(node("small", quote.date + " · " + quote.stores + " stores reporting stock · before shipping or tax"));
+  let destination;
+  try {
+    const candidate = new URL(quote.url);
+    if (candidate.protocol === "https:" && candidate.hostname === "tcgprices.app") destination = candidate.href;
+  } catch (_) {}
+  const a = node("a", "TCG Prices — compare stores ↗");
+  a.href = destination || "https://tcgprices.app/data"; a.target = "_blank"; a.rel = "noopener noreferrer";
+  sealedReference.append(a);
+}
 function renderSealed() {
   const selected = getProduct()?.sealedOffers?.find(o => String(o.id) === sealedSelect.value);
   if (!selected) { purchasePanel.hidden = true; return; }
   purchasePanel.hidden = false;
   sealedDetails.textContent = selected.packCount ? selected.packCount + " packs in this box." :
     selected.kind === "pack" ? "One booster pack." : selected.kind === "drop" ? "One Secret Lair drop." : "Sealed booster box.";
+  renderSealedReference(selected.referenceQuote);
   retailerRows(sealedRetailers, selected.retailers, true);
 }
 function populateSealed(product) {
@@ -104,11 +124,17 @@ function renderHit(hit) {
   }
   const main = node("div", null, "hit-main");
   main.append(node("h3", hit.name, "hit-name"));
-  main.append(node("div", money(hit.price), "hit-price"));
-  main.append(node("small", "TCGplayer estimate", "subtle"));
+  const priced = Number.isFinite(hit.price) && hit.price > 0;
+  if (priced) {
+    main.append(node("div", money(hit.price), "hit-price"));
+    main.append(node("small", "TCGplayer estimate", "subtle"));
+  } else {
+    main.append(node("strong", "No verified market price", "subtle"));
+  }
   main.append(node("p", hit.set + " #" + hit.number, "hit-meta"));
   main.append(node("span", hit.finish === "nonfoil" ? "Nonfoil" :
     hit.finish === "etched" ? "Foil-etched" : "Foil", "pill"));
+  if (hit.treatment) main.append(node("span", hit.treatment, "pill chase-pill"));
   const comparison = node("div", null, "retailer-list");
   retailerRows(comparison, hit.retailers || {tcgplayer: {url: hit.tcgplayer, price: hit.price}});
   main.append(comparison);
@@ -125,11 +151,17 @@ function appendPage() {
   more.hidden = shown >= filtered.length;
   if (!more.hidden) more.textContent = "Show " + Math.min(PAGE_SIZE, filtered.length - shown) + " more cards";
 }
+function renderHeadliners(product) {
+  const cards = product?.headliners || [];
+  headlinerSection.hidden = !cards.length;
+  headlinerGrid.replaceChildren();
+  for (const hit of cards) headlinerGrid.append(renderHit(hit));
+}
 function showProduct({updateSealed = true} = {}) {
   const product = getProduct();
   grid.replaceChildren(); more.hidden = true;
   results.hidden = !product;
-  if (updateSealed) populateSealed(product);
+  if (updateSealed) { populateSealed(product); renderHeadliners(product); }
   if (!product) { setStatus("No verified products match this selection."); return; }
   title.textContent = product.setName + " — " + product.name;
   const hits = isLegacy() ? product.hits : setHits?.[product.id];
@@ -183,7 +215,7 @@ async function updateSet() {
   el("searchRow").style.display = code === "SLD" ? "block" : "none";
   dropSearch.value = ""; dropSearch.disabled = true; productSelect.disabled = true;
   productSelect.replaceChildren(option("", "Loading products…"));
-  results.hidden = true; purchasePanel.hidden = true;
+  results.hidden = true; purchasePanel.hidden = true; headlinerSection.hidden = true;
   setStatus("Loading verified pack data…");
   try {
     const hits = isLegacy() ? null : await fetchSet(code);

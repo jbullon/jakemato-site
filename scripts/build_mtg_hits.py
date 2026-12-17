@@ -5,7 +5,9 @@ MTGJSON identifies the *actual product sheets*, including cross-set cards and
 foil/nonfoil slots. MTGJSON supplies daily TCGplayer prices and print-specific
 purchase links; Scryfall printing IDs identify the correct card images. No card is included simply because it shares a set name.
 """
+import csv
 import datetime as dt
+import io
 import gzip
 import json
 import math
@@ -29,6 +31,21 @@ TYPES = {"expansion", "core", "masters", "draft_innovation", "remastered",
 # Include the requested set, even after it passes the rolling release window.
 ALWAYS_INCLUDE = {"MH3"}
 EARLIEST_RELEASE = "2024-01-01"
+# Exceptional inserts whose pack eligibility is explicitly confirmed by Wizards,
+# even if they are omitted from the booster sheets or have no market price.
+TRK_SIGNED_SOURCE = "https://magic.wizards.com/en/news/feature/collecting-star-trek"
+TRK_SIGNED = {
+    "1701": "Captain James T. Kirk",
+    "1701D": "Captain Jean-Luc Picard",
+    "1702": "Mr. Spock, Science Officer",
+    "1703": "Lieutenant Commander Data",
+    "1704": "Captain Kathryn Janeway",
+    "1705": "Seven of Nine, Unassimilated",
+    "1706": "Lt. Cmdr. Geordi La Forge",
+}
+SEALED_REFERENCE_URL = "https://tcgprices.app/data/sealed-prices.csv"
+SEALED_REFERENCE_CREDIT = "https://tcgprices.app/data"
+
 
 
 def request_json(url, payload=None):
@@ -276,6 +293,13 @@ def collect_boosters(record, cache):
             "_entries": entries,
             "_cards": {uuid: card_by_uuid[uuid] for uuid, _ in entries},
             "_unresolved": missing,
+            "_headliner_cards": {
+                str(card.get("number", "")).upper(): card
+                for card in (record.get("cards") or [])
+                if str(card.get("setCode", "")).upper() == "TRK"
+                and TRK_SIGNED.get(str(card.get("number", "")).upper()) == card.get("name")
+                and "foil" in (card.get("finishes") or [])
+            } if record["code"].upper() == "TRK" and kind == "COLLECTOR" else {},
         })
     return products
 
@@ -358,17 +382,17 @@ def fetch_daily_prices():
             time.sleep(2 ** attempt)
 
 
-def public_hit(card, finish, price_record):
+def public_hit(card, finish, price_record, allow_unpriced=False):
     """Compare same-printing, same-finish USD quotes; TCGplayer is the filter baseline."""
     field = {"nonfoil": "normal", "foil": "foil", "etched": "etched"}[finish]
     tcg = retail_quote(price_record, "tcgplayer", field)
-    if not tcg or tcg["price"] <= MIN_PRICE:
+    if not allow_unpriced and (not tcg or tcg["price"] <= MIN_PRICE):
         return None
     sid = (card.get("identifiers") or {}).get("scryfallId")
     if not sid or len(sid) < 3:
         return None
     image = "https://cards.scryfall.io/normal/front/" + sid[0] + "/" + sid[1] + "/" + sid + ".jpg"
-    retailers = {"tcgplayer": {**tcg, "url": retailer_link(card, "tcgplayer", finish)}}
+    retailers = {"tcgplayer": {**(tcg or {}), "url": retailer_link(card, "tcgplayer", finish)}}
     for retailer in ("cardkingdom", "manapool"):
         quote = retail_quote(price_record, retailer, field)
         url = (retailer_link(card, retailer, finish) if retailer == "cardkingdom"
@@ -379,27 +403,106 @@ def public_hit(card, finish, price_record):
                 retailers[retailer]["search"] = True
     return {
         "id": sid, "name": card["name"], "set": card.get("setCode", "").upper(),
-        "number": card.get("number", ""), "finish": finish, "price": tcg["price"],
+        "number": card.get("number", ""), "finish": finish, "price": tcg["price"] if tcg else None,
         "image": image, "tcgplayer": retailers["tcgplayer"]["url"], "retailers": retailers,
     }
 
 
-def make_catalog(products, prices):
+def signed_headliners(cards, prices):
+    """Retain all seven documented collector inserts, without inventing prices."""
+    result = []
+    for number, name in TRK_SIGNED.items():
+        card = cards.get(number)
+        hit = public_hit(card, "foil", prices.get(card["uuid"]), allow_unpriced=True) if card else None
+        if not hit:
+            hit = {"name": name, "set": "TRK", "number": number,
+                   "finish": "foil", "price": None, "retailers": {}}
+        if not hit["retailers"].get("tcgplayer", {}).get("url"):
+            hit["retailers"]["tcgplayer"] = {
+                "url": "https://www.tcgplayer.com/product/725062" if number == "1702" else
+                       "https://www.tcgplayer.com/search/all/product?" +
+                       urllib.parse.urlencode({"q": name + " Star Trek Signed Headliner " + number}),
+                "search": number != "1702",
+            }
+        hit["treatment"] = "Actor-signed headliner"
+        hit["source"] = TRK_SIGNED_SOURCE
+        hit["number"] = number
+        result.append(hit)
+    return result
+
+
+def parse_sealed_reference(stream):
+    """TCG Prices CC BY 4.0 US/USD in-stock store lows (not marketplace quotes)."""
+    quotes = {}
+    for row in csv.DictReader(stream):
+        if (row.get("game") or "").strip().lower() not in {"magic: the gathering", "magic", "mtg"}:
+            continue
+        if row.get("market", "").strip().upper() != "US" or row.get("currency", "").strip().upper() != "USD":
+            continue
+        product_id = row.get("tcgplayer_product_id", "").strip()
+        try:
+            price = float(row["cheapest_store_price"])
+            date = dt.date.fromisoformat(row["date"].strip()).isoformat()
+            stores = int(row["stores_in_stock"])
+        except (ValueError, TypeError, KeyError, AttributeError):
+            continue
+        if not product_id.isdigit() or not math.isfinite(price) or round(price, 2) <= 0 or stores < 1:
+            continue
+        # Feed row dates are independently validated; never silently use stale quotes.
+        if not 0 <= (dt.datetime.now(dt.timezone.utc).date() - dt.date.fromisoformat(date)).days <= 7:
+            continue
+        url = row.get("url", "").strip()
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme != "https" or parsed.hostname != "tcgprices.app":
+            url = SEALED_REFERENCE_CREDIT
+        entry = {"price": round(price, 2), "date": date, "stores": stores, "url": url}
+        previous = quotes.get(product_id)
+        if previous is None or (entry["date"], -entry["price"]) > (previous["date"], -previous["price"]):
+            quotes[product_id] = entry
+    return quotes
+
+
+def fetch_sealed_reference():
+    try:
+        with urllib.request.urlopen(urllib.request.Request(SEALED_REFERENCE_URL,
+                headers={"User-Agent": USER_AGENT, "Accept": "text/csv"}), timeout=45) as response:
+            raw = response.read(12_000_001)
+        if len(raw) > 12_000_000:
+            raise ValueError("Sealed reference feed exceeds safety limit")
+        quotes = parse_sealed_reference(io.StringIO(raw.decode("utf-8-sig")))
+        print("Sealed reference available for", len(quotes), "Magic products", flush=True)
+        return quotes
+    except (OSError, ValueError, csv.Error) as error:
+        print("Optional sealed reference unavailable:", error, flush=True)
+        return {}
+
+
+def make_catalog(products, prices, sealed_reference=None):
     published = []
     for product in products:
         seen, product_hits = set(), []
         cards = product.pop("_cards")
+        supplemental = product.pop("_headliner_cards", {})
+        if product["set"] == "TRK" and product["type"] == "collector":
+            product["headliners"] = signed_headliners(supplemental, prices)
+        featured = {(h["set"], h["number"].upper(), h["finish"])
+                    for h in product.get("headliners", [])}
         for uuid, finish in product.pop("_entries"):
             card = cards.get(uuid)
             if not card:
                 product["_unresolved"] += 1
                 continue
             hit = public_hit(card, finish, prices.get(uuid))
-            if hit and (uuid, finish) not in seen:
+            if (hit and (uuid, finish) not in seen and
+                    (hit["set"], str(hit["number"]).upper(), hit["finish"]) not in featured):
                 seen.add((uuid, finish))
                 product_hits.append(hit)
         product_hits.sort(key=lambda h: (-h["price"], h["name"], h["finish"]))
         for offer in product.get("sealedOffers", []):
+            tcg_url = offer["retailers"].get("tcgplayer", {}).get("url", "")
+            match = re.fullmatch(r"https://www\.tcgplayer\.com/product/(\d+)", tcg_url or "")
+            if match and (sealed_reference or {}).get(match[1]):
+                offer["referenceQuote"] = sealed_reference[match[1]]
             # The normal-price field is accepted only if the exact sealed UUID has
             # a price record. MTGJSON generally provides singles, not sealed quotes.
             for retailer in ("tcgplayer", "cardkingdom", "manapool"):
@@ -446,7 +549,8 @@ def build():
     print("Printings with pricing records:", coverage, "of", len(ids), flush=True)
     if coverage < len(ids) * 0.7:
         raise RuntimeError("TCGplayer price feed coverage too low; preserving old data")
-    catalog = make_catalog(products, prices)
+    catalog = make_catalog(products, prices, fetch_sealed_reference())
+    print("Matched sealed reference quotes:", sum("referenceQuote" in offer for p in catalog for offer in p.get("sealedOffers", [])), flush=True)
     write_catalog(catalog)
 
 

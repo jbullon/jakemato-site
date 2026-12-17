@@ -1,4 +1,6 @@
 """Offline tests for product, retailer and price accuracy."""
+import datetime as dt
+import io
 import pathlib
 import json
 import tempfile
@@ -126,6 +128,48 @@ class ProductAccuracyTests(unittest.TestCase):
         published=hits.make_catalog([product],quotes)[0]
         self.assertEqual(published["sealedOffers"][1]["retailers"]["tcgplayer"]["price"],300)
         self.assertNotIn("price",published["sealedOffers"][0]["retailers"]["tcgplayer"])
+
+    def test_star_trek_signed_headliners_are_collector_only_and_not_dropped_without_price(self):
+        signed = {"name": "Captain James T. Kirk", "number": "1701", "setCode": "TRK",
+                  "uuid": "signed", "finishes": ["foil"],
+                  "identifiers": {"scryfallId": "abc-signed", "tcgplayerProductId": "99"}}
+        source = {"code": "TRK", "name": "Star Trek", "cards": [signed],
+                  "booster": {
+                      "play": {"boosters": [{"contents": {"foil": 1}}], "sheets": {"foil": {"foil": True, "cards": {}}}},
+                      "collector": {"boosters": [{"contents": {"foil": 1}}], "sheets": {"foil": {"foil": True, "cards": {"signed": 1}}}}
+                  }}
+        def catalog(prices):
+            return {p["type"]:p for p in hits.make_catalog(hits.collect_boosters(source, {"TRK":source}), prices)}
+        no_prices = catalog({})
+        self.assertNotIn("headliners", no_prices["play"])
+        chase = no_prices["collector"]["headliners"]
+        self.assertEqual([c["number"] for c in chase], ["1701","1701D","1702","1703","1704","1705","1706"])
+        self.assertTrue(all(c["price"] is None for c in chase))
+        self.assertIn("abc-signed", chase[0]["image"])
+        self.assertEqual(chase[0]["retailers"]["tcgplayer"]["url"], "https://www.tcgplayer.com/product/99")
+        prices = {"signed":{"paper":{"tcgplayer":{"currency":"USD","retail":{"foil":{"2026-12-17":1800}}}}}}
+        priced = catalog(prices)["collector"]
+        self.assertEqual(priced["headliners"][0]["price"],1800)
+        self.assertEqual(priced["hits"], [])
+
+    def test_reference_matches_exact_sealed_id_only(self):
+        today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+        stale = (dt.date.fromisoformat(today) - dt.timedelta(days=8)).isoformat()
+        csv_text = ("tcgplayer_product_id,game,set,product,product_type,market,currency,cheapest_store_price,stores_in_stock,url,date\n"
+                    f"100,Magic: The Gathering,Star Trek,Collector Pack,Booster Pack,US,USD,31.95,5,https://tcgprices.app/test,{today}\n"
+                    f"101,Magic: The Gathering,Star Trek,Collector Box,Booster Box,UK,GBP,99,5,https://tcgprices.app/test,{today}\n"
+                    f"102,Magic: The Gathering,Star Trek,Wrong,Booster Pack,US,USD,1,1,https://tcgprices.app/test,{stale}\n"
+                    f"103,Pokemon,Other,Wrong,Booster Pack,US,USD,1,1,https://tcgprices.app/test,{today}\n"
+                    f"104,Magic,Star Trek,Wrong,Booster Pack,US,USD,NaN,1,https://tcgprices.app/test,{today}\n")
+        quotes = hits.parse_sealed_reference(io.StringIO(csv_text))
+        self.assertEqual(set(quotes), {"100"})
+        product = {"id":"p","set":"TRK","setName":"Star Trek","name":"Play Booster",
+                   "type":"play","sealedOffers":[hits.sealed_offer({"uuid":str(i),"name":"Test","identifiers":{"tcgplayerProductId":str(i)}},"pack") for i in (100,101)],
+                   "_cards":{},"_entries":set(),"_unresolved":0}
+        published = hits.make_catalog([product], {}, quotes)[0]
+        self.assertEqual(published["sealedOffers"][0]["referenceQuote"]["price"],31.95)
+        self.assertNotIn("price",published["sealedOffers"][0]["retailers"]["tcgplayer"])
+        self.assertNotIn("referenceQuote",published["sealedOffers"][1])
 
     def test_catalog_shards(self):
         with tempfile.TemporaryDirectory() as tmp:
