@@ -238,9 +238,21 @@
   <meta property="og:title" content="Free Static QR Code Generator — No Sign-Up | Jakemato">
   <meta property="og:description" content="Generate a free static QR code for a website and download it as a PNG. No account, paid redirect, or expiration imposed by Jakemato.">
   <meta property="og:url" content="https://jakemato.com/tools/qr/">
-  <script defer src="/assets/tool-events.js"></script>
+  <link rel="stylesheet" href="/assets/analytics.css?v=1">
+  <script defer src="/assets/tool-events.js?v=2"></script>
 </head>
 <body>
+  <section id="jm-analytics-panel" aria-labelledby="jm-analytics-title" hidden>
+    <div class="jm-copy">
+      <strong id="jm-analytics-title">Help improve Jakemato?</strong>
+      <p>Optional Google Analytics measures visits and tool usage. Your tool inputs aren't included in our custom events. <a href="/privacy/">Privacy details</a>.</p>
+    </div>
+    <div class="jm-actions">
+      <button type="button" data-analytics-choice="allow">Allow analytics</button>
+      <button type="button" data-analytics-choice="decline">Decline</button>
+    </div>
+  </section>
+
 
   <main class="shell">
     <a class="back-link" href="../../">← Back to Jakemato</a>
@@ -419,5 +431,11 @@ print("Saved my_qr_code.png")</code></pre>
     downloadBtn.addEventListener("click", downloadQr);
   </script>
 
+
+  <div id="jm-analytics-footer">
+    <a href="/privacy/">Privacy</a>
+    <button type="button" id="jm-analytics-settings" aria-controls="jm-analytics-panel" aria-expanded="false">Analytics settings</button>
+    <span id="jm-analytics-status" aria-live="polite">Analytics is off until you choose.</span>
+  </div>
 </body>
 </html>
