@@ -1,5 +1,7 @@
-"""Offline tests: price cutoff and product-specific printing/finish eligibility."""
+"""Offline tests for product, retailer and price accuracy."""
 import pathlib
+import json
+import tempfile
 import sys
 import unittest
 from unittest.mock import patch
@@ -66,7 +68,7 @@ class ProductAccuracyTests(unittest.TestCase):
             "normal": {"2026-10-17": 20.00},
             "foil": {"2026-10-17": 25.50}
         }}}}
-        self.assertIsNone(hits.public_hit(card, "nonfoil", prices))
+        self.assertEqual(hits.public_hit(card, "nonfoil", prices)["price"], 20.00)
         foil = hits.public_hit(card, "foil", prices)
         self.assertEqual(foil["price"], 25.50)
         self.assertEqual(foil["finish"], "foil")
@@ -74,6 +76,67 @@ class ProductAccuracyTests(unittest.TestCase):
         self.assertIn("abcf0012-aabb-ccdd", foil["image"])
         self.assertEqual(foil["tcgplayer"], "https://www.tcgplayer.com/product/1234")
         self.assertIsNone(hits.public_hit(card, "etched", prices))
+
+    def test_low_prices_and_exact_retailer_finishes(self):
+        card = {
+            "identifiers": {"scryfallId": "abc-test", "tcgplayerProductId": "123"},
+            "name": "Test Card", "setCode": "MH3", "number": "10",
+            "purchaseUrls": {"cardKingdom": "https://www.cardkingdom.com/example",
+                             "cardKingdomFoil": "https://www.cardkingdom.com/foil"}
+        }
+        prices = {"paper": {
+            "tcgplayer": {"currency": "USD", "retail": {"normal": {"2026-10-17": 0.25}, "foil": {"2026-10-17": 3}}},
+            "cardkingdom": {"currency": "USD", "retail": {"normal": {"2026-10-17": 1.25}, "foil": {"2026-10-17": 5}}},
+            "manapool": {"currency": "USD", "retail": {"normal": {"2026-10-17": 0.35}}}
+        }}
+        low = hits.public_hit(card, "nonfoil", prices)
+        self.assertEqual(low["price"], 0.25)
+        self.assertEqual(low["retailers"]["cardkingdom"]["price"], 1.25)
+        self.assertEqual(low["retailers"]["manapool"]["price"], 0.35)
+        foil = hits.public_hit(card, "foil", prices)
+        self.assertEqual(foil["retailers"]["cardkingdom"]["price"], 5)
+        self.assertNotIn("price", foil["retailers"]["manapool"])
+        self.assertEqual(foil["tcgplayer"], "https://www.tcgplayer.com/product/123")
+        self.assertIsNone(hits.retail_quote({"paper":{"tcgplayer":{"currency":"EUR","retail":{"normal":{"2026-10-17":5}}}}}, "tcgplayer", "normal"))
+
+    def test_sealed_pack_and_box_mapping(self):
+        pack = {"uuid":"pack-1", "category":"BOOSTER_PACK", "name":"Modern Horizons 3 Play Booster Pack",
+                "identifiers":{"tcgplayerProductId":"100"},
+                "contents":{"pack":[{"set":"MH3", "code":"default"}]}}
+        record = {"code":"MH3", "name":"Modern Horizons 3", "sealedProduct":[pack,
+            {"uuid":"box-1", "category":"BOOSTER_BOX", "name":"Modern Horizons 3 Play Booster Box",
+              "identifiers":{"tcgplayerProductId":"101"},
+              "contents":{"sealed":[{"uuid":"pack-1","set":"MH3","count":36}]}},
+            {"uuid":"wrong-box", "category":"BOOSTER_BOX", "name":"Collector Booster Box",
+             "contents":{"sealed":[{"uuid":"pack-2","set":"MH3","count":12}]}},
+            {"uuid":"mixed-box", "category":"BOOSTER_BOX", "name":"Mixed Booster Box",
+             "contents":{"sealed":[{"uuid":"pack-1","set":"MH3","count":1},
+                                   {"uuid":"pack-2","set":"MH3","count":1}]}}
+        ]}
+        offers = hits.sealed_products_for_config(record, "default", "PLAY")
+        self.assertEqual([o["id"] for o in offers], ["pack-1","box-1"])
+        self.assertEqual(offers[1]["packCount"],36)
+        self.assertEqual(offers[1]["retailers"]["tcgplayer"]["url"],"https://www.tcgplayer.com/product/101")
+        self.assertEqual(offers[0]["retailers"]["manapool"]["url"],"https://manapool.com/sealed/mh3/play-booster-pack")
+        self.assertNotIn("price",offers[0]["retailers"]["tcgplayer"])
+        # A sealed quote must come from that sealed UUID, not its constituent cards.
+        product = {"id":"p","set":"MH3","setName":"Modern Horizons 3","name":"Play Booster",
+                   "type":"play","sealedOffers":offers,"_cards":{},"_entries":set(),"_unresolved":0}
+        quotes={"box-1":{"paper":{"tcgplayer":{"currency":"USD","retail":{"normal":{"2026-10-17":300}}}}}}
+        published=hits.make_catalog([product],quotes)[0]
+        self.assertEqual(published["sealedOffers"][1]["retailers"]["tcgplayer"]["price"],300)
+        self.assertNotIn("price",published["sealedOffers"][0]["retailers"]["tcgplayer"])
+
+    def test_catalog_shards(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = pathlib.Path(tmp) / "hits.json"
+            hits.write_catalog([{"id":"p","set":"MH3","hits":[{"price":0.25}]}], out, "2026-10-17T00:00:00+00:00")
+            meta = json.loads(out.read_text())
+            data = json.loads((out.parent / "sets/MH3.json").read_text())
+            self.assertEqual(meta["schemaVersion"], 2)
+            self.assertNotIn("hits", meta["products"][0])
+            self.assertEqual(data["hits"]["p"][0]["price"],0.25)
+            self.assertEqual(meta["generatedAt"],data["generatedAt"])
 
     def test_unlisted_treatments_not_guessed(self):
         card = sample_card("a", "id-a", ["etched"])

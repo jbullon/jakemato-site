@@ -7,6 +7,8 @@ on:
       - "scripts/build_mtg_hits.py"
       - "tests/test_mtg_hits.py"
       - "tools/mtg-hits/index.html"
+      - "tools/mtg-hits/pack-hits.js"
+      - "tests/test_pack_hits.js"
       - ".github/workflows/update-mtg-hits.yml"
   schedule:
     - cron: "17 9 * * *"
@@ -17,6 +19,8 @@ on:
       - "scripts/build_mtg_hits.py"
       - "tests/test_mtg_hits.py"
       - "tools/mtg-hits/index.html"
+      - "tools/mtg-hits/pack-hits.js"
+      - "tests/test_pack_hits.js"
       - ".github/workflows/update-mtg-hits.yml"
 
 permissions:
@@ -35,7 +39,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Verify product/finish filtering
-        run: python -m unittest discover -s tests -p "test_mtg_hits.py" -v
+        run: |
+          python -m unittest discover -s tests -p "test_mtg_hits.py" -v
+          node --check tools/mtg-hits/pack-hits.js
+          node tests/test_pack_hits.js
 
   refresh:
     if: github.event_name != 'pull_request'
@@ -55,7 +62,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/mtg-hits/data/hits.json
+          git add tools/mtg-hits/data
           if git diff --cached --quiet; then
             echo "No catalog changes."
             exit 0

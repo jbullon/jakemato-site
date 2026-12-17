@@ -27,15 +27,27 @@
     .intro { max-width: 760px; margin: 20px 0 0; color: var(--muted); font-size: 1.05rem; }
     .filters { background: var(--card); border: 1px solid var(--line);
       border-radius: 16px; padding: 22px; margin: 22px 0 12px; }
-    .filter-grid { display: grid; grid-template-columns: 1fr 1.3fr;
+    .filter-grid { display: grid; grid-template-columns: 1fr 1.3fr minmax(115px, .55fr);
       gap: 14px; }
     label { display: block; margin-bottom: 7px; color: var(--muted);
       font-size: 0.85rem; font-weight: 700; }
-    select, input[type="search"] { width: 100%; min-height: 44px;
+    select, input[type="search"], input[type="number"] { width: 100%; min-height: 44px;
       border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
       background: #fff; color: var(--ink); font: inherit; }
     select:focus-visible, input:focus-visible, a:focus-visible {
       outline: 2px solid var(--accent); outline-offset: 2px; }
+    .purchase-panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 16px; }
+    .purchase-panel h2 { margin: 0 0 6px; font-size: 1.25rem; }
+    .purchase-panel p { margin: 6px 0 12px; }
+    .purchase-panel select { max-width: 600px; }
+    .retailer-list { width: 100%; margin-top: 12px; display: grid; gap: 5px; }
+    .retailer-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: .85rem; }
+    .retailer-row strong { display: block; }
+    .retailer-row small { display: block; color: var(--muted); font-size: .76rem; }
+    .retailer-row a { color: #285d3a; text-decoration: underline; font-weight: 700; }
+    .threshold-hint { margin: 4px 0 0; font-size: .78rem; color: var(--muted); }
+    .more { display: block; margin: 20px auto 0; padding: 11px 18px; border: 1px solid var(--accent); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+    [hidden] { display: none !important; }
     .search-row { margin-top: 14px; display: none; }
     .subtle { color: var(--muted); font-size: 0.92rem; }
     .status { margin: 24px 0; padding: 18px 20px; background: var(--card);
@@ -83,15 +95,15 @@
     }
     @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
   </style>
-  <meta name="description" content="Find Magic cards worth over $20 in specific Play Boosters, Collector Boosters, and Secret Lair drops by exact printing, finish, and estimated price.">
+  <meta name="description" content="Find Magic cards matching your price threshold in specific Play Boosters, Collector Boosters, and Secret Lair drops by exact printing, finish, and estimated price.">
   <link rel="canonical" href="https://jakemato.com/tools/mtg-hits/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jakemato">
   <meta property="og:title" content="MTG Pack Hits — Valuable Magic Booster Cards by Set | Jakemato">
-  <meta property="og:description" content="Find Magic cards worth over $20 in specific Play Boosters, Collector Boosters, and Secret Lair drops by exact printing, finish, and estimated price.">
+  <meta property="og:description" content="Find Magic cards matching your price threshold in specific Play Boosters, Collector Boosters, and Secret Lair drops by exact printing, finish, and estimated price.">
   <meta property="og:url" content="https://jakemato.com/tools/mtg-hits/">
   <link rel="stylesheet" href="/assets/analytics.css?v=1">
-  <script defer src="/assets/tool-events.js?v=2"></script>
+  <script defer src="/assets/tool-events.js?v=3"></script>
 </head>
 <body>
   <section id="jm-analytics-panel" aria-labelledby="jm-analytics-title" hidden>
@@ -110,7 +122,7 @@
     <header>
       <p class="eyebrow">MTG Pack Hits · by Jakemato</p>
       <h1>MTG Pack Hits.</h1>
-      <p class="intro">Pick a real booster product or a Secret Lair drop. See the exact card printings and finishes valued over $20, with pictures and links to TCGplayer.</p>
+      <p class="intro">Pick a real booster product or a Secret Lair drop. See the exact card printings and finishes that meet your chosen minimum price, compare retailer quotes, and find the exact product.</p>
     </header>
     <section class="filters" aria-label="Choose a Magic product">
       <div class="filter-grid">
@@ -122,6 +134,11 @@
           <label for="productSelect">Pack / product</label>
           <select id="productSelect" disabled><option>Choose a set first</option></select>
         </div>
+        <div>
+          <label for="minimumPrice">Minimum value (USD)</label>
+          <input id="minimumPrice" type="number" min="0" step="0.01" value="20" inputmode="decimal" disabled>
+          <p class="threshold-hint" id="thresholdHint">Based on TCGplayer price.</p>
+        </div>
       </div>
       <div class="search-row" id="searchRow">
         <label for="dropSearch">Find a Secret Lair drop</label>
@@ -129,174 +146,32 @@
       </div>
       <p id="updated" class="subtle" aria-live="polite">Loading product data…</p>
     </section>
+    <section id="purchasePanel" class="purchase-panel" hidden aria-labelledby="purchaseTitle">
+      <h2 id="purchaseTitle">Shop this sealed product</h2>
+      <p class="subtle">Compare the exact pack, box or drop. Check retailer listings for current prices and availability.</p>
+      <label for="sealedSelect">Pack / box / drop</label>
+      <select id="sealedSelect"></select>
+      <p class="subtle" id="sealedDetails"></p>
+      <div id="sealedRetailers" class="retailer-list"></div>
+    </section>
     <div id="status" class="status" role="status">Loading verified pack contents and prices…</div>
     <section id="results" hidden aria-live="polite">
       <div class="results-heading">
-        <h2 id="resultsTitle">Hits over $20</h2>
+        <h2 id="resultsTitle">Priced hits</h2>
         <span class="subtle" id="resultsCount"></span>
       </div>
       <div id="hitsGrid" class="results-grid"></div>
+      <button id="showMore" class="more" type="button" hidden>Show more cards</button>
     </section>
     <section class="notes">
       <h2>How the hits are checked</h2>
-      <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops use individually listed product contents. Prices come from MTGJSON's daily TCGplayer retail feed. Card art uses the exact Scryfall printing ID, and TCGplayer links go to the matching print when available.</p>
-      <p>Prices are daily TCGplayer USD retail estimates via MTGJSON, not guaranteed current checkout prices. Only versions with a reported price strictly above $20 are shown. Missing prices, unpriced serialized variants, unverified products, and unknown Secret Lair bonus cards are not guessed. A missing source reference is flagged for the selected product.</p>
-      <p>Card images are copyright Wizards of the Coast and their artists. Card data and imagery: <a href="https://scryfall.com/" target="_blank" rel="noopener noreferrer">Scryfall</a>. Sealed product composition: <a href="https://mtgjson.com/" target="_blank" rel="noopener noreferrer">MTGJSON</a>. Not affiliated with or endorsed by either service or Wizards of the Coast.</p>
+      <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops use individually listed product contents. Prices come from MTGJSON's daily USD retail feeds. The threshold uses TCGplayer estimates; comparison quotes use the same printing and finish when reported. Card art uses the exact Scryfall printing ID.</p>
+      <p>Quotes are informational, can have different reporting dates, and exclude any shipping, fees, or tax. A retailer search/printing link may require selecting the correct variant. Sealed pack and box prices are only displayed if the feed supplies a price for that exact sealed product; otherwise follow the retailer link. Missing prices, unpriced serialized variants, unverified products, and unknown Secret Lair bonus cards are not guessed. A missing source reference is flagged for the selected product.</p>
+      <p>Card images are copyright Wizards of the Coast and their artists. Card data and imagery: <a href="https://scryfall.com/" target="_blank" rel="noopener noreferrer">Scryfall</a>. Sealed product composition: <a href="https://mtgjson.com/" target="_blank" rel="noopener noreferrer">MTGJSON</a>. This product uses TCGplayer data but is not endorsed or certified by TCGplayer. Not affiliated with or endorsed by Wizards of the Coast. Retailer links are not currently monetized.</p>
     </section>
     <footer>jakemato.com</footer>
   </main>
-  <script>
-    "use strict";
-    const setSelect = document.getElementById("setSelect");
-    const productSelect = document.getElementById("productSelect");
-    const dropSearch = document.getElementById("dropSearch");
-    const searchRow = document.getElementById("searchRow");
-    const updated = document.getElementById("updated");
-    const status = document.getElementById("status");
-    const results = document.getElementById("results");
-    const title = document.getElementById("resultsTitle");
-    const count = document.getElementById("resultsCount");
-    const grid = document.getElementById("hitsGrid");
-    let products = [];
-
-    function option(value, label) {
-      const entry = document.createElement("option");
-      entry.value = value;
-      entry.textContent = label;
-      return entry;
-    }
-    function setStatus(message, isError) {
-      status.hidden = false;
-      status.textContent = message;
-      status.classList.toggle("error", Boolean(isError));
-    }
-    function showProduct() {
-      const product = products.find(item => item.id === productSelect.value);
-      grid.replaceChildren();
-      results.hidden = !product;
-      if (!product) {
-        setStatus("No verified products match this selection.", false);
-        return;
-      }
-      title.textContent = product.setName + " — " + product.name;
-      count.textContent = product.hits.length + " hits over $20";
-      if (product.unresolved > 0) {
-        setStatus("Some card/finish references could not be verified for this product (" +
-          product.unresolved + "). Results may be incomplete.", false);
-      } else if (!product.hits.length) {
-        setStatus("No priced printings over $20 in this product today.", false);
-      } else {
-        status.hidden = true;
-      }
-      const fragment = document.createDocumentFragment();
-      for (const hit of product.hits) {
-        const article = document.createElement("article");
-        article.className = "hit";
-        if (hit.image && hit.image.startsWith("https://")) {
-          const img = document.createElement("img");
-          img.src = hit.image;
-          img.alt = hit.name + " (" + hit.set + " #" + hit.number + ", " + hit.finish + ")";
-          img.loading = "lazy";
-          img.decoding = "async";
-          article.appendChild(img);
-        } else {
-          const empty = document.createElement("div");
-          empty.className = "image-placeholder";
-          empty.textContent = "No image available";
-          article.appendChild(empty);
-        }
-        const main = document.createElement("div");
-        main.className = "hit-main";
-        const name = document.createElement("h3");
-        name.className = "hit-name";
-        name.textContent = hit.name;
-        const price = document.createElement("div");
-        price.className = "hit-price";
-        price.textContent = "$" + hit.price.toFixed(2);
-        const meta = document.createElement("p");
-        meta.className = "hit-meta";
-        meta.textContent = hit.set + " #" + hit.number;
-        const finish = document.createElement("span");
-        finish.className = "pill";
-        finish.textContent = hit.finish === "nonfoil" ? "Nonfoil" :
-          (hit.finish === "etched" ? "Foil-etched" : "Foil");
-        main.append(name, price, meta, finish);
-        if (hit.tcgplayer && hit.tcgplayer.startsWith("https://")) {
-          const link = document.createElement("a");
-          link.className = "hit-link";
-          link.href = hit.tcgplayer;
-          link.textContent = "View on TCGplayer ↗";
-          link.dataset.track = "tcgplayer_link_clicked";
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          main.appendChild(link);
-        }
-        article.appendChild(main);
-        fragment.appendChild(article);
-      }
-      grid.appendChild(fragment);
-    }
-    function populateProducts() {
-      const selectedSet = setSelect.value;
-      const query = selectedSet === "SLD" ? dropSearch.value.trim().toLowerCase() : "";
-      const subset = products.filter(p => p.set === selectedSet &&
-        p.name.toLowerCase().includes(query));
-      const current = productSelect.value;
-      productSelect.replaceChildren();
-      for (const product of subset) {
-        productSelect.appendChild(option(product.id, product.name));
-      }
-      productSelect.disabled = !subset.length;
-      if (subset.some(p => p.id === current)) productSelect.value = current;
-      showProduct();
-    }
-    async function load() {
-      try {
-        const response = await fetch("./data/hits.json", {cache: "no-cache"});
-        if (!response.ok) throw new Error("The daily product catalog has not been published yet.");
-        const data = await response.json();
-        if (!Array.isArray(data.products) || !data.products.length) {
-          throw new Error("No verified products are currently available.");
-        }
-        products = data.products;
-        const sets = new Map();
-        for (const product of products) {
-          sets.set(product.set, product.setName);
-        }
-        setSelect.replaceChildren();
-        for (const [code, name] of [...sets].sort((a, b) =>
-          a[0] === "MH3" ? -1 : b[0] === "MH3" ? 1 :
-          a[0] === "SLD" ? 1 : b[0] === "SLD" ? -1 :
-          a[1].localeCompare(b[1]))) {
-          setSelect.appendChild(option(code, name));
-        }
-        setSelect.disabled = false;
-        setSelect.value = sets.has("MH3") ? "MH3" : setSelect.options[0].value;
-        updated.textContent = "Data refreshed " + new Date(data.generatedAt).toLocaleString() +
-          " · USD prices · strictly over $20";
-        updateSet();
-      } catch (error) {
-        setStatus("Could not load pack data: " + error.message +
-          " Please try again later.", true);
-        updated.textContent = "Data currently unavailable.";
-      }
-    }
-    function updateSet() {
-      searchRow.style.display = setSelect.value === "SLD" ? "block" : "none";
-      dropSearch.value = "";
-      productSelect.value = "";
-      populateProducts();
-      const play = products.find(p => p.set === setSelect.value && p.type === "play");
-      if (play && [...productSelect.options].some(o => o.value === play.id)) {
-        productSelect.value = play.id;
-        showProduct();
-      }
-    }
-    setSelect.addEventListener("change", () => { window.jakematoTrack?.("mtg_set_selected"); updateSet(); });
-    productSelect.addEventListener("change", () => { window.jakematoTrack?.("mtg_product_selected"); showProduct(); });
-    dropSearch.addEventListener("input", populateProducts);
-    load();
-  </script>
+  <script src="./pack-hits.js?v=1"></script>
 
   <div id="jm-analytics-footer">
     <a href="/privacy/">Privacy</a>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build product-accurate, daily MTG $20+ hits for Jakemato.
+"""Build product-accurate, daily MTG priced hits for Jakemato.
 
 MTGJSON identifies the *actual product sheets*, including cross-set cards and
 foil/nonfoil slots. MTGJSON supplies daily TCGplayer prices and print-specific
@@ -8,6 +8,10 @@ purchase links; Scryfall printing IDs identify the correct card images. No card 
 import datetime as dt
 import gzip
 import json
+import math
+import re
+import unicodedata
+import urllib.parse
 import pathlib
 import time
 import urllib.error
@@ -16,7 +20,7 @@ import urllib.request
 BASE = "https://mtgjson.com/api/v5"
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "tools/mtg-hits/data/hits.json"
-MIN_PRICE = 20.0
+MIN_PRICE = 0.0
 USER_AGENT = "JakematoMTGHits/1.0 (https://jakemato.com)"
 PACK_TYPES = {"PLAY": "Play Booster", "COLLECTOR": "Collector Booster",
               "DRAFT": "Draft Booster", "SET": "Set Booster"}
@@ -70,6 +74,134 @@ def pack_type_by_config(set_record):
             if linked.get("set", "").upper() == set_record["code"].upper():
                 result[linked.get("code")] = subtype
     return result
+
+
+def retailer_link(product, retailer, finish="nonfoil"):
+    """Only source-backed product links, with a direct TCGplayer ID where available."""
+    urls = product.get("purchaseUrls") or {}
+    identifiers = product.get("identifiers") or {}
+    if retailer == "tcgplayer":
+        special = {"foil": ("tcgplayerAlternativeFoilProductId", "tcgplayerAlternativeFoil"),
+                   "etched": ("tcgplayerEtchedProductId", "tcgplayerEtched")}.get(finish)
+        if special:
+            product_id = str(identifiers.get(special[0]) or "")
+            if product_id.isdigit():
+                return "https://www.tcgplayer.com/product/" + product_id
+            if urls.get(special[1]):
+                return urls[special[1]]
+            if finish == "etched":
+                return None
+        product_id = str(identifiers.get("tcgplayerProductId") or "")
+        if product_id.isdigit():
+            return "https://www.tcgplayer.com/product/" + product_id
+        return urls.get("tcgplayer")
+    if retailer == "cardkingdom":
+        return urls.get({"nonfoil": "cardKingdom", "foil": "cardKingdomFoil",
+                         "etched": "cardKingdomEtched"}[finish])
+    return None
+
+
+def slug(value):
+    text = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+
+
+def mana_printing_link(card):
+    code, number, name = card.get("setCode"), card.get("number"), card.get("name")
+    if code and number and name and slug(name):
+        return ("https://manapool.com/card/" + urllib.parse.quote(code.lower(), safe="") +
+                "/" + urllib.parse.quote(str(number), safe="") + "/" + slug(name))
+    return None
+
+
+def retail_quote(price_record, retailer, field):
+    listing = ((price_record or {}).get("paper") or {}).get(retailer) or {}
+    if str(listing.get("currency", "")).upper() != "USD":
+        return None
+    points = (listing.get("retail") or {}).get(field) or {}
+    if not points:
+        return None
+    try:
+        day = max(points)
+        dt.date.fromisoformat(day)
+        price = float(points[day])
+    except (ValueError, TypeError, KeyError):
+        return None
+    if not math.isfinite(price) or round(price, 2) <= 0:
+        return None
+    return {"price": round(price, 2), "date": day}
+
+
+def sealed_offer(product, kind, code=None, pack_type=None, standard=False):
+    """Retain exact physical product IDs; no estimated sealed price from singles."""
+    retailers = {}
+    tcg = retailer_link(product, "tcgplayer")
+    ck = retailer_link(product, "cardkingdom")
+    if tcg:
+        retailers["tcgplayer"] = {"url": tcg}
+    if ck:
+        retailers["cardkingdom"] = {"url": ck}
+    elif product.get("name"):
+        retailers["cardkingdom"] = {
+            "url": "https://www.cardkingdom.com/catalog/search?" +
+                   urllib.parse.urlencode({"filter[name]": product["name"]}),
+            "search": True,
+        }
+    # Mana Pool publishes this URL pattern for standard named packs and boxes.
+    # Do not guess alternate artwork, language, or other variant URLs.
+    if standard and code and pack_type and kind in {"pack", "box"}:
+        retailers["manapool"] = {
+            "url": "https://manapool.com/sealed/" + code.lower() + "/" +
+                   pack_type.lower() + "-booster-" + kind,
+            "search": True,
+        }
+    return {"id": product.get("uuid"), "name": product["name"],
+            "kind": kind, "retailers": retailers}
+
+
+def sealed_products_for_config(record, config_id, kind):
+    code = record["code"].upper()
+    physical = record.get("sealedProduct") or []
+    def matches(item):
+        return any(str(ref.get("set", "")).upper() == code and ref.get("code") == config_id
+                   for ref in (item.get("contents") or {}).get("pack", []))
+    packs = [item for item in physical
+             if (item.get("category") or "").upper() == "BOOSTER_PACK" and matches(item)]
+    pack_ids = {item.get("uuid") for item in packs if item.get("uuid")}
+    boxes = []
+    for item in physical:
+        if (item.get("category") or "").upper() != "BOOSTER_BOX":
+            continue
+        contents = item.get("contents") or {}
+        refs = contents.get("sealed") or []
+        linked = (refs and all(ref.get("uuid") in pack_ids and
+                               str(ref.get("set", code)).upper() == code for ref in refs))
+        direct = matches(item)
+        if linked or direct:
+            # Exclude boxes with additional packs or sealed SKUs outside this configuration.
+            if refs and not linked:
+                continue
+            direct_packs = contents.get("pack") or []
+            if direct_packs and not all(str(ref.get("set", "")).upper() == code and
+                                        ref.get("code") == config_id for ref in direct_packs):
+                continue
+            boxes.append(item)
+    offers = []
+    for offer_kind, items in (("pack", packs), ("box", boxes)):
+        for item in items:
+            if not item.get("uuid") or not item.get("name"):
+                continue
+            # Only a unique, conventional pack/box is eligible for a standard Mana Pool URL.
+            name = slug(item["name"])
+            suffix = slug(PACK_TYPES[kind] + " " + offer_kind)
+            standard = len(items) == 1 and name == slug(record["name"]) + "-" + suffix
+            offer = sealed_offer(item, offer_kind, code, kind, standard)
+            if offer_kind == "box":
+                refs = (item.get("contents") or {}).get("sealed") or []
+                if refs and all(isinstance(ref.get("count"), int) and ref["count"] > 0 for ref in refs):
+                    offer["packCount"] = sum(ref["count"] for ref in refs)
+            offers.append(offer)
+    return offers
 
 
 def finish_for_sheet(card, sheet_name, is_foil):
@@ -140,6 +272,7 @@ def collect_boosters(record, cache):
             "setName": record["name"],
             "name": PACK_TYPES[kind],
             "type": kind.lower(),
+            "sealedOffers": sealed_products_for_config(record, config_id, kind),
             "_entries": entries,
             "_cards": {uuid: card_by_uuid[uuid] for uuid, _ in entries},
             "_unresolved": missing,
@@ -201,6 +334,7 @@ def collect_secret_lair(cache):
             "setName": "Secret Lair",
             "name": product["name"],
             "type": "secret-lair",
+            "sealedOffers": [sealed_offer(product, "drop")],
             "_entries": entries,
             "_cards": {uuid: cards[uuid] for uuid, _ in entries},
             "_unresolved": missing
@@ -225,36 +359,28 @@ def fetch_daily_prices():
 
 
 def public_hit(card, finish, price_record):
-    """TCGplayer retail price for the exact UUID and physical foil variant."""
-    listing = ((price_record or {}).get("paper") or {}).get("tcgplayer") or {}
-    if listing.get("currency", "USD").upper() != "USD":
-        return None
+    """Compare same-printing, same-finish USD quotes; TCGplayer is the filter baseline."""
     field = {"nonfoil": "normal", "foil": "foil", "etched": "etched"}[finish]
-    points = (listing.get("retail") or {}).get(field) or {}
-    if not points:
-        return None
-    try:
-        price = float(points[max(points)])
-    except (ValueError, TypeError):
-        return None
-    if price <= MIN_PRICE:
+    tcg = retail_quote(price_record, "tcgplayer", field)
+    if not tcg or tcg["price"] <= MIN_PRICE:
         return None
     sid = (card.get("identifiers") or {}).get("scryfallId")
     if not sid or len(sid) < 3:
         return None
     image = "https://cards.scryfall.io/normal/front/" + sid[0] + "/" + sid[1] + "/" + sid + ".jpg"
-    urls = card.get("purchaseUrls") or {}
-    url = (urls.get("tcgplayerEtched") if finish == "etched" else
-           urls.get("tcgplayerAlternativeFoil") if finish == "foil" else None)
+    retailers = {"tcgplayer": {**tcg, "url": retailer_link(card, "tcgplayer", finish)}}
+    for retailer in ("cardkingdom", "manapool"):
+        quote = retail_quote(price_record, retailer, field)
+        url = (retailer_link(card, retailer, finish) if retailer == "cardkingdom"
+               else mana_printing_link(card))
+        if quote or url:
+            retailers[retailer] = {**(quote or {}), "url": url}
+            if retailer == "manapool":
+                retailers[retailer]["search"] = True
     return {
-        "id": sid,
-        "name": card["name"],
-        "set": card.get("setCode", "").upper(),
-        "number": card.get("number", ""),
-        "finish": finish,
-        "price": round(price, 2),
-        "image": image,
-        "tcgplayer": url or urls.get("tcgplayer"),
+        "id": sid, "name": card["name"], "set": card.get("setCode", "").upper(),
+        "number": card.get("number", ""), "finish": finish, "price": tcg["price"],
+        "image": image, "tcgplayer": retailers["tcgplayer"]["url"], "retailers": retailers,
     }
 
 
@@ -273,6 +399,14 @@ def make_catalog(products, prices):
                 seen.add((uuid, finish))
                 product_hits.append(hit)
         product_hits.sort(key=lambda h: (-h["price"], h["name"], h["finish"]))
+        for offer in product.get("sealedOffers", []):
+            # The normal-price field is accepted only if the exact sealed UUID has
+            # a price record. MTGJSON generally provides singles, not sealed quotes.
+            for retailer in ("tcgplayer", "cardkingdom", "manapool"):
+                quote = retail_quote(prices.get(offer["id"]), retailer, "normal")
+                if quote:
+                    existing = offer["retailers"].setdefault(retailer, {})
+                    existing.update(quote)
         product["hits"] = product_hits
         product["unresolved"] = product.pop("_unresolved")
         published.append(product)
@@ -313,19 +447,40 @@ def build():
     if coverage < len(ids) * 0.7:
         raise RuntimeError("TCGplayer price feed coverage too low; preserving old data")
     catalog = make_catalog(products, prices)
-    # A missing source card means the listing may be incomplete. Make it visible.
-    payload = {
-        "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+    write_catalog(catalog)
+
+
+def write_catalog(catalog, output=OUTPUT, generated_at=None):
+    """One small index and one lazily fetched card data file per set."""
+    generated_at = generated_at or dt.datetime.now(dt.timezone.utc).isoformat()
+    directory = output.parent / "sets"
+    directory.mkdir(parents=True, exist_ok=True)
+    by_set = {}
+    index = []
+    for product in catalog:
+        code = product["set"]
+        if not re.fullmatch(r"[A-Z0-9]+", code):
+            raise ValueError("Unexpected set code: " + code)
+        by_set.setdefault(code, {})[product["id"]] = product["hits"]
+        index.append({k: v for k, v in product.items() if k != "hits"})
+    def write_json(path, payload):
+        temp = path.with_suffix(".tmp")
+        temp.write_text(json.dumps(payload, separators=(",", ":"), ensure_ascii=False),
+                        encoding="utf-8")
+        temp.replace(path)
+    for code, hits in by_set.items():
+        write_json(directory / (code + ".json"), {"generatedAt": generated_at, "hits": hits})
+    write_json(output, {
+        "schemaVersion": 2, "generatedAt": generated_at,
         "minimumPriceExclusive": MIN_PRICE,
         "pricingSource": "MTGJSON TCGplayer daily USD retail estimates",
-        "products": catalog,
-    }
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    temp = OUTPUT.with_suffix(".tmp")
-    temp.write_text(json.dumps(payload, separators=(",", ":"), ensure_ascii=False),
-                    encoding="utf-8")
-    temp.replace(OUTPUT)
-    print("Wrote", OUTPUT, "with", len(catalog), "products", flush=True)
+        "products": index,
+    })
+    # Remove stale set files only after the replacement index is ready.
+    for path in directory.glob("*.json"):
+        if path.stem not in by_set:
+            path.unlink()
+    print("Wrote", output, "with", len(index), "products across", len(by_set), "sets", flush=True)
 
 
 if __name__ == "__main__":
