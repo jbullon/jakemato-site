@@ -14,19 +14,19 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt2908446",
+      "id": "tt1951266",
       "type": "movie",
-      "name": "Insurgent",
-      "poster": "https://image.tmdb.org/t/p/w185/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+      "name": "The Hunger Games: Mockingjay - Part 2",
+      "poster": "https://image.tmdb.org/t/p/w185/lImKHDfExAulp16grYm8zD5eONE.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
-        "Science Fiction",
-        "Thriller"
+        "Adventure",
+        "Science Fiction"
       ],
-      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 6.2",
+      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 6.6",
       "releaseInfo": "2015",
-      "imdbRating": "6.2"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt8861802",
@@ -58,18 +58,36 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt1073241",
+      "id": "tt2273657",
       "type": "movie",
-      "name": "Nothing but the Truth",
-      "poster": "https://image.tmdb.org/t/p/w185/ueJXKG3PFoDPEhcKtIjP52fCRQ5.jpg",
+      "name": "True Story",
+      "poster": "https://image.tmdb.org/t/p/w185/ncP8XQ0bXP0xSpJmMsRt8mUcEXd.jpg",
       "posterShape": "poster",
       "genres": [
+        "Crime",
         "Drama",
-        "Thriller"
+        "History"
       ],
-      "description": "Mandys Picks • Adjacent to: The Life of David Gale • IMDb 7.1",
-      "releaseInfo": "2008",
-      "imdbRating": "7.1"
+      "description": "Mandys Picks • Adjacent to: The Life of David Gale • IMDb 6.3",
+      "releaseInfo": "2015",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt4073790",
+      "type": "movie",
+      "name": "The Darkest Minds",
+      "poster": "https://image.tmdb.org/t/p/w185/8NdQneXBYVbBKt81bFhXiyThe0h.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Science Fiction",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 5.7",
+      "releaseInfo": "2018",
+      "imdbRating": "5.7"
     },
     {
       "id": "tt0455326",
@@ -104,33 +122,18 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt2076822",
+      "id": "tt6483364",
       "type": "movie",
-      "name": "Chaos Walking",
-      "poster": "https://image.tmdb.org/t/p/w185/xAYGdGBGptNkisXRpmhZSry6SPF.jpg",
+      "name": "Teen Spirit",
+      "poster": "https://image.tmdb.org/t/p/w185/8FF6jFKFbwrWWDEVVkGIZGL5mBU.jpg",
       "posterShape": "poster",
       "genres": [
-        "Fantasy",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Hunger Games • IMDb 5.7",
-      "releaseInfo": "2021",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt0437405",
-      "type": "movie",
-      "name": "Paper Man",
-      "poster": "https://image.tmdb.org/t/p/w185/wneK8G9E26FUqYo4KjPlsD0TIII.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
+        "Music",
         "Drama"
       ],
-      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 6.5",
-      "releaseInfo": "2009",
-      "imdbRating": "6.5"
+      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 6.1",
+      "releaseInfo": "2019",
+      "imdbRating": "6.1"
     },
     {
       "id": "tt27131358",
@@ -145,21 +148,6 @@
       "description": "Mandys Picks • Adjacent to: The Notebook • IMDb 7.0",
       "releaseInfo": "2024",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt6998518",
-      "type": "movie",
-      "name": "Mandy",
-      "poster": "https://image.tmdb.org/t/p/w185/m0yf7J7HsKeK6E81SMRcX8vx6mH.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Fantasy",
-        "Action",
-        "Horror"
-      ],
-      "description": "Mandys Picks • Adjacent to: The Substance, Kill Bill: Vol. 1 • IMDb 6.5",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5"
     },
     {
       "id": "tt2294449",
@@ -188,6 +176,20 @@
       "description": "Mandys Picks • Adjacent to: Anchorman: The Legend of Ron Burgundy, Because I Said So • IMDb 5.7",
       "releaseInfo": "2026",
       "imdbRating": "5.7"
+    },
+    {
+      "id": "tt1093908",
+      "type": "movie",
+      "name": "Confessions of a Shopaholic",
+      "poster": "https://image.tmdb.org/t/p/w185/r17R9OIC0pKDqqsNore6atYLCVZ.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Mandys Picks • Adjacent to: He's Just Not That Into You • IMDb 5.9",
+      "releaseInfo": "2009",
+      "imdbRating": "5.9"
     },
     {
       "id": "tt0137523",
@@ -318,6 +320,20 @@
       "imdbRating": "6.3"
     },
     {
+      "id": "tt33039440",
+      "type": "movie",
+      "name": "The Wrong Paris",
+      "poster": "https://image.tmdb.org/t/p/w185/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Mandys Picks • Adjacent to: How to Lose a Guy in 10 Days, He's Just Not That Into You, 50 First Dates • IMDb 6.1",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
       "id": "tt0870984",
       "type": "movie",
       "name": "Antichrist",
@@ -333,20 +349,6 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt33039440",
-      "type": "movie",
-      "name": "The Wrong Paris",
-      "poster": "https://image.tmdb.org/t/p/w185/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "description": "Mandys Picks • Adjacent to: How to Lose a Guy in 10 Days, He's Just Not That Into You, 50 First Dates • IMDb 6.1",
-      "releaseInfo": "2025",
-      "imdbRating": "6.1"
-    },
-    {
       "id": "tt0087635",
       "type": "movie",
       "name": "The Lonely Guy",
@@ -359,6 +361,21 @@
       "description": "Mandys Picks • Adjacent to: 50 First Dates, How to Lose a Guy in 10 Days • IMDb 6.2",
       "releaseInfo": "1984",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt6998518",
+      "type": "movie",
+      "name": "Mandy",
+      "poster": "https://image.tmdb.org/t/p/w185/m0yf7J7HsKeK6E81SMRcX8vx6mH.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Horror"
+      ],
+      "description": "Mandys Picks • Adjacent to: The Substance • IMDb 6.5",
+      "releaseInfo": "2018",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt1691338",
@@ -391,18 +408,18 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt4925292",
+      "id": "tt21276878",
       "type": "movie",
-      "name": "Lady Bird",
-      "poster": "https://image.tmdb.org/t/p/w185/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg",
+      "name": "You Are So Not Invited to My Bat Mitzvah",
+      "poster": "https://image.tmdb.org/t/p/w185/ukpifWBW2xEmMtJX4bCpoNpWEr2.jpg",
       "posterShape": "poster",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
-      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 7.4",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4"
+      "description": "Mandys Picks • Adjacent to: Mean Girls • IMDb 5.9",
+      "releaseInfo": "2023",
+      "imdbRating": "5.9"
     },
     {
       "id": "tt22408160",
@@ -430,20 +447,6 @@
       "description": "Mandys Picks • Adjacent to: Step Brothers • IMDb 6.5",
       "releaseInfo": "2013",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt0112641",
-      "type": "movie",
-      "name": "Casino",
-      "poster": "https://image.tmdb.org/t/p/w185/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 8.2",
-      "releaseInfo": "1995",
-      "imdbRating": "8.2"
     },
     {
       "id": "tt0816556",
@@ -474,18 +477,19 @@
       "imdbRating": "5.9"
     },
     {
-      "id": "tt0307901",
+      "id": "tt0498399",
       "type": "movie",
-      "name": "25th Hour",
-      "poster": "https://image.tmdb.org/t/p/w185/uW7tTRElr2tRhmAVESzvHy4ByXg.jpg",
+      "name": "We Own the Night",
+      "poster": "https://image.tmdb.org/t/p/w185/rsKhSr3UNjG2DhVj2KPj0ARujez.jpg",
       "posterShape": "poster",
       "genres": [
+        "Drama",
         "Crime",
-        "Drama"
+        "Thriller"
       ],
-      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 7.6",
-      "releaseInfo": "2002",
-      "imdbRating": "7.6"
+      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 6.8",
+      "releaseInfo": "2007",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt2183014",
@@ -562,19 +566,18 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt4805316",
+      "id": "tt0112641",
       "type": "movie",
-      "name": "A Dark Song",
-      "poster": "https://image.tmdb.org/t/p/w185/fguce8M1bZnWjVkRWCFh9P3kt6A.jpg",
+      "name": "Casino",
+      "poster": "https://image.tmdb.org/t/p/w185/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
       "posterShape": "poster",
       "genres": [
-        "Horror",
-        "Fantasy",
-        "Mystery"
+        "Crime",
+        "Drama"
       ],
-      "description": "Mandys Picks • Adjacent to: Hereditary • IMDb 6.2",
-      "releaseInfo": "2016",
-      "imdbRating": "6.2"
+      "description": "Mandys Picks • Adjacent to: Molly's Game • IMDb 8.2",
+      "releaseInfo": "1995",
+      "imdbRating": "8.2"
     }
   ]
 }
