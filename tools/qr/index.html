@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Free Static QR Code Generator | Jakemato</title>
+  <title>Free Static QR Code Generator — No Sign-Up | Jakemato</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <style>
@@ -231,6 +231,14 @@
     crossorigin="anonymous"
     referrerpolicy="no-referrer">
   </script>
+  <meta name="description" content="Generate a free static QR code for a website and download it as a PNG. No account, paid redirect, or expiration imposed by Jakemato.">
+  <link rel="canonical" href="https://jakemato.com/tools/qr/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jakemato">
+  <meta property="og:title" content="Free Static QR Code Generator — No Sign-Up | Jakemato">
+  <meta property="og:description" content="Generate a free static QR code for a website and download it as a PNG. No account, paid redirect, or expiration imposed by Jakemato.">
+  <meta property="og:url" content="https://jakemato.com/tools/qr/">
+  <script defer src="/assets/tool-events.js"></script>
 </head>
 <body>
 
@@ -378,6 +386,7 @@ print("Saved my_qr_code.png")</code></pre>
       qrOutput.style.display = "block";
       downloadBtn.disabled = false;
       showMessage("Static QR generated for: " + finalUrl);
+      window.jakematoTrack?.("qr_generated");
     }
 
     function downloadQr() {
@@ -403,6 +412,7 @@ print("Saved my_qr_code.png")</code></pre>
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
+      window.jakematoTrack?.("qr_downloaded");
     }
 
     form.addEventListener("submit", generateQr);
