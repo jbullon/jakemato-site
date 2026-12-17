@@ -1,0 +1,29 @@
+/* Shared consent UI, visually independent of each tool's theme. */
+#jm-analytics-panel[hidden] { display: none !important; }
+#jm-analytics-panel, #jm-analytics-footer {
+  box-sizing: border-box; font: 14px/1.5 Arial, Helvetica, sans-serif;
+  color: #17251e; background: #fffefa; border: 1px solid #d9dfd1;
+  width: min(100% - 32px, 760px); margin: 12px auto; padding: 14px 16px;
+  border-radius: 12px; text-align: left;
+}
+#jm-analytics-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+#jm-analytics-panel .jm-copy { flex: 1 1 290px; min-width: 0; }
+#jm-analytics-panel p { margin: 2px 0 0; color: #45564c; font: inherit; }
+#jm-analytics-panel a, #jm-analytics-footer a { color: #235f43; text-decoration: underline; }
+#jm-analytics-panel .jm-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+#jm-analytics-panel button, #jm-analytics-footer button {
+  box-sizing: border-box; font: 600 14px/1.4 Arial, Helvetica, sans-serif;
+  border: 1px solid #42654f; color: #173a2d; background: #fffefa; border-radius: 8px;
+  padding: 9px 13px; box-shadow: none; width: auto; min-height: 40px; cursor: pointer; margin: 0;
+}
+#jm-analytics-panel button:hover, #jm-analytics-footer button:hover { background: #e8f0d8; }
+#jm-analytics-panel button:focus-visible, #jm-analytics-footer button:focus-visible,
+#jm-analytics-panel a:focus-visible, #jm-analytics-footer a:focus-visible {
+  outline: 3px solid #bf731a; outline-offset: 2px;
+}
+#jm-analytics-footer { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 16px; }
+#jm-analytics-footer #jm-analytics-status { color: #45564c; }
+@media(max-width: 480px) {
+  #jm-analytics-panel .jm-actions { width: 100%; }
+  #jm-analytics-panel .jm-actions button { flex: 1; }
+}
