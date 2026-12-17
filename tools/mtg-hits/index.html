@@ -45,6 +45,12 @@
     .retailer-row strong { display: block; }
     .retailer-row small { display: block; color: var(--muted); font-size: .76rem; }
     .retailer-row a { color: #285d3a; text-decoration: underline; font-weight: 700; }
+    .sealed-reference { display: grid; gap: 4px; padding: 12px; border: 1px solid #b8ccb9; border-radius: 10px; background: #f0f6ef; }
+    .sealed-reference small { color: var(--muted); }
+    .sealed-reference a { color: #285d3a; font-weight: 700; font-size: .85rem; }
+    .chase-pill { color: #765116; background: #f6ebcc; }
+    #headliners .hit { border-color: #d4c294; }
+    #headliners .subtle { margin-top: 5px; }
     .threshold-hint { margin: 4px 0 0; font-size: .78rem; color: var(--muted); }
     .more { display: block; margin: 20px auto 0; padding: 11px 18px; border: 1px solid var(--accent); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
     [hidden] { display: none !important; }
@@ -152,7 +158,13 @@
       <label for="sealedSelect">Pack / box / drop</label>
       <select id="sealedSelect"></select>
       <p class="subtle" id="sealedDetails"></p>
+      <div id="sealedReference" class="sealed-reference" hidden></div>
       <div id="sealedRetailers" class="retailer-list"></div>
+    </section>
+    <section id="headliners" hidden aria-labelledby="headlinerTitle">
+      <div class="results-heading"><h2 id="headlinerTitle">Ultra-Rare Chase Cards</h2></div>
+      <p class="subtle">Seven actor-signed headliners, fewer than 250 copies of each; English-language cards found only in Collector Boosters. Shown regardless of price threshold. A missing quote is not a value of $0. <a href="https://magic.wizards.com/en/news/feature/collecting-star-trek" target="_blank" rel="noopener noreferrer">Wizards’ collecting guide</a>.</p>
+      <div id="headlinerGrid" class="results-grid"></div>
     </section>
     <div id="status" class="status" role="status">Loading verified pack contents and prices…</div>
     <section id="results" hidden aria-live="polite">
@@ -166,12 +178,12 @@
     <section class="notes">
       <h2>How the hits are checked</h2>
       <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops use individually listed product contents. Prices come from MTGJSON's daily USD retail feeds. The threshold uses TCGplayer estimates; comparison quotes use the same printing and finish when reported. Card art uses the exact Scryfall printing ID.</p>
-      <p>Quotes are informational, can have different reporting dates, and exclude any shipping, fees, or tax. A retailer search/printing link may require selecting the correct variant. Sealed pack and box prices are only displayed if the feed supplies a price for that exact sealed product; otherwise follow the retailer link. Missing prices, unpriced serialized variants, unverified products, and unknown Secret Lair bonus cards are not guessed. A missing source reference is flagged for the selected product.</p>
+      <p>Quotes are informational, can have different reporting dates, and exclude any shipping, fees, or tax. A retailer search/printing link may require selecting the correct variant. Sealed retailer quotes require an exact product match. The independent lowest US store price is from <a href="https://tcgprices.app/data" target="_blank" rel="noopener noreferrer">TCG Prices</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), matched by TCGplayer product ID, and is not a TCGplayer quote. Officially documented Star Trek signed headliners are shown separately, including when no price is reported. Missing prices, other unverified variants, unverified products, and unknown Secret Lair bonus cards are not guessed. A missing source reference is flagged for the selected product.</p>
       <p>Card images are copyright Wizards of the Coast and their artists. Card data and imagery: <a href="https://scryfall.com/" target="_blank" rel="noopener noreferrer">Scryfall</a>. Sealed product composition: <a href="https://mtgjson.com/" target="_blank" rel="noopener noreferrer">MTGJSON</a>. This product uses TCGplayer data but is not endorsed or certified by TCGplayer. Not affiliated with or endorsed by Wizards of the Coast. Retailer links are not currently monetized.</p>
     </section>
     <footer>jakemato.com</footer>
   </main>
-  <script src="./pack-hits.js?v=1"></script>
+  <script src="./pack-hits.js?v=2"></script>
 
   <div id="jm-analytics-footer">
     <a href="/privacy/">Privacy</a>

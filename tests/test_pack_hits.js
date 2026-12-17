@@ -19,17 +19,17 @@ class Element {
 }
 const ids = ["setSelect","productSelect","dropSearch","minimumPrice","thresholdHint","updated","status",
   "results","resultsTitle","resultsCount","hitsGrid","showMore","purchasePanel","sealedSelect","sealedDetails",
-  "sealedRetailers","searchRow"];
+  "sealedRetailers","searchRow","headliners","headlinerGrid","sealedReference"];
 const generation = "2026-12-17T01:00:00+00:00";
 const hit = (n, price) => ({name:"Card "+n,price,set:"MH3",number:String(n),finish:"nonfoil",retailers:{
   tcgplayer:{price,date:"2026-12-17",url:"https://www.tcgplayer.com/product/123"},
   cardkingdom:{price:price+0.1,url:"https://www.cardkingdom.com/example"}}});
 const offers = [
-  {id:"pack",name:"Play Booster Pack",kind:"pack",retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/1"}}},
+  {id:"pack",name:"Play Booster Pack",kind:"pack",referenceQuote:{price:31.95,date:"2026-12-17",stores:5,url:"https://tcgprices.app/test"},retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/1"}}},
   {id:"box",name:"Play Booster Box",kind:"box",packCount:36,retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/2"}}}
 ];
 const products = [{id:"mh3-play",set:"MH3",setName:"Modern Horizons 3",name:"Play Booster",type:"play",sealedOffers:offers},
-  {id:"mh3-collector",set:"MH3",setName:"Modern Horizons 3",name:"Collector Booster",type:"collector"},
+  {id:"mh3-collector",set:"MH3",setName:"Modern Horizons 3",name:"Collector Booster",type:"collector",headliners:[{name:"Signed card",set:"MH3",number:"1000",finish:"foil",price:null,treatment:"Actor-signed headliner",retailers:{}}]},
   {id:"sld-test",set:"SLD",setName:"Secret Lair",name:"Test Drop",type:"secret-lair"}];
 const hits = [...Array.from({length:45}, (_,i)=>hit(i,25)),hit(45,20),hit(46,5),hit(47,0.25)];
 const fixtures = {
@@ -62,17 +62,27 @@ const settle=()=>new Promise(resolve=>setImmediate(resolve));
   assert.match(d.resultsCount.textContent,/48 priced/);
   assert.equal(d.purchasePanel.hidden,false);
   assert.equal(d.sealedSelect.children.length,2);
+  assert.equal(d.sealedReference.hidden,false);
+  assert.match(d.sealedReference.children[0].textContent,/\$31.95/);
+  assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"No verified price");
   d.sealedSelect.value="box";d.sealedSelect.events.change();
   assert.match(d.sealedDetails.textContent,/36 packs/);
+  assert.equal(d.sealedReference.hidden,true);
   assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"No verified price");
   assert.equal(d.sealedRetailers.children[0].children[1].href,"https://www.tcgplayer.com/product/2");
   d.minimumPrice.value="100";d.minimumPrice.events.change();
   assert.equal(d.hitsGrid.children.length,0);
   assert.match(d.status.textContent,/No priced printings/);
+  d.productSelect.value="mh3-collector";d.productSelect.events.change();
+  assert.equal(d.headliners.hidden,false);
+  assert.equal(d.headlinerGrid.children.length,1);
+  assert.equal(d.headlinerGrid.children[0].children[1].children[1].textContent,"No verified market price");
+  assert.equal(d.hitsGrid.children.length,0);
   d.minimumPrice.value="nope";d.minimumPrice.events.change();assert.match(d.status.textContent,/Enter a valid minimum/);
   d.minimumPrice.value="0";d.setSelect.value="SLD";d.setSelect.events.change();await settle();
   assert.equal(d.hitsGrid.children.length,1);
   assert.equal(d.purchasePanel.hidden,true);
+  assert.equal(d.headliners.hidden,true);
   assert.ok(events.includes("mtg_threshold_changed"));assert.ok(events.includes("mtg_sealed_selected"));
   const legacy=setup({"./data/hits.json":{generatedAt:generation,minimumPriceExclusive:20,products:[{...products[0],hits:[hit(1,25)]}]}});
   await settle();assert.equal(legacy.d.minimumPrice.min,"20");
