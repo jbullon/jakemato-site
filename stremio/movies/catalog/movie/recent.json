@@ -1,6 +1,87 @@
 {
   "metas": [
     {
+      "id": "tt39216616",
+      "type": "movie",
+      "name": "The Interview",
+      "poster": "https://image.tmdb.org/t/p/w185/v3o02TchvmDwTbU6EiDoJAoLD1X.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 17, 2026 • Digital • NR"
+    },
+    {
+      "id": "tt52745685",
+      "type": "movie",
+      "name": "I'm on Observation Duty",
+      "poster": "https://image.tmdb.org/t/p/w185/55pzR0a8x6sCoBnNv4HpP9BoDOG.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 17, 2026 • Premiere • NR"
+    },
+    {
+      "id": "tt52745545",
+      "type": "movie",
+      "name": "Crawling",
+      "poster": "https://image.tmdb.org/t/p/w185/4hWfD0RODNnxoxpnq6WI5QpiXzk.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 17, 2026 • Premiere • NR"
+    },
+    {
+      "id": "tt38354266",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga 2",
+      "poster": "https://image.tmdb.org/t/p/w185/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 17, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "GdQmEBFxuJg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt44879019",
+      "type": "movie",
+      "name": "Cameron Winter at Carnegie Hall",
+      "poster": "https://image.tmdb.org/t/p/w185/2M76qcM9nL31pnQemARtd3P9tCH.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 17, 2026 • Limited theatrical • NR • IMDb 7.8",
+      "imdbRating": "7.8",
+      "trailers": [
+        {
+          "source": "E8olY56RpkU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt50613927",
+      "type": "movie",
+      "name": "Almost, Always",
+      "poster": "https://image.tmdb.org/t/p/w185/ezcLWHEh7mAwUhYINGTfAv8Zv7Z.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 17, 2026 • Premiere • NR"
+    },
+    {
       "id": "tt39150043",
       "type": "movie",
       "name": "To Hold a Mountain",
@@ -588,26 +669,6 @@
       ]
     },
     {
-      "id": "tt44879019",
-      "type": "movie",
-      "name": "Cameron Winter at Carnegie Hall",
-      "poster": "https://image.tmdb.org/t/p/w185/2M76qcM9nL31pnQemARtd3P9tCH.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 14, 2026 • Limited theatrical • NR • IMDb 7.8",
-      "imdbRating": "7.8",
-      "trailers": [
-        {
-          "source": "E8olY56RpkU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
@@ -866,7 +927,6 @@
       "posterShape": "poster",
       "genres": [
         "Drama",
-        "Horror",
         "Thriller"
       ],
       "releaseInfo": "2026",
@@ -1972,7 +2032,7 @@
       "imdbRating": "7.5",
       "trailers": [
         {
-          "source": "oY0enudBnTs",
+          "source": "qLAKmsEdNTw",
           "type": "Trailer"
         }
       ]
@@ -3546,8 +3606,9 @@
       "poster": "https://image.tmdb.org/t/p/w185/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
       "posterShape": "poster",
       "genres": [
+        "Animation",
         "Science Fiction",
-        "Animation"
+        "Thriller"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 4, 2026 • Premiere • R • IMDb 1.9",
@@ -4292,27 +4353,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt0204715",
-      "type": "movie",
-      "name": "Ultraman",
-      "poster": "https://image.tmdb.org/t/p/w185/pitk5UaDy1MuGuTn9E6eMCj06LE.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 2, 2026 • Digital • NR • IMDb 6.9",
-      "imdbRating": "6.9",
-      "trailers": [
-        {
-          "source": "CUkcAYMCbHY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt43564240",
       "type": "movie",
       "name": "The Origin of Ultraman",
@@ -4593,6 +4633,27 @@
       "trailers": [
         {
           "source": "uJqaGLmZpGo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt0204715",
+      "type": "movie",
+      "name": "Akio Jissoji's Ultraman",
+      "poster": "https://image.tmdb.org/t/p/w185/pitk5UaDy1MuGuTn9E6eMCj06LE.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 2, 2026 • Digital • NR • IMDb 6.9",
+      "imdbRating": "6.9",
+      "trailers": [
+        {
+          "source": "CUkcAYMCbHY",
           "type": "Trailer"
         }
       ]
@@ -8286,7 +8347,7 @@
       "id": "tt41869493",
       "type": "movie",
       "name": "Too Cheap",
-      "poster": "https://image.tmdb.org/t/p/w185/vmpWrt0n4Dvzf8KXTmaFbkGEb7.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/z379KHfpUEojIGZ0W3joIaURanF.jpg",
       "posterShape": "poster",
       "genres": [
         "Science Fiction",
@@ -9210,7 +9271,7 @@
       "id": "tt37501891",
       "type": "movie",
       "name": "ENE Repeat",
-      "poster": "https://image.tmdb.org/t/p/w185/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/lyQW4uFvoHWBOYo3WWF3Ke57PPV.jpg",
       "posterShape": "poster",
       "genres": [
         "Comedy",
@@ -10020,234 +10081,6 @@
           "type": "Trailer"
         }
       ]
-    },
-    {
-      "id": "tt43615409",
-      "type": "movie",
-      "name": "Valleys of the Earth",
-      "poster": "https://image.tmdb.org/t/p/w185/rhp6J0YoUgcE6e1JNck1KYRM61f.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Thriller",
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere / Digital • NR",
-      "trailers": [
-        {
-          "source": "9Mjzqv3Uihw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt49241135",
-      "type": "movie",
-      "name": "There's No Place Like Home",
-      "poster": "https://image.tmdb.org/t/p/w185/b9DPUTcNTqP1pRDTW2ZDNu6UmpT.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Limited theatrical • NR"
-    },
-    {
-      "id": "tt21188986",
-      "type": "movie",
-      "name": "The Dreamed Adventure",
-      "poster": "https://image.tmdb.org/t/p/w185/aC2YiLDDs89mmb2n6Na0NbPKi0j.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR • IMDb 6.5",
-      "imdbRating": "6.5",
-      "trailers": [
-        {
-          "source": "D0qtEXdMje0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37255709",
-      "type": "movie",
-      "name": "The Detached",
-      "poster": "https://image.tmdb.org/t/p/w185/agVQU6cgSGYsjCK3TANDJOCYDmx.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Digital • NR • IMDb 5.9",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt37529712",
-      "type": "movie",
-      "name": "The Christmas App",
-      "poster": "https://image.tmdb.org/t/p/w185/zhRcfe1RV9MY7b3HWaORVHGN7MK.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR • IMDb 6.3",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt44567991",
-      "type": "movie",
-      "name": "Neighbours of the Beast",
-      "poster": "https://image.tmdb.org/t/p/w185/wNlKbbzNAjplzQTJk2DZpG6Q9OW.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt46389108",
-      "type": "movie",
-      "name": "Make Work",
-      "poster": "https://image.tmdb.org/t/p/w185/tGVVBXjM0CSWsIe0bNtnlI1Ye4A.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt39570084",
-      "type": "movie",
-      "name": "Landscapes of Memory",
-      "poster": "https://image.tmdb.org/t/p/w185/vBK2nPHDH7xwyckk1fiU73XqRkp.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR • IMDb 7.6",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt45962579",
-      "type": "movie",
-      "name": "How To Make a Killing on YouTube",
-      "poster": "https://image.tmdb.org/t/p/w185/fL67FYJOGPTxq1SYSaDgQIgmqhi.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Digital • NR",
-      "trailers": [
-        {
-          "source": "hQgZYw3vZ14",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35487769",
-      "type": "movie",
-      "name": "Dive in Wonderland",
-      "poster": "https://image.tmdb.org/t/p/w185/2spTqDZIEQybOI3evqcymH8Qjo8.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Limited theatrical • NR • IMDb 6.2",
-      "imdbRating": "6.2",
-      "trailers": [
-        {
-          "source": "Y6fNuySFktc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt51201053",
-      "type": "movie",
-      "name": "Darius Rucker: They Called Me Hootie",
-      "poster": "https://image.tmdb.org/t/p/w185/ir7EsjwI0IBknrYt7JHaKGMIrqu.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Digital • NR • IMDb 7.3",
-      "imdbRating": "7.3",
-      "trailers": [
-        {
-          "source": "qsL7zmdi_1Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37883236",
-      "type": "movie",
-      "name": "Christmas Miracle - Chronicles",
-      "poster": "https://image.tmdb.org/t/p/w185/knyC9K58sN1Puoq8u794xc5zSCl.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Family",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Theatrical • NR"
-    },
-    {
-      "id": "tt40789778",
-      "type": "movie",
-      "name": "Bluefish",
-      "poster": "https://image.tmdb.org/t/p/w185/3800iHKLPlJr0U0yEslMY5wbkXr.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Action"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt41593304",
-      "type": "movie",
-      "name": "A Man of His Time",
-      "poster": "https://image.tmdb.org/t/p/w185/4JvPjkH0OXm6K1IFcjl2kk8gerC.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR • IMDb 7.0",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt39297467",
-      "type": "movie",
-      "name": "A Deadly Proposal",
-      "poster": "https://image.tmdb.org/t/p/w185/vzmWVXDE2d9r9eJUHjCDd95uraD.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 16, 2026 • Premiere • NR"
     }
   ]
 }
