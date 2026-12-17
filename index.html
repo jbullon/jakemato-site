@@ -12,7 +12,8 @@
   <meta property="og:description" content="Free online tools for collectors, curious people, and everyday problems.">
   <meta property="og:url" content="https://jakemato.com/">
   <meta name="theme-color" content="#173a2d">
-  <script defer src="/assets/tool-events.js"></script>
+  <link rel="stylesheet" href="/assets/analytics.css?v=1">
+  <script defer src="/assets/tool-events.js?v=2"></script>
   <style>
     :root{--ink:#17251e;--muted:#526059;--canvas:#f6f5ee;--paper:#fffefa;--forest:#173a2d;--light:#e8f0d8;--line:#d9dfd1;--green:#2f644a;--accent:#d9ed9e}
     *{box-sizing:border-box} html{scroll-padding-top:22px} body{margin:0;background:var(--canvas);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
@@ -44,6 +45,17 @@
   </style>
 </head>
 <body>
+  <section id="jm-analytics-panel" aria-labelledby="jm-analytics-title" hidden>
+    <div class="jm-copy">
+      <strong id="jm-analytics-title">Help improve Jakemato?</strong>
+      <p>Optional Google Analytics measures visits and tool usage. Your tool inputs aren't included in our custom events. <a href="/privacy/">Privacy details</a>.</p>
+    </div>
+    <div class="jm-actions">
+      <button type="button" data-analytics-choice="allow">Allow analytics</button>
+      <button type="button" data-analytics-choice="decline">Decline</button>
+    </div>
+  </section>
+
   <a class="skip" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="top">
@@ -56,7 +68,7 @@
           <h1>Useful tools for useful people.</h1>
           <p>Free, straightforward web tools for collectors, curious people, and everyday problems. Built by Jake.</p>
         </div>
-        <a class="feature" href="/tools/mtg-hits/" data-track="mtg_tool_opened">
+        <a class="feature" href="/tools/mtg-hits/">
           <div>
             <div class="feature-kicker">Featured tool · Trading cards</div>
             <h2>MTG Pack Hits</h2>
@@ -68,11 +80,11 @@
       <section class="block" id="tools" aria-labelledby="tools-title">
         <h2 class="section-title" id="tools-title">More free tools</h2>
         <div class="tools">
-          <a class="tool" href="/tools/qr/" data-track="qr_tool_opened">
+          <a class="tool" href="/tools/qr/">
             <div><div class="tool-kicker">Everyday utility</div><h3>Static QR Code Generator</h3><p>Create a permanent static QR code for a website and download it as a PNG. No account or redirect required.</p></div>
             <div class="tool-link">Generate a QR code <span class="arrow" aria-hidden="true">↗</span></div>
           </a>
-          <a class="tool" href="/tools/movies/" data-track="movie_tool_opened">
+          <a class="tool" href="/tools/movies/">
             <div><div class="tool-kicker">Entertainment</div><h3>Movie Selector</h3><p>Find recent and upcoming US movie releases, filter by genre and rating, or browse the Stremio add-on.</p></div>
             <div class="tool-link">Find something to watch <span class="arrow" aria-hidden="true">↗</span></div>
           </a>
@@ -88,6 +100,12 @@
       </section>
     </main>
     <footer><span>Jakemato · Built by Jake</span><a href="https://github.com/jbullon/jakemato-site" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a></footer>
+  </div>
+
+  <div id="jm-analytics-footer">
+    <a href="/privacy/">Privacy</a>
+    <button type="button" id="jm-analytics-settings" aria-controls="jm-analytics-panel" aria-expanded="false">Analytics settings</button>
+    <span id="jm-analytics-status" aria-live="polite">Analytics is off until you choose.</span>
   </div>
 </body>
 </html>
