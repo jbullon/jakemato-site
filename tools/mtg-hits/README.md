@@ -18,10 +18,10 @@ cream/green/rounded-card style.
   not treated as verified. Mystery bonus cards are not assumed.
 - **Price and image:** MTGJSON's daily \`AllPricesToday.json.gz\` TCGplayer
   USD retail prices for each exact MTGJSON printing UUID and specific
-  normal/foil/etched finish must be strictly above $20. The matching
+  normal/foil/etched finish must have a positive reported price. The browser applies an inclusive adjustable minimum, initially $20. The matching
   \`identifiers.scryfallId\` supplies the printing's full card image URL.
   MTGJSON's print-specific \`purchaseUrls.tcgplayer\` or etched/alternative
-  foil link goes to TCGplayer. Unpriced versions are omitted.
+  foil link goes to TCGplayer. Unpriced versions are omitted. Card Kingdom and Mana Pool quotes are included only for the same UUID and finish, when reported in the USD retail feed; no conversion or substitution across finishes.
 - **Coverage:** paper booster releases from 2024 onward (where source
   sheets and product classifications exist), with MH3 always included,
   plus individually documented Secret Lair drops. It is not an
@@ -40,6 +40,7 @@ To refresh locally:
 
 \`\`\`sh
 python -m unittest discover -s tests -p "test_mtg_hits.py" -v
+node tests/test_pack_hits.js
 python scripts/build_mtg_hits.py
 \`\`\`
 

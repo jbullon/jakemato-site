@@ -7,6 +7,8 @@
   const allowed = new Set([
     "mtg_tool_opened", "qr_tool_opened", "movie_tool_opened",
     "mtg_set_selected", "mtg_product_selected", "tcgplayer_link_clicked",
+    "mtg_threshold_changed", "mtg_sealed_selected", "tcgplayer_sealed_clicked",
+    "cardkingdom_link_clicked", "manapool_link_clicked", "cardkingdom_sealed_clicked", "manapool_sealed_clicked",
     "qr_generated", "qr_downloaded", "movie_filter_applied", "stremio_install_clicked"
   ]);
   const pages = {

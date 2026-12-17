@@ -1,0 +1,228 @@
+"use strict";
+
+const el = id => document.getElementById(id);
+const setSelect = el("setSelect"), productSelect = el("productSelect"), dropSearch = el("dropSearch");
+const minimum = el("minimumPrice"), thresholdHint = el("thresholdHint"), updated = el("updated");
+const statusBox = el("status"), results = el("results"), title = el("resultsTitle"), count = el("resultsCount");
+const grid = el("hitsGrid"), more = el("showMore"), purchasePanel = el("purchasePanel");
+const sealedSelect = el("sealedSelect"), sealedDetails = el("sealedDetails"), sealedRetailers = el("sealedRetailers");
+let products = [], catalog = null, setHits = null, selectedVersion = 0, filtered = [], shown = 0;
+const PAGE_SIZE = 40;
+const cachedSets = new Map();
+const vendors = {tcgplayer: "TCGplayer", cardkingdom: "Card Kingdom", manapool: "Mana Pool"};
+const money = amount => "$" + Number(amount).toFixed(2);
+const track = name => window.jakematoTrack?.(name);
+
+function node(tag, text, cls) {
+  const item = document.createElement(tag);
+  if (text != null) item.textContent = text;
+  if (cls) item.className = cls;
+  return item;
+}
+function option(value, label) {
+  const entry = node("option", label);
+  entry.value = value;
+  return entry;
+}
+function setStatus(message, isError = false) {
+  statusBox.hidden = false;
+  statusBox.textContent = message;
+  statusBox.classList.toggle("error", isError);
+}
+function getProduct() {
+  return products.find(item => item.id === productSelect.value && item.set === setSelect.value);
+}
+function isLegacy() {
+  return catalog?.schemaVersion !== 2;
+}
+function threshold() {
+  if (!catalog) return 20;
+  const value = minimum.valueAsNumber;
+  return Number.isFinite(value) && value >= Number(minimum.min) ? value : null;
+}
+function safeUrl(value) {
+  try {
+    const u = new URL(value);
+    if (u.protocol === "https:" &&
+        ["tcgplayer.com", "www.tcgplayer.com", "cardkingdom.com", "www.cardkingdom.com",
+         "manapool.com", "www.manapool.com", "mtgjson.com", "www.mtgjson.com"].includes(u.hostname)) return u.href;
+  } catch (_) {}
+  return null;
+}
+function retailerRows(target, quotes, sealed = false) {
+  target.replaceChildren();
+  for (const [key, label] of Object.entries(vendors)) {
+    const quote = quotes?.[key];
+    if (!sealed && !quote) continue;
+    const row = node("div", null, "retailer-row");
+    const info = node("div");
+    info.append(node("strong", label));
+    const price = Number.isFinite(quote?.price) && quote.price > 0 ? money(quote.price) : "No verified price";
+    info.append(node("small", price + (quote?.date ? " · " + quote.date : "")));
+    row.append(info);
+    const url = safeUrl(quote?.url);
+    if (url) {
+      const a = node("a", (quote.search ? "Find on " : "View on ") + label + " ↗");
+      a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+      a.dataset.track = key + (sealed ? "_sealed_clicked" : "_link_clicked");
+      row.append(a);
+    } else if (sealed) {
+      row.append(node("small", "No product link"));
+    }
+    target.append(row);
+  }
+}
+function renderSealed() {
+  const selected = getProduct()?.sealedOffers?.find(o => String(o.id) === sealedSelect.value);
+  if (!selected) { purchasePanel.hidden = true; return; }
+  purchasePanel.hidden = false;
+  sealedDetails.textContent = selected.packCount ? selected.packCount + " packs in this box." :
+    selected.kind === "pack" ? "One booster pack." : selected.kind === "drop" ? "One Secret Lair drop." : "Sealed booster box.";
+  retailerRows(sealedRetailers, selected.retailers, true);
+}
+function populateSealed(product) {
+  const previous = sealedSelect.value;
+  sealedSelect.replaceChildren();
+  const offers = product?.sealedOffers || [];
+  for (const item of offers) {
+    sealedSelect.append(option(String(item.id), item.name));
+  }
+  if (offers.some(o => String(o.id) === previous)) sealedSelect.value = previous;
+  sealedSelect.disabled = !offers.length;
+  renderSealed();
+}
+function renderHit(hit) {
+  const article = node("article", null, "hit");
+  if (hit.image && hit.image.startsWith("https://cards.scryfall.io/")) {
+    const img = node("img");
+    img.src = hit.image;
+    img.alt = hit.name + " (" + hit.set + " #" + hit.number + ", " + hit.finish + ")";
+    img.loading = "lazy"; img.decoding = "async";
+    article.append(img);
+  } else {
+    article.append(node("div", "No image available", "image-placeholder"));
+  }
+  const main = node("div", null, "hit-main");
+  main.append(node("h3", hit.name, "hit-name"));
+  main.append(node("div", money(hit.price), "hit-price"));
+  main.append(node("small", "TCGplayer estimate", "subtle"));
+  main.append(node("p", hit.set + " #" + hit.number, "hit-meta"));
+  main.append(node("span", hit.finish === "nonfoil" ? "Nonfoil" :
+    hit.finish === "etched" ? "Foil-etched" : "Foil", "pill"));
+  const comparison = node("div", null, "retailer-list");
+  retailerRows(comparison, hit.retailers || {tcgplayer: {url: hit.tcgplayer, price: hit.price}});
+  main.append(comparison);
+  article.append(main);
+  return article;
+}
+function appendPage() {
+  const part = document.createDocumentFragment();
+  const end = Math.min(shown + PAGE_SIZE, filtered.length);
+  for (; shown < end; shown++) part.append(renderHit(filtered[shown]));
+  grid.append(part);
+  count.textContent = filtered.length + " priced " + (filtered.length === 1 ? "printing" : "printings") +
+    " · showing " + shown;
+  more.hidden = shown >= filtered.length;
+  if (!more.hidden) more.textContent = "Show " + Math.min(PAGE_SIZE, filtered.length - shown) + " more cards";
+}
+function showProduct({updateSealed = true} = {}) {
+  const product = getProduct();
+  grid.replaceChildren(); more.hidden = true;
+  results.hidden = !product;
+  if (updateSealed) populateSealed(product);
+  if (!product) { setStatus("No verified products match this selection."); return; }
+  title.textContent = product.setName + " — " + product.name;
+  const hits = isLegacy() ? product.hits : setHits?.[product.id];
+  if (!Array.isArray(hits)) { setStatus("Product prices are temporarily unavailable.", true); count.textContent = ""; return; }
+  const cutoff = threshold();
+  if (cutoff === null) { setStatus("Enter a valid minimum of " + money(Number(minimum.min)) + " or more."); count.textContent = ""; return; }
+  filtered = hits.filter(hit => Number.isFinite(hit.price) && hit.price >= cutoff);
+  shown = 0;
+  if (product.unresolved > 0) {
+    setStatus("Some card/finish references could not be verified (" + product.unresolved +
+      "). Results may be incomplete." + (filtered.length ? "" : " No reported prices meet this threshold."));
+  } else if (!filtered.length) {
+    setStatus("No priced printings meet the " + money(cutoff) + " minimum today.");
+  } else statusBox.hidden = true;
+  appendPage();
+}
+function populateProducts(preferPlay = false) {
+  const code = setSelect.value;
+  const query = code === "SLD" ? dropSearch.value.trim().toLowerCase() : "";
+  const subset = products.filter(p => p.set === code && p.name.toLowerCase().includes(query));
+  const current = productSelect.value;
+  productSelect.replaceChildren();
+  for (const product of subset) productSelect.append(option(product.id, product.name));
+  productSelect.disabled = !subset.length;
+  if (subset.some(p => p.id === current)) productSelect.value = current;
+  else if (preferPlay) {
+    const play = subset.find(p => p.type === "play");
+    if (play) productSelect.value = play.id;
+  }
+  showProduct();
+}
+async function fetchSet(code) {
+  if (!/^[A-Z0-9]+$/.test(code)) throw new Error("Invalid set code");
+  if (!cachedSets.has(code)) {
+    cachedSets.set(code, (async () => {
+      const response = await fetch("./data/sets/" + code + ".json?v=" +
+        encodeURIComponent(catalog.generatedAt), {cache: "no-cache"});
+      if (!response.ok) throw new Error("Set price data could not be loaded");
+      const data = await response.json();
+      if (data.generatedAt !== catalog.generatedAt || !data.hits) {
+        throw new Error("The catalog was just refreshed; reload the page");
+      }
+      return data.hits;
+    })());
+  }
+  try { return await cachedSets.get(code); }
+  catch (err) { cachedSets.delete(code); throw err; }
+}
+async function updateSet() {
+  const version = ++selectedVersion, code = setSelect.value;
+  el("searchRow").style.display = code === "SLD" ? "block" : "none";
+  dropSearch.value = ""; dropSearch.disabled = true; productSelect.disabled = true;
+  productSelect.replaceChildren(option("", "Loading products…"));
+  results.hidden = true; purchasePanel.hidden = true;
+  setStatus("Loading verified pack data…");
+  try {
+    const hits = isLegacy() ? null : await fetchSet(code);
+    if (version !== selectedVersion) return;
+    setHits = hits; dropSearch.disabled = false;
+    populateProducts(true);
+  } catch (err) {
+    if (version === selectedVersion) setStatus(err.message + ". Please refresh and try again.", true);
+  }
+}
+async function load() {
+  try {
+    const response = await fetch("./data/hits.json", {cache: "no-cache"});
+    if (!response.ok) throw new Error("The daily catalog has not been published yet");
+    catalog = await response.json();
+    if (!Array.isArray(catalog.products) || !catalog.products.length) throw new Error("No verified products are available");
+    products = catalog.products;
+    const sets = new Map(products.map(product => [product.set, product.setName]));
+    setSelect.replaceChildren();
+    for (const [code, name] of [...sets].sort((a,b) => a[0] === "MH3" ? -1 : b[0] === "MH3" ? 1 :
+      a[0] === "SLD" ? 1 : b[0] === "SLD" ? -1 : a[1].localeCompare(b[1]))) {
+      setSelect.append(option(code, name));
+    }
+    setSelect.disabled = false;
+    minimum.disabled = false;
+    minimum.min = isLegacy() ? String(catalog.minimumPriceExclusive || 20) : "0";
+    if (isLegacy()) thresholdHint.textContent = "Older catalog: lower-priced cards appear after the next refresh.";
+    setSelect.value = sets.has("MH3") ? "MH3" : setSelect.options[0].value;
+    updated.textContent = "Data refreshed " + new Date(catalog.generatedAt).toLocaleString() + " · USD estimates";
+    await updateSet();
+  } catch (error) {
+    setStatus("Could not load pack data: " + error.message + ". Please try again later.", true);
+    updated.textContent = "Data currently unavailable.";
+  }
+}
+setSelect.addEventListener("change", () => {track("mtg_set_selected"); updateSet();});
+productSelect.addEventListener("change", () => {track("mtg_product_selected"); showProduct();});
+dropSearch.addEventListener("input", () => populateProducts());
+minimum.addEventListener("change", () => {track("mtg_threshold_changed"); showProduct({updateSealed:false});});
+sealedSelect.addEventListener("change", () => {track("mtg_sealed_selected"); renderSealed();});
+more.addEventListener("click", appendPage);
+load();

@@ -10,7 +10,7 @@ GA4 property: Jakemato, measurement ID `G-17DW3FDVWC`. The public homepage and t
 4. Use Analytics settings to revoke consent; verify no fresh collection. Declining cannot delete historical GA data. Analytics totals cover consenting users and will undercount total traffic.
 5. Review the site privacy disclosure before further commercial analytics or ads and assess any applicable privacy obligations.
 
-Events: mtg_tool_opened, qr_tool_opened, movie_tool_opened, mtg_set_selected, mtg_product_selected, tcgplayer_link_clicked, qr_generated, qr_downloaded, movie_filter_applied, stremio_install_clicked.
+Events: mtg_tool_opened, qr_tool_opened, movie_tool_opened, mtg_set_selected, mtg_product_selected, mtg_threshold_changed, mtg_sealed_selected, tcgplayer_link_clicked, tcgplayer_sealed_clicked, cardkingdom_link_clicked, cardkingdom_sealed_clicked, manapool_link_clicked, manapool_sealed_clicked, qr_generated, qr_downloaded, movie_filter_applied, stremio_install_clicked.
 
 ## Search Console
 
