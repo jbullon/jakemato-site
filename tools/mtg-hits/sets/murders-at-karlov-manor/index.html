@@ -105,12 +105,12 @@
     }
     @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
   </style>
-  <meta name="description" content="Explore Murders at Karlov Manor Magic: The Gathering pack hits. Compare exact card printings, chase cards and reported retail prices for Play Booster, Collector Booster.">
+  <meta name="description" content="Explore Murders at Karlov Manor Magic: The Gathering pack hits. Compare exact card printings, chase cards and reported retail prices for Play Booster, Booster, Collector Booster.">
   <link rel="canonical" href="https://jakemato.com/tools/mtg-hits/sets/murders-at-karlov-manor/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jakemato">
   <meta property="og:title" content="Murders at Karlov Manor MTG Pack Hits — Most Valuable Cards | Jakemato">
-  <meta property="og:description" content="Explore Murders at Karlov Manor Magic: The Gathering pack hits. Compare exact card printings, chase cards and reported retail prices for Play Booster, Collector Booster.">
+  <meta property="og:description" content="Explore Murders at Karlov Manor Magic: The Gathering pack hits. Compare exact card printings, chase cards and reported retail prices for Play Booster, Booster, Collector Booster.">
   <meta property="og:url" content="https://jakemato.com/tools/mtg-hits/sets/murders-at-karlov-manor/">
   <link rel="stylesheet" href="/assets/analytics.css?v=1">
   <script defer src="/assets/tool-events.js?v=3"></script>
@@ -177,6 +177,7 @@
         <h2 id="resultsTitle">Priced hits</h2>
         <span class="subtle" id="resultsCount"></span>
       </div>
+      <p id="dropNote" class="subtle" hidden></p>
       <div id="hitsGrid" class="results-grid"></div>
       <button id="showMore" class="more" type="button" hidden>Show more cards</button>
     </section>
@@ -189,6 +190,22 @@
 <li>Delney, Streetwise Lookout (MKM #12, Nonfoil) — $38.03</li>
 <li>Delney, Streetwise Lookout (MKM #12, Foil) — $37.53</li>
 </ul>
+<h3>Booster</h3>
+<ul>
+<li>Sheoldred, the Apocalypse (PDMU #107p, Nonfoil) — $107.38</li>
+<li>Opposition Agent (PCMR #141p, Nonfoil) — $68.56</li>
+<li>Boseiju, Who Endures (PNEO #266p, Nonfoil) — $53.33</li>
+<li>Portal to Phyrexia (PBRO #240p, Nonfoil) — $48.24</li>
+<li>Commander&#x27;s Plate (PCMR #305p, Nonfoil) — $44.30</li>
+</ul>
+<h3>Booster</h3>
+<ul>
+<li>Sheoldred, the Apocalypse (PDMU #107p, Foil) — $107.32</li>
+<li>Commander&#x27;s Plate (PCMR #305p, Foil) — $58.42</li>
+<li>Boseiju, Who Endures (PNEO #266p, Foil) — $55.60</li>
+<li>Portal to Phyrexia (PBRO #240p, Foil) — $54.07</li>
+<li>Opposition Agent (PCMR #141p, Foil) — $44.70</li>
+</ul>
 <h3>Collector Booster</h3>
 <ul>
 <li>Aurelia, the Law Above (MKM #317z, Foil) — $699.99</li>
@@ -200,13 +217,13 @@
 </section>
     <section class="notes">
       <h2>How the hits are checked</h2>
-      <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops use individually listed product contents. Prices come from MTGJSON's daily USD retail feeds. The threshold uses TCGplayer estimates; comparison quotes use the same printing and finish when reported. Card art uses the exact Scryfall printing ID.</p>
+      <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops show all identified fixed contents, including cards without a price. Source-listed bonus cards are not guaranteed. Historical boosters are included when product-specific sheets are available. Prices come from MTGJSON's daily USD retail feeds. The threshold uses TCGplayer estimates; comparison quotes use the same printing and finish when reported. Card art uses the exact Scryfall printing ID.</p>
       <p>Quotes are informational, can have different reporting dates, and exclude any shipping, fees, or tax. A retailer search/printing link may require selecting the correct variant. Sealed retailer quotes require an exact product match. The independent lowest US store price is from <a href="https://tcgprices.app/data" target="_blank" rel="noopener noreferrer">TCG Prices</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), matched by TCGplayer product ID, and is not a TCGplayer quote. Officially documented Star Trek signed headliners are shown separately, including when no price is reported. Missing prices, other unverified variants, unverified products, and unknown Secret Lair bonus cards are not guessed. A missing source reference is flagged for the selected product.</p>
       <p>Card images are copyright Wizards of the Coast and their artists. Card data and imagery: <a href="https://scryfall.com/" target="_blank" rel="noopener noreferrer">Scryfall</a>. Sealed product composition: <a href="https://mtgjson.com/" target="_blank" rel="noopener noreferrer">MTGJSON</a>. This product uses TCGplayer data but is not endorsed or certified by TCGplayer. Not affiliated with or endorsed by Wizards of the Coast. Retailer links are not currently monetized.</p>
     </section>
     <footer>jakemato.com</footer>
   </main>
-  <script src="/tools/mtg-hits/pack-hits.js?v=3"></script>
+  <script src="/tools/mtg-hits/pack-hits.js?v=4"></script>
 
   <div id="jm-analytics-footer">
     <a href="/privacy/">Privacy</a>

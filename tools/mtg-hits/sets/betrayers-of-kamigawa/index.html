@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Betrayers of Kamigawa MTG Pack Hits — Most Valuable Cards | Jakemato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --bg: #f7f7f3; --ink: #111111; --muted: #666666;
+      --line: #d8d8d2; --card: #ffffff; --accent: #4f7c5b;
+      --danger: #9b2c2c;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.5; }
+    a { color: var(--ink); }
+    .shell { max-width: 1080px; margin: 0 auto; padding: 48px 22px 70px; }
+    .back-link { display: inline-block; margin-bottom: 32px; color: var(--muted);
+      text-decoration: none; font-size: 0.95rem; }
+    .back-link:hover { color: var(--ink); text-decoration: underline; }
+    header { padding-bottom: 30px; border-bottom: 1px solid var(--line); margin-bottom: 24px; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 0.85rem;
+      font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2.2rem, 6vw, 4.4rem);
+      line-height: 0.96; letter-spacing: -0.06em; }
+    .intro { max-width: 760px; margin: 20px 0 0; color: var(--muted); font-size: 1.05rem; }
+    .filters { background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 22px; margin: 22px 0 12px; }
+    .filter-grid { display: grid; grid-template-columns: 1fr 1.3fr minmax(115px, .55fr);
+      gap: 14px; }
+    label { display: block; margin-bottom: 7px; color: var(--muted);
+      font-size: 0.85rem; font-weight: 700; }
+    select, input[type="search"], input[type="number"] { width: 100%; min-height: 44px;
+      border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+      background: #fff; color: var(--ink); font: inherit; }
+    select:focus-visible, input:focus-visible, a:focus-visible {
+      outline: 2px solid var(--accent); outline-offset: 2px; }
+    .purchase-panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 16px; }
+    .purchase-panel h2 { margin: 0 0 6px; font-size: 1.25rem; }
+    .purchase-panel p { margin: 6px 0 12px; }
+    .purchase-panel select { max-width: 600px; }
+    .retailer-list { width: 100%; margin-top: 12px; display: grid; gap: 5px; }
+    .retailer-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: .85rem; }
+    .retailer-row strong { display: block; }
+    .retailer-row small { display: block; color: var(--muted); font-size: .76rem; }
+    .retailer-row a { color: #285d3a; text-decoration: underline; font-weight: 700; }
+    .sealed-reference { display: grid; gap: 4px; padding: 12px; border: 1px solid #b8ccb9; border-radius: 10px; background: #f0f6ef; }
+    .sealed-reference small { color: var(--muted); }
+    .sealed-reference a { color: #285d3a; font-weight: 700; font-size: .85rem; }
+    .chase-pill { color: #765116; background: #f6ebcc; }
+    #headliners .hit { border-color: #d4c294; }
+    #headliners .subtle { margin-top: 5px; }
+    .threshold-hint { margin: 4px 0 0; font-size: .78rem; color: var(--muted); }
+    .more { display: block; margin: 20px auto 0; padding: 11px 18px; border: 1px solid var(--accent); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+    [hidden] { display: none !important; }
+    .search-row { margin-top: 14px; display: none; }
+    .subtle { color: var(--muted); font-size: 0.92rem; }
+    .status { margin: 24px 0; padding: 18px 20px; background: var(--card);
+      border: 1px solid var(--line); border-radius: 14px; color: var(--muted); }
+    .status.error { color: var(--danger); }
+    .results-heading { display: flex; justify-content: space-between; gap: 12px;
+      flex-wrap: wrap; align-items: baseline; margin: 28px 0 14px; }
+    .results-heading h2 { margin: 0; font-size: 1.35rem; letter-spacing: -0.03em; }
+    .results-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px; }
+    .hit { min-width: 0; display: grid; grid-template-columns: 128px minmax(0, 1fr);
+      gap: 16px; padding: 14px; background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; }
+    .hit img { display: block; width: 128px; height: auto;
+      border-radius: 7px; }
+    .image-placeholder { display: flex; width: 128px; aspect-ratio: 5 / 7;
+      align-items: center; justify-content: center; padding: 12px; text-align: center;
+      background: #efefeb; border-radius: 7px; color: var(--muted); }
+    .hit-main { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+    .hit-name { font-weight: 700; font-size: 1.04rem; line-height: 1.25; margin: 0 0 8px; }
+    .hit-price { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.04em;
+      color: var(--accent); line-height: 1.1; }
+    .hit-meta { color: var(--muted); font-size: 0.85rem; margin: 8px 0 14px; }
+    .pill { display: inline-block; margin-top: 6px; padding: 4px 9px;
+      border-radius: 999px; background: #e5f0e8; color: #2d6a3f;
+      font-weight: 700; font-size: 0.74rem; text-transform: uppercase; }
+    .hit-link { display: inline-flex; margin-top: auto; padding: 8px 11px;
+      border: 1px solid var(--ink); border-radius: 999px; font-size: 0.85rem;
+      text-decoration: none; font-weight: 700; }
+    .hit-link:hover { color: #fff; background: var(--ink); }
+    .notes { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .set-directory { columns: 2; gap: 2rem; padding-left: 20px; }
+    .set-directory li { break-inside: avoid; margin-bottom: 12px; }
+    #set-overview li { margin-bottom: 5px; }
+    @media (max-width: 700px) { .set-directory { columns: 1; } }
+    .notes h2 { font-size: 1.25rem; }
+    .notes p { max-width: 810px; color: var(--muted); font-size: 0.92rem; }
+    footer { margin-top: 58px; padding-top: 22px; color: var(--muted);
+      border-top: 1px solid var(--line); font-size: 0.88rem; }
+    @media (max-width: 800px) { .results-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 540px) {
+      .shell { padding: 30px 16px 50px; }
+      .filters { padding: 18px; }
+      .filter-grid { grid-template-columns: 1fr; }
+      .hit { grid-template-columns: 106px minmax(0, 1fr); gap: 12px; padding: 10px; }
+      .hit img, .image-placeholder { width: 106px; }
+      .hit-name { font-size: 0.98rem; }
+      .hit-price { font-size: 1.3rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+  </style>
+  <meta name="description" content="Explore Betrayers of Kamigawa Magic: The Gathering pack hits. Compare exact card printings, chase cards and reported retail prices for Draft Booster.">
+  <link rel="canonical" href="https://jakemato.com/tools/mtg-hits/sets/betrayers-of-kamigawa/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jakemato">
+  <meta property="og:title" content="Betrayers of Kamigawa MTG Pack Hits — Most Valuable Cards | Jakemato">
+  <meta property="og:description" content="Explore Betrayers of Kamigawa Magic: The Gathering pack hits. Compare exact card printings, chase cards and reported retail prices for Draft Booster.">
+  <meta property="og:url" content="https://jakemato.com/tools/mtg-hits/sets/betrayers-of-kamigawa/">
+  <link rel="stylesheet" href="/assets/analytics.css?v=1">
+  <script defer src="/assets/tool-events.js?v=3"></script>
+</head>
+<body>
+  <section id="jm-analytics-panel" aria-labelledby="jm-analytics-title" hidden>
+    <div class="jm-copy">
+      <strong id="jm-analytics-title">Help improve Jakemato?</strong>
+      <p>Optional Google Analytics measures visits and tool usage. Your tool inputs aren't included in our custom events. <a href="/privacy/">Privacy details</a>.</p>
+    </div>
+    <div class="jm-actions">
+      <button type="button" data-analytics-choice="allow">Allow analytics</button>
+      <button type="button" data-analytics-choice="decline">Decline</button>
+    </div>
+  </section>
+
+  <main class="shell">
+    <a class="back-link" href="/tools/mtg-hits/">← All MTG Pack Hits</a>
+    <header>
+      <p class="eyebrow">MTG Pack Hits · by Jakemato</p>
+      <h1>Betrayers of Kamigawa Pack Hits.</h1>
+      <p class="intro">Discover valuable Betrayers of Kamigawa card printings, select a verified booster and price threshold, then compare retailer quotes and sealed pack or box prices.</p>
+    </header>
+    <nav aria-label="Set pages"><a href="/tools/mtg-hits/sets/">Browse all set pages</a></nav>
+    <section class="filters" aria-label="Choose a Magic product">
+      <div class="filter-grid">
+        <div>
+          <label for="setSelect">Set</label>
+          <select id="setSelect" data-initial-set="BOK" disabled><option value="BOK">Betrayers of Kamigawa</option></select>
+        </div>
+        <div>
+          <label for="productSelect">Pack / product</label>
+          <select id="productSelect" disabled><option>Choose a set first</option></select>
+        </div>
+        <div>
+          <label for="minimumPrice">Minimum value (USD)</label>
+          <input id="minimumPrice" type="number" min="0" step="0.01" value="20" inputmode="decimal" disabled>
+          <p class="threshold-hint" id="thresholdHint">Based on TCGplayer price.</p>
+        </div>
+      </div>
+      <div class="search-row" id="searchRow">
+        <label for="dropSearch">Find a Secret Lair drop</label>
+        <input id="dropSearch" type="search" placeholder="Search by drop name…" autocomplete="off">
+      </div>
+      <p id="updated" class="subtle" aria-live="polite">Loading product data…</p>
+    </section>
+    <section id="purchasePanel" class="purchase-panel" hidden aria-labelledby="purchaseTitle">
+      <h2 id="purchaseTitle">Shop this sealed product</h2>
+      <p class="subtle">Compare the exact pack, box or drop. Check retailer listings for current prices and availability.</p>
+      <label for="sealedSelect">Pack / box / drop</label>
+      <select id="sealedSelect"></select>
+      <p class="subtle" id="sealedDetails"></p>
+      <div id="sealedReference" class="sealed-reference" hidden></div>
+      <div id="sealedRetailers" class="retailer-list"></div>
+    </section>
+    <section id="headliners" hidden aria-labelledby="headlinerTitle">
+      <div class="results-heading"><h2 id="headlinerTitle">Ultra-Rare Chase Cards</h2></div>
+      <p class="subtle">Seven actor-signed headliners, fewer than 250 copies of each; English-language cards found only in Collector Boosters. Shown regardless of price threshold. A missing quote is not a value of $0. <a href="https://magic.wizards.com/en/news/feature/collecting-star-trek" target="_blank" rel="noopener noreferrer">Wizards’ collecting guide</a>.</p>
+      <div id="headlinerGrid" class="results-grid"></div>
+    </section>
+    <div id="status" class="status" role="status">Loading verified pack contents and prices…</div>
+    <section id="results" hidden aria-live="polite">
+      <div class="results-heading">
+        <h2 id="resultsTitle">Priced hits</h2>
+        <span class="subtle" id="resultsCount"></span>
+      </div>
+      <p id="dropNote" class="subtle" hidden></p>
+      <div id="hitsGrid" class="results-grid"></div>
+      <button id="showMore" class="more" type="button" hidden>Show more cards</button>
+    </section>
+    <section class="notes" id="set-overview"><h2>Top valued cards by booster</h2><p>Price snapshot: 2026-12-18 UTC. USD estimates from MTGJSON’s TCGplayer daily price feed. Only verified printings from the selected booster sheets are included; values are not pull probabilities.</p>
+<h3>Draft Booster</h3>
+<ul>
+<li>Umezawa&#x27;s Jitte (BOK #163, Foil) — $499.99</li>
+<li>Disrupting Shoal (BOK #33, Foil) — $309.85</li>
+<li>Goryo&#x27;s Vengeance (BOK #67, Foil) — $129.79</li>
+<li>Sickening Shoal (BOK #82, Foil) — $119.67</li>
+<li>Mirror Gallery (BOK #154, Foil) — $104.54</li>
+</ul>
+</section>
+    <section class="notes">
+      <h2>How the hits are checked</h2>
+      <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops show all identified fixed contents, including cards without a price. Source-listed bonus cards are not guaranteed. Historical boosters are included when product-specific sheets are available. Prices come from MTGJSON's daily USD retail feeds. The threshold uses TCGplayer estimates; comparison quotes use the same printing and finish when reported. Card art uses the exact Scryfall printing ID.</p>
+      <p>Quotes are informational, can have different reporting dates, and exclude any shipping, fees, or tax. A retailer search/printing link may require selecting the correct variant. Sealed retailer quotes require an exact product match. The independent lowest US store price is from <a href="https://tcgprices.app/data" target="_blank" rel="noopener noreferrer">TCG Prices</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>), matched by TCGplayer product ID, and is not a TCGplayer quote. Officially documented Star Trek signed headliners are shown separately, including when no price is reported. Missing prices, other unverified variants, unverified products, and unknown Secret Lair bonus cards are not guessed. A missing source reference is flagged for the selected product.</p>
+      <p>Card images are copyright Wizards of the Coast and their artists. Card data and imagery: <a href="https://scryfall.com/" target="_blank" rel="noopener noreferrer">Scryfall</a>. Sealed product composition: <a href="https://mtgjson.com/" target="_blank" rel="noopener noreferrer">MTGJSON</a>. This product uses TCGplayer data but is not endorsed or certified by TCGplayer. Not affiliated with or endorsed by Wizards of the Coast. Retailer links are not currently monetized.</p>
+    </section>
+    <footer>jakemato.com</footer>
+  </main>
+  <script src="/tools/mtg-hits/pack-hits.js?v=4"></script>
+
+  <div id="jm-analytics-footer">
+    <a href="/privacy/">Privacy</a>
+    <button type="button" id="jm-analytics-settings" aria-controls="jm-analytics-panel" aria-expanded="false">Analytics settings</button>
+    <span id="jm-analytics-status" aria-live="polite">Analytics is off until you choose.</span>
+  </div>
+</body>
+</html>
