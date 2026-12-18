@@ -119,9 +119,10 @@
         const normalized=normalizeDate(after[col],options.dateMode);
         if(normalized===null)dateSkipped++;else after[col]=normalized;
       }
-      if(options.empty&&after.every(blank)){emptyRemoved++;removed.push({index:i,before,after,reason:"Empty row"});continue;}
+      const emptyRow=after.every(blank);
+      if(options.empty&&emptyRow){emptyRemoved++;removed.push({index:i,before,after,reason:"Empty row"});continue;}
       const key=JSON.stringify(after);
-      if(options.duplicates&&seen.has(key)){duplicateRemoved++;removed.push({index:i,before,after,reason:"Duplicate row"});continue;}
+      if(options.duplicates&&!emptyRow&&seen.has(key)){duplicateRemoved++;removed.push({index:i,before,after,reason:"Duplicate row"});continue;}
       seen.add(key);
       const n=after.filter((v,j)=>v!==before[j]).length;
       const rec={index:i,before,after,changed:n};
