@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Spreadsheet Rescue — Free Excel &amp; CSV Cleaner | Jakemato</title>
+  <meta name="description" content="Clean Excel and CSV data for free. Remove duplicates, trim spaces, normalize dates and preview every change before downloading a clean CSV. Files stay on your device.">
+  <link rel="canonical" href="https://jakemato.com/tools/spreadsheet-rescue/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spreadsheet Rescue — Get your sheet together">
+  <meta property="og:description" content="Clean messy spreadsheets without uploading them. Preview your fixes and export a clean CSV.">
+  <meta property="og:url" content="https://jakemato.com/tools/spreadsheet-rescue/">
+  <script src="/assets/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=2">
+  <link rel="stylesheet" href="rescue.css?v=1">
+  <script defer src="cleaner.js?v=1"></script>
+  <script defer src="xlsx.js?v=1"></script>
+  <script defer src="rescue.js?v=1"></script>
+</head>
+<body class="jm-themed jm-tool rescue">
+  <a class="skip" href="#main">Skip to content</a>
+  <main class="shell" id="main">
+    <div class="jm-theme-bar">
+      <a href="/" class="back-link">← Jakemato tools</a>
+      <button type="button" class="jm-theme-toggle" data-jm-theme-toggle hidden>Dark mode</button>
+    </div>
+    <header>
+      <div class="hero-content">
+        <span class="eyebrow">Free spreadsheet cleaner</span>
+        <h1>Spreadsheet Rescue</h1>
+        <p class="tagline">Get your sheet together</p>
+        <p class="intro">Fix messy data, see exactly what changed, and download a clean copy. Your original file stays untouched.</p>
+      </div>
+      <div class="sheet-art" aria-hidden="true">
+        <div class="sheet-art-top"><span></span><span></span><span></span></div>
+        <div class="sheet-art-grid">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <span class="sheet-art-check">✓</span>
+      </div>
+    </header>
+    <section class="panel import-panel" aria-labelledby="import-title">
+      <div class="section-head"><h2 id="import-title">Open a spreadsheet</h2><span class="privacy-chip">● On-device processing</span></div>
+      <div id="drop-zone" class="drop-zone">
+        <div class="file-glyph" aria-hidden="true">▤</div>
+        <strong>Drop your file here</strong>
+        <p>CSV, TSV or .xlsx · up to 15 MB</p>
+        <button type="button" class="primary" id="browse">Choose file</button>
+        <input type="file" id="file" accept=".csv,.tsv,.xlsx" hidden>
+        <button type="button" class="text-button" id="sample">Try a sample spreadsheet</button>
+      </div>
+      <noscript><p>This tool needs JavaScript to process files locally. Enable JavaScript and reload.</p></noscript>
+      <div id="message" class="message" role="status" aria-live="polite">No upload, sign-in, or analytics scripts on this page.</div>
+      <div id="file-settings" hidden>
+        <div class="file-summary">
+          <div><strong id="filename"></strong><span id="file-info" class="muted"></span></div>
+          <button type="button" id="clear">Start over</button>
+        </div>
+        <div class="file-options">
+          <label id="sheet-wrap" hidden>Worksheet<select id="sheet"></select></label>
+          <label id="delimiter-wrap" hidden>Delimiter<select id="delimiter"><option value="auto">Auto-detect</option><option value=",">Comma (,)</option><option value="tab">Tab</option><option value=";">Semicolon (;)</option></select></label>
+          <label class="check-label"><input type="checkbox" id="header-row" checked> First row contains column headers</label>
+        </div>
+        <p class="warning" id="import-warning" hidden></p>
+      </div>
+    </section>
+
+    <section id="workspace" hidden aria-label="Spreadsheet cleaning workspace">
+      <section class="panel quality" aria-labelledby="quality-heading">
+        <div class="section-head"><h2 id="quality-heading">Data quality check</h2><span class="muted" id="data-size"></span></div>
+        <div class="metrics">
+          <div><span id="m-whitespace">0</span><p>Cells with extra spaces</p></div>
+          <div><span id="m-duplicates">0</span><p>Duplicate rows</p></div>
+          <div><span id="m-empty">0</span><p>Empty rows</p></div>
+          <div><span id="m-blanks">0</span><p>Blank cells</p></div>
+        </div>
+      </section>
+      <div class="work-grid">
+        <section class="panel actions" aria-labelledby="fix-heading">
+          <div class="section-head"><h2 id="fix-heading">Choose your fixes</h2><button type="button" id="reset" class="text-button">Reset</button></div>
+          <label class="fix"><input type="checkbox" id="trim"><span><strong>Trim extra spaces</strong><small>Remove leading and trailing whitespace.</small></span></label>
+          <label class="fix"><input type="checkbox" id="empty"><span><strong>Remove empty rows</strong><small>Only rows where every cell is blank.</small></span></label>
+          <label class="fix"><input type="checkbox" id="duplicates"><span><strong>Remove exact duplicates</strong><small>Keep the first matching full row, after selected fixes.</small></span></label>
+          <label class="fix"><input type="checkbox" id="headers"><span><strong>Clean column headers</strong><small>Trim spaces and make empty or duplicate names unique.</small></span></label>
+          <div class="column-fixes">
+            <h3>Column formatting</h3>
+            <label>Column<select id="column"></select></label>
+            <label>Capitalization<select id="case"><option value="">Keep original</option><option value="upper">UPPERCASE</option><option value="lower">lowercase</option></select></label>
+            <label>Dates<select id="date"><option value="">Keep original</option><option value="mdy">MM/DD/YYYY → YYYY-MM-DD</option><option value="dmy">DD/MM/YYYY → YYYY-MM-DD</option></select></label>
+            <p class="muted">Only valid numeric dates in the selected format are converted. Other values stay unchanged.</p>
+          </div>
+        </section>
+        <section class="panel preview" aria-labelledby="preview-heading">
+          <div class="section-head"><h2 id="preview-heading">Preview your data</h2><span id="preview-count" class="muted"></span></div>
+          <div class="stats" id="change-stats" aria-live="polite"></div>
+          <div class="tabs" role="group" aria-label="Preview type">
+            <button type="button" class="tab" id="tab-original" aria-pressed="false">Original</button>
+            <button type="button" class="tab" id="tab-cleaned" aria-pressed="true">Cleaned</button>
+            <button type="button" class="tab" id="tab-changes" aria-pressed="false">Changes</button>
+          </div>
+          <p id="preview-info" class="muted"></p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Spreadsheet preview, scroll horizontally for more columns"><table id="preview-table"><thead></thead><tbody></tbody></table></div>
+          <div class="pagination"><button id="prev" type="button">← Previous</button><span id="page-info" aria-live="polite"></span><button id="next" type="button">Next →</button></div>
+          <div class="export-box">
+            <div><strong>Download your clean copy</strong><p id="export-info" class="muted"></p></div>
+            <button type="button" class="primary" id="download">Download CSV ↓</button>
+          </div>
+          <p class="warning" id="export-warning" hidden></p>
+          <p class="muted" id="export-status" role="status"></p>
+        </section>
+      </div>
+    </section>
+    <section class="details">
+      <div><h2>Clean spreadsheets without uploading them</h2><p>Remove duplicate records, clear unused rows, fix extra spaces, standardize header names and normalize date text. Preview the original and cleaned data before you download.</p></div>
+      <div><h2>What happens to my Excel file?</h2><p>Rescue reads one worksheet at a time and exports a new CSV of its stored cell values. Excel formulas, visual formatting, merged-cell layout, charts and macros are not preserved. Formula results can be stale or missing; formatted dates, currencies and IDs may appear as their underlying values. Always check the preview.</p></div>
+      <div><h2>Privacy and size limits</h2><p>Files are processed in this browser's memory, not sent to a server or saved by this tool. Maximum 15 MB, 50,000 rows, 200 columns and 500,000 cells per sheet. Closing or refreshing clears your work. CSV is plain text; use your spreadsheet application's text import option for IDs with leading zeros.</p></div>
+    </section>
+    <footer><span>Spreadsheet Rescue · Built by Jake</span><a href="/privacy/">Privacy</a><a href="/">All tools</a></footer>
+  </main>
+</body>
+</html>
