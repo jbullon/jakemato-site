@@ -171,6 +171,23 @@ class ProductAccuracyTests(unittest.TestCase):
         self.assertNotIn("price",published["sealedOffers"][0]["retailers"]["tcgplayer"])
         self.assertNotIn("referenceQuote",published["sealedOffers"][1])
 
+    def test_feed_failure_only_preserves_recent_exact_cached_quotes(self):
+        today = dt.date(2026, 12, 17)
+        quote = {"price": 25, "date": "2026-12-16", "stores": 2, "url":"https://tcgprices.app/data"}
+        def offer(id, quote):
+            return {"retailers":{"tcgplayer":{"url":f"https://www.tcgplayer.com/product/{id}"}},
+                    "referenceQuote":quote}
+        previous = [{"set":"TRK","sealedOffers":[offer("100",quote),offer("101",{**quote,"date":"2026-12-01"}),
+                                               offer("102",{**quote,"price":0}),offer("103",{**quote,"date":"2026-12-18"})]}]
+        cached = hits.cached_sealed_reference(previous,today)
+        self.assertEqual(set(cached),{"100"})
+        self.assertTrue(cached["100"]["cached"])
+        self.assertEqual(cached["100"]["date"], "2026-12-16")
+        self.assertNotIn("cached",quote)
+        with self.assertRaises(RuntimeError):
+            hits.guard_set_coverage(previous,[{"set":"BLB"}])
+        hits.guard_set_coverage(previous,[{"set":"TRK"},{"set":"BLB"}])
+
     def test_catalog_shards(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = pathlib.Path(tmp) / "hits.json"

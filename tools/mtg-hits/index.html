@@ -85,6 +85,10 @@
       text-decoration: none; font-weight: 700; }
     .hit-link:hover { color: #fff; background: var(--ink); }
     .notes { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .set-directory { columns: 2; gap: 2rem; padding-left: 20px; }
+    .set-directory li { break-inside: avoid; margin-bottom: 12px; }
+    #set-overview li { margin-bottom: 5px; }
+    @media (max-width: 700px) { .set-directory { columns: 1; } }
     .notes h2 { font-size: 1.25rem; }
     .notes p { max-width: 810px; color: var(--muted); font-size: 0.92rem; }
     footer { margin-top: 58px; padding-top: 22px; color: var(--muted);
@@ -124,12 +128,13 @@
   </section>
 
   <main class="shell">
-    <a class="back-link" href="../../">← Back to Jakemato</a>
+    <a class="back-link" href="/">← Back to Jakemato</a>
     <header>
       <p class="eyebrow">MTG Pack Hits · by Jakemato</p>
       <h1>MTG Pack Hits.</h1>
       <p class="intro">Pick a real booster product or a Secret Lair drop. See the exact card printings and finishes that meet your chosen minimum price, compare retailer quotes, and find the exact product.</p>
     </header>
+    <nav aria-label="Set pages"><a href="/tools/mtg-hits/sets/">Browse all set pages</a></nav>
     <section class="filters" aria-label="Choose a Magic product">
       <div class="filter-grid">
         <div>
@@ -175,6 +180,7 @@
       <div id="hitsGrid" class="results-grid"></div>
       <button id="showMore" class="more" type="button" hidden>Show more cards</button>
     </section>
+    <!-- GENERATED_SET_OVERVIEW -->
     <section class="notes">
       <h2>How the hits are checked</h2>
       <p>Each booster uses MTGJSON's product-specific card sheets, including the printed finish and cards from additional sets where applicable. Secret Lair drops use individually listed product contents. Prices come from MTGJSON's daily USD retail feeds. The threshold uses TCGplayer estimates; comparison quotes use the same printing and finish when reported. Card art uses the exact Scryfall printing ID.</p>
@@ -183,7 +189,7 @@
     </section>
     <footer>jakemato.com</footer>
   </main>
-  <script src="./pack-hits.js?v=2"></script>
+  <script src="/tools/mtg-hits/pack-hits.js?v=3"></script>
 
   <div id="jm-analytics-footer">
     <a href="/privacy/">Privacy</a>
