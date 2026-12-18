@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Spreadsheet Compare — Compare Excel &amp; CSV Reports | Jakemato</title>
+  <meta name="description" content="Compare two Excel or CSV spreadsheets by record ID. Find added, removed and changed records, inspect old and new cell values and download an audit report. Free and private.">
+  <link rel="canonical" href="https://jakemato.com/tools/spreadsheet-rescue/compare/">
+  <meta property="og:title" content="Spreadsheet Compare — Find changes between reports"><meta property="og:description" content="Compare two snapshots by record ID, inspect changes, and export an audit report locally."><meta property="og:url" content="https://jakemato.com/tools/spreadsheet-rescue/compare/">
+  <script src="/assets/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=2"><link rel="stylesheet" href="../rescue.css?v=1"><link rel="stylesheet" href="/assets/data-suite.css?v=2"><link rel="stylesheet" href="compare.css?v=1">
+  <script defer src="../cleaner.js?v=1"></script><script defer src="../xlsx.js?v=1"></script><script defer src="../fusion/fusion-core.js?v=1"></script><script defer src="/assets/workbook-export.js?v=1"></script><script defer src="compare-core.js?v=1"></script><script defer src="compare.js?v=1"></script>
+</head>
+<body class="jm-themed jm-tool rescue">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main" class="shell">
+    <div class="jm-theme-bar"><a class="back-link" href="/">← Jakemato tools</a><button type="button" class="jm-theme-toggle" data-jm-theme-toggle hidden>Dark mode</button></div>
+    <nav class="suite-nav" aria-label="Data and reporting tools"><a href="../">Spreadsheet Rescue</a><a href="../fusion/">Spreadsheet Fusion</a><a href="./" aria-current="page">Spreadsheet Compare</a><a href="/tools/dummy-data/">Dummy Data Generator</a></nav>
+    <header class="suite-hero"><div><span class="eyebrow">Data &amp; reporting</span><h1>Spreadsheet Compare</h1><p class="intro">See what changed between two versions of a report. Match records by a shared identifier, inspect differences and export an audit trail.</p></div></header>
+    <section class="panel" aria-labelledby="source-heading">
+      <div class="section-head"><h2 id="source-heading">Choose two snapshots</h2><span class="privacy-chip">● On-device processing</span></div>
+      <div class="cmp-sources">
+        <section class="cmp-source" aria-labelledby="earlier-heading">
+          <h3 id="earlier-heading">Earlier version</h3><p class="muted">The original report or previous period.</p>
+          <div class="drop-zone suite-drop" id="old-drop"><strong>Drop an Excel or CSV file</strong><p>CSV, TSV or .xlsx · up to 15 MB</p><button id="old-browse" class="primary" type="button">Choose earlier file</button><input id="old-file" type="file" accept=".csv,.tsv,.xlsx" hidden></div>
+          <div class="cmp-loaded" id="old-loaded" hidden><strong id="old-name"></strong><p class="muted" id="old-count"></p><label id="old-sheet-wrap" class="stacked" hidden>Earlier worksheet<select id="old-sheet"></select></label><label class="suite-checkbox"><input id="old-header" type="checkbox" checked> First row contains headers</label><button id="old-remove" type="button">Remove earlier file</button></div>
+          <p class="suite-message" id="old-status" role="status"></p>
+        </section>
+        <section class="cmp-source" aria-labelledby="later-heading">
+          <h3 id="later-heading">Later version</h3><p class="muted">The updated report or most recent period.</p>
+          <div class="drop-zone suite-drop" id="new-drop"><strong>Drop an Excel or CSV file</strong><p>CSV, TSV or .xlsx · up to 15 MB</p><button id="new-browse" class="primary" type="button">Choose later file</button><input id="new-file" type="file" accept=".csv,.tsv,.xlsx" hidden></div>
+          <div class="cmp-loaded" id="new-loaded" hidden><strong id="new-name"></strong><p class="muted" id="new-count"></p><label id="new-sheet-wrap" class="stacked" hidden>Later worksheet<select id="new-sheet"></select></label><label class="suite-checkbox"><input id="new-header" type="checkbox" checked> First row contains headers</label><button id="new-remove" type="button">Remove later file</button></div>
+          <p class="suite-message" id="new-status" role="status"></p>
+        </section>
+      </div>
+      <div class="suite-buttons cmp-sample-actions"><button type="button" id="sample">Try sample reports</button><button type="button" id="sample-issues">Try sample with ID issues</button><button type="button" id="clear">Clear both</button></div>
+      <p class="suite-message" id="source-status" role="status">To compare two tabs in one workbook, choose that workbook in both slots and select the corresponding worksheets. No spreadsheet contents leave your browser.</p>
+      <noscript><p>Enable JavaScript to compare files locally.</p></noscript>
+    </section>
+    <section class="suite-grid" id="config" hidden aria-label="Comparison settings">
+      <section class="panel" aria-labelledby="match-heading">
+        <div class="section-head"><h2 id="match-heading">Match records</h2></div>
+        <label class="stacked">Earlier identifier<select id="old-key"></select></label>
+        <label class="stacked cmp-gap">Later identifier<select id="new-key"></select></label>
+        <p class="suite-help cmp-gap">Use a unique field such as Case Number, Order ID or SKU. Row order does not matter. Duplicate or blank IDs are left unresolved, not guessed.</p>
+        <label class="suite-checkbox"><input id="trim-keys" type="checkbox"> Ignore outer spaces in identifiers</label>
+        <label class="suite-checkbox"><input id="trim-values" type="checkbox"> Ignore outer spaces when comparing values</label>
+        <p class="suite-help">Values are compared as text, including capitalization and leading zeros. Different date or number formats may appear as changes.</p>
+        <button class="primary" id="compare" type="button">Compare reports</button>
+        <p id="config-status" class="suite-message" role="status"></p>
+      </section>
+      <section class="panel" aria-labelledby="mapping-heading">
+        <div class="section-head"><h2 id="mapping-heading">Confirm matching fields</h2><button type="button" class="text-button" id="reset-mapping">Reset suggestions</button></div>
+        <p class="suite-help">Only mapped fields are compared. Suggestions match unique normalized names and common reporting aliases. Unmatched or ambiguous fields are excluded until mapped manually.</p>
+        <div class="suite-table-scroll cmp-mapping"><table id="mapping"><thead><tr><th scope="col">Earlier column</th><th scope="col">Later column</th></tr></thead><tbody></tbody></table></div>
+        <p id="map-status" class="suite-message" role="status"></p>
+      </section>
+    </section>
+    <section class="panel" id="result" hidden aria-labelledby="result-heading">
+      <div class="section-head"><h2 id="result-heading">Comparison results</h2><span id="result-count" class="muted"></span></div>
+      <div id="metrics" class="cmp-metrics"></div><p id="audit-warning" class="warning" hidden></p>
+      <details id="schema-diff" class="cmp-schema" hidden><summary>Unmapped fields</summary><p class="muted">These columns were not compared. Review them before interpreting an unchanged record as completely identical.</p><div class="cmp-schema-cols"><div><h3>Earlier only / excluded</h3><ul id="old-unmapped"></ul></div><div><h3>Later only / excluded</h3><ul id="new-unmapped"></ul></div></div></details>
+      <div class="cmp-result-controls"><label class="stacked">Show<select id="filter"><option value="changes">Changes and unresolved rows</option><option value="all">All results</option><option value="added">Added</option><option value="removed">Removed</option><option value="changed">Changed</option><option value="unchanged">Unchanged</option><option value="unresolved">Unresolved</option></select></label><label class="stacked">Search identifier<input id="search" type="search" placeholder="e.g. 0002"></label></div>
+      <p class="muted" id="preview-count"></p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Record comparison results"><table id="results-table"><thead><tr><th>Status</th><th>Identifier</th><th>Earlier row</th><th>Later row</th><th>Changed fields</th><th>Details</th></tr></thead><tbody></tbody></table></div>
+      <div class="pagination"><button id="prev" type="button">← Previous</button><span id="page-info" aria-live="polite"></span><button id="next" type="button">Next →</button></div>
+      <section class="cmp-inspect" id="inspect" hidden aria-labelledby="inspect-heading">
+        <div class="section-head"><h3 id="inspect-heading">Record details</h3><button id="close-inspect" type="button">Close details</button></div>
+        <p id="inspect-info" class="muted"></p><label class="suite-checkbox" id="all-fields-wrap"><input type="checkbox" id="all-fields"> Show all mapped fields</label>
+        <div class="table-scroll" role="region" aria-label="Earlier and later values" tabindex="0"><table id="detail-table"><thead><tr><th>Earlier field</th><th>Later field</th><th>Earlier value</th><th>Later value</th></tr></thead><tbody></tbody></table></div>
+      </section>
+      <div class="cmp-export">
+        <div><h3>Export comparison</h3><p class="muted">Exports include all matching results in the current status/search filter, not just the visible page. Field-level changes exclude unchanged and unresolved rows.</p></div>
+        <div class="suite-form-grid"><label>Export type<select id="export-kind"><option value="summary">Record summary (includes unresolved)</option><option value="details">Field-level changes (old / new values)</option></select></label><label>Format<select id="format"><option value="xlsx">Excel (.xlsx)</option><option value="csv">CSV (.csv)</option></select></label></div>
+        <button class="primary" type="button" id="download">Download comparison ↓</button><p class="suite-message" role="status" id="export-status"></p>
+      </div>
+    </section>
+    <section class="details"><div><h2>Compare updates, not row order</h2><p>Use stable identifiers to detect records added, removed or modified between two snapshots. A record is unchanged only across the fields you mapped.</p></div><div><h2>Review before acting</h2><p>Duplicate and missing identifiers are unresolved. Stored Excel values are compared, not formulas or formatting; date serials or different text representations can produce differences.</p></div><div><h2>Privacy and limits</h2><p>CSV, TSV and XLSX up to 15 MB per file. Up to 50,000 rows and 200 columns per input, 500,000 combined data cells. Exports are new single-sheet files, never modifications to originals. Use Excel export to retain text IDs with leading zeros; CSV may need text-column import.</p></div></section>
+    <footer><span>Spreadsheet Compare · Built by Jake</span><a href="/privacy/">Privacy</a><a href="/">All tools</a></footer>
+  </main>
+</body>
+</html>
