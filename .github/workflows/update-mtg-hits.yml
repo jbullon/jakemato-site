@@ -5,10 +5,13 @@ on:
     branches: [master]
     paths:
       - "scripts/build_mtg_hits.py"
+      - "scripts/build_mtg_set_pages.py"
+      - "tests/test_mtg_set_pages.py"
       - "tests/test_mtg_hits.py"
       - "tools/mtg-hits/index.html"
       - "tools/mtg-hits/pack-hits.js"
       - "tests/test_pack_hits.js"
+      - "sitemap.xml"
       - ".github/workflows/update-mtg-hits.yml"
   schedule:
     - cron: "17 9 * * *"
@@ -17,10 +20,13 @@ on:
     branches: [master]
     paths:
       - "scripts/build_mtg_hits.py"
+      - "scripts/build_mtg_set_pages.py"
+      - "tests/test_mtg_set_pages.py"
       - "tests/test_mtg_hits.py"
       - "tools/mtg-hits/index.html"
       - "tools/mtg-hits/pack-hits.js"
       - "tests/test_pack_hits.js"
+      - "sitemap.xml"
       - ".github/workflows/update-mtg-hits.yml"
 
 permissions:
@@ -40,7 +46,7 @@ jobs:
           python-version: "3.12"
       - name: Verify product/finish filtering
         run: |
-          python -m unittest discover -s tests -p "test_mtg_hits.py" -v
+          python -m unittest discover -s tests -p "test_mtg*.py" -v
           node --check tools/mtg-hits/pack-hits.js
           node tests/test_pack_hits.js
 
@@ -58,11 +64,13 @@ jobs:
           python-version: "3.12"
       - name: Compile current product sheets and daily prices
         run: python scripts/build_mtg_hits.py
+      - name: Generate indexable set pages and sitemap
+        run: python scripts/build_mtg_set_pages.py
       - name: Commit refreshed catalog
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/mtg-hits/data
+          git add tools/mtg-hits/data tools/mtg-hits/sets sitemap.xml
           if git diff --cached --quiet; then
             echo "No catalog changes."
             exit 0

@@ -9,6 +9,7 @@ const sealedSelect = el("sealedSelect"), sealedDetails = el("sealedDetails"), se
 const headlinerSection = el("headliners"), headlinerGrid = el("headlinerGrid"), sealedReference = el("sealedReference");
 let products = [], catalog = null, setHits = null, selectedVersion = 0, filtered = [], shown = 0;
 const PAGE_SIZE = 40;
+const DATA_ROOT = "/tools/mtg-hits/data/";
 const cachedSets = new Map();
 const vendors = {tcgplayer: "TCGplayer", cardkingdom: "Card Kingdom", manapool: "Mana Pool"};
 const money = amount => "$" + Number(amount).toFixed(2);
@@ -80,7 +81,10 @@ function renderSealedReference(quote) {
     return;
   }
   sealedReference.hidden = false;
-  sealedReference.append(node("strong", money(quote.price) + " · Lowest reported US store price"));
+  const age = (Date.now() - Date.parse(quote.date + "T00:00:00Z")) / 86400000;
+  const stale = quote.cached || age >= 2;
+  sealedReference.append(node("strong", money(quote.price) + (stale ? " · Last reported US store price" : " · Lowest reported US store price")));
+  if (stale) sealedReference.append(node("strong", "Cached or older quote — confirm current price and stock with a retailer.", "subtle"));
   sealedReference.append(node("small", quote.date + " · " + quote.stores + " stores reporting stock · before shipping or tax"));
   let destination;
   try {
@@ -197,7 +201,7 @@ async function fetchSet(code) {
   if (!/^[A-Z0-9]+$/.test(code)) throw new Error("Invalid set code");
   if (!cachedSets.has(code)) {
     cachedSets.set(code, (async () => {
-      const response = await fetch("./data/sets/" + code + ".json?v=" +
+      const response = await fetch(DATA_ROOT + "sets/" + code + ".json?v=" +
         encodeURIComponent(catalog.generatedAt), {cache: "no-cache"});
       if (!response.ok) throw new Error("Set price data could not be loaded");
       const data = await response.json();
@@ -228,23 +232,29 @@ async function updateSet() {
 }
 async function load() {
   try {
-    const response = await fetch("./data/hits.json", {cache: "no-cache"});
+    const response = await fetch(DATA_ROOT + "hits.json", {cache: "no-cache"});
     if (!response.ok) throw new Error("The daily catalog has not been published yet");
     catalog = await response.json();
     if (!Array.isArray(catalog.products) || !catalog.products.length) throw new Error("No verified products are available");
     products = catalog.products;
     const sets = new Map(products.map(product => [product.set, product.setName]));
+    const pageSet = setSelect.dataset.initialSet;
+    const fixedSet = pageSet && sets.has(pageSet) ? pageSet : null;
+    const requestedSet = new URL(window.location?.href || "https://jakemato.com/tools/mtg-hits/").searchParams.get("set");
     setSelect.replaceChildren();
     for (const [code, name] of [...sets].sort((a,b) => a[0] === "MH3" ? -1 : b[0] === "MH3" ? 1 :
       a[0] === "SLD" ? 1 : b[0] === "SLD" ? -1 : a[1].localeCompare(b[1]))) {
-      setSelect.append(option(code, name));
+      if (!fixedSet || code === fixedSet) setSelect.append(option(code, name));
     }
-    setSelect.disabled = false;
+    setSelect.disabled = Boolean(fixedSet);
     minimum.disabled = false;
     minimum.min = isLegacy() ? String(catalog.minimumPriceExclusive || 20) : "0";
     if (isLegacy()) thresholdHint.textContent = "Older catalog: lower-priced cards appear after the next refresh.";
-    setSelect.value = sets.has("MH3") ? "MH3" : setSelect.options[0].value;
-    updated.textContent = "Data refreshed " + new Date(catalog.generatedAt).toLocaleString() + " · USD estimates";
+    setSelect.value = fixedSet || (sets.has(requestedSet) ? requestedSet : sets.has("MH3") ? "MH3" : setSelect.options[0].value);
+    const lastRefresh = new Date(catalog.generatedAt);
+    const overdue = Date.now() - lastRefresh.getTime() > 48 * 3600000;
+    updated.textContent = "Data refreshed " + lastRefresh.toLocaleString() + " · USD estimates" +
+      (overdue ? " · Update overdue — prices may be stale." : "");
     await updateSet();
   } catch (error) {
     setStatus("Could not load pack data: " + error.message + ". Please try again later.", true);

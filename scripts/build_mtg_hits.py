@@ -477,6 +477,53 @@ def fetch_sealed_reference():
         return {}
 
 
+def previous_catalog(path=OUTPUT):
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        return payload.get("products", [])
+    except (OSError, ValueError, AttributeError):
+        return []
+
+
+def guard_set_coverage(previous, current):
+    """A transient upstream outage must not remove existing indexed set pages."""
+    prior = {p["set"] for p in previous if p.get("set")}
+    present = {p["set"] for p in current if p.get("set")}
+    if prior - present:
+        raise RuntimeError("Previously published sets missing; preserving catalog: " +
+                           ", ".join(sorted(prior - present)))
+
+
+def sealed_product_id(offer):
+    tcg_url = (offer.get("retailers") or {}).get("tcgplayer", {}).get("url", "")
+    match = re.fullmatch(r"https://www\.tcgplayer\.com/product/(\d+)", tcg_url or "")
+    return match[1] if match else None
+
+
+def cached_sealed_reference(previous, today=None):
+    """Only carry exact-ID quotes for up to seven days during total feed failure."""
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    result = {}
+    for product in previous:
+        for offer in product.get("sealedOffers", []):
+            product_id = sealed_product_id(offer)
+            quote = offer.get("referenceQuote") or {}
+            try:
+                price = float(quote["price"])
+                date = dt.date.fromisoformat(quote["date"])
+                stores = int(quote["stores"])
+            except (ValueError, TypeError, KeyError):
+                continue
+            if not product_id or not math.isfinite(price) or price <= 0 or stores < 1:
+                continue
+            if not 0 <= (today - date).days <= 7:
+                continue
+            entry = {**quote, "price": price, "date": date.isoformat(), "stores": stores, "cached": True}
+            if product_id not in result or entry["date"] > result[product_id]["date"]:
+                result[product_id] = entry
+    return result
+
+
 def make_catalog(products, prices, sealed_reference=None):
     published = []
     for product in products:
@@ -499,10 +546,9 @@ def make_catalog(products, prices, sealed_reference=None):
                 product_hits.append(hit)
         product_hits.sort(key=lambda h: (-h["price"], h["name"], h["finish"]))
         for offer in product.get("sealedOffers", []):
-            tcg_url = offer["retailers"].get("tcgplayer", {}).get("url", "")
-            match = re.fullmatch(r"https://www\.tcgplayer\.com/product/(\d+)", tcg_url or "")
-            if match and (sealed_reference or {}).get(match[1]):
-                offer["referenceQuote"] = sealed_reference[match[1]]
+            product_id = sealed_product_id(offer)
+            if product_id and (sealed_reference or {}).get(product_id):
+                offer["referenceQuote"] = sealed_reference[product_id]
             # The normal-price field is accepted only if the exact sealed UUID has
             # a price record. MTGJSON generally provides singles, not sealed quotes.
             for retailer in ("tcgplayer", "cardkingdom", "manapool"):
@@ -549,7 +595,13 @@ def build():
     print("Printings with pricing records:", coverage, "of", len(ids), flush=True)
     if coverage < len(ids) * 0.7:
         raise RuntimeError("TCGplayer price feed coverage too low; preserving old data")
-    catalog = make_catalog(products, prices, fetch_sealed_reference())
+    previous = previous_catalog()
+    guard_set_coverage(previous, products)
+    references = fetch_sealed_reference()
+    if not references:
+        references = cached_sealed_reference(previous)
+        print("Using", len(references), "explicitly cached sealed references", flush=True)
+    catalog = make_catalog(products, prices, references)
     print("Matched sealed reference quotes:", sum("referenceQuote" in offer for p in catalog for offer in p.get("sealedOffers", [])), flush=True)
     write_catalog(catalog)
 

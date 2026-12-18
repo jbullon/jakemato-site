@@ -23,7 +23,7 @@ cream/green/rounded-card style.
   MTGJSON's print-specific \`purchaseUrls.tcgplayer\` or etched/alternative
   foil link goes to TCGplayer. Unpriced ordinary versions are omitted from the threshold list. Card Kingdom and Mana Pool quotes are included only for the same UUID and finish, when reported in the USD retail feed; no conversion or substitution across finishes.
 - **Exceptional inserts:** Wizards' official Star Trek collecting guide confirms seven actor-signed English headliners in Collector Boosters only. The list (TRK 1701, 1701D, 1702–1706) appears separately independent of market quote or threshold. Exact printing data is used when available; unknown prices and images are never substituted.
-- **Sealed prices:** the optional [TCG Prices daily data](https://tcgprices.app/data) (CC BY 4.0) supplies independent US/USD in-stock store lows matched by exact TCGplayer product ID. These are not TCGplayer prices; missing, stale, or unmatched rows remain unavailable. Feed errors do not block the daily singles refresh.
+- **Sealed prices:** the optional [TCG Prices daily data](https://tcgprices.app/data) (CC BY 4.0) supplies independent US/USD in-stock store lows matched by exact TCGplayer product ID. These are not TCGplayer prices; missing, stale, or unmatched rows remain unavailable. If the complete sealed feed is unavailable, exact-ID quotes from the previous successful catalog can be retained for up to seven days, explicitly labeled cached. A successful feed that omits a product does not trigger a stale fallback for that product. Feed errors do not block the daily singles refresh.
 - **Coverage:** paper booster releases from 2024 onward (where source
   sheets and product classifications exist), with MH3 always included,
   plus individually documented Secret Lair drops. It is not an
@@ -36,12 +36,21 @@ A scheduled GitHub Action runs each day and rebuilds
 \`tools/mtg-hits/data/hits.json\` using \`scripts/build_mtg_hits.py\`.
 A push to \`master\` that changes the feature also triggers the first
 run. The script only replaces the file after fetching the data
-successfully; a source outage leaves the previous day's file intact.
+successfully; an outage in the main feed or disappearance of a previously
+published set preserves the last good catalog. The UI warns when its
+catalog is more than 48 hours old.
+
+The same job generates one crawlable, interactive landing page per
+supported booster set at `/tools/mtg-hits/sets/<set-slug>/` and an HTML
+directory at `/tools/mtg-hits/sets/`. Each has its own canonical URL,
+title, description and a dated top-five snapshot per booster. The root
+sitemap is updated while retaining its other existing URLs. Secret Lair
+remains a searchable drop directory within the main tool.
 
 To refresh locally:
 
 \`\`\`sh
-python -m unittest discover -s tests -p "test_mtg_hits.py" -v
+python -m unittest discover -s tests -p "test_mtg*.py" -v
 node tests/test_pack_hits.js
 python scripts/build_mtg_hits.py
 \`\`\`

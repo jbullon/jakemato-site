@@ -25,7 +25,7 @@ const hit = (n, price) => ({name:"Card "+n,price,set:"MH3",number:String(n),fini
   tcgplayer:{price,date:"2026-12-17",url:"https://www.tcgplayer.com/product/123"},
   cardkingdom:{price:price+0.1,url:"https://www.cardkingdom.com/example"}}});
 const offers = [
-  {id:"pack",name:"Play Booster Pack",kind:"pack",referenceQuote:{price:31.95,date:"2026-12-17",stores:5,url:"https://tcgprices.app/test"},retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/1"}}},
+  {id:"pack",name:"Play Booster Pack",kind:"pack",referenceQuote:{cached:true,price:31.95,date:"2026-12-17",stores:5,url:"https://tcgprices.app/test"},retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/1"}}},
   {id:"box",name:"Play Booster Box",kind:"box",packCount:36,retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/2"}}}
 ];
 const products = [{id:"mh3-play",set:"MH3",setName:"Modern Horizons 3",name:"Play Booster",type:"play",sealedOffers:offers},
@@ -33,17 +33,18 @@ const products = [{id:"mh3-play",set:"MH3",setName:"Modern Horizons 3",name:"Pla
   {id:"sld-test",set:"SLD",setName:"Secret Lair",name:"Test Drop",type:"secret-lair"}];
 const hits = [...Array.from({length:45}, (_,i)=>hit(i,25)),hit(45,20),hit(46,5),hit(47,0.25)];
 const fixtures = {
-  "./data/hits.json":{schemaVersion:2,generatedAt:generation,products},
-  "./data/sets/MH3.json":{generatedAt:generation,hits:{"mh3-play":hits,"mh3-collector":[hit(0,50)]}},
-  "./data/sets/SLD.json":{generatedAt:generation,hits:{"sld-test":[hit(0,3)]}}
+  "/tools/mtg-hits/data/hits.json":{schemaVersion:2,generatedAt:generation,products},
+  "/tools/mtg-hits/data/sets/MH3.json":{generatedAt:generation,hits:{"mh3-play":hits,"mh3-collector":[hit(0,50)]}},
+  "/tools/mtg-hits/data/sets/SLD.json":{generatedAt:generation,hits:{"sld-test":[hit(0,3)]}}
 };
-function setup(fixtures) {
+function setup(fixtures, pageSet = "", href = "https://jakemato.com/tools/mtg-hits/") {
   const d = Object.fromEntries(ids.map(id=>[id,new Element(id.endsWith("Select")?"select":"div")]));
+  d.setSelect.dataset.initialSet=pageSet;
   d.minimumPrice.value="20";d.minimumPrice.min="0";
   const events=[], requests=[];
   const context = {document:{getElementById:id=>d[id],createElement:tag=>new Element(tag),
     createDocumentFragment:()=>new Element("fragment")},
-    window:{jakematoTrack:name=>events.push(name)}, URL,
+    window:{jakematoTrack:name=>events.push(name), location:{href}}, URL,
     fetch:async path=>{const base=path.split("?")[0];requests.push(base);
       return {ok:!!fixtures[base],json:async()=>structuredClone(fixtures[base])};}};
   vm.createContext(context);vm.runInContext(script,context);
@@ -55,7 +56,7 @@ const settle=()=>new Promise(resolve=>setImmediate(resolve));
   assert.equal(d.productSelect.value,"mh3-play");
   assert.equal(d.hitsGrid.children.length,40);
   assert.match(d.resultsCount.textContent,/46 priced/);
-  assert.deepEqual(requests,["./data/hits.json","./data/sets/MH3.json"]);
+  assert.deepEqual(requests,["/tools/mtg-hits/data/hits.json","/tools/mtg-hits/data/sets/MH3.json"]);
   d.showMore.events.click();assert.equal(d.hitsGrid.children.length,46);
   assert.equal(d.showMore.hidden,true);
   d.minimumPrice.value="0.25";d.minimumPrice.events.change();
@@ -64,6 +65,7 @@ const settle=()=>new Promise(resolve=>setImmediate(resolve));
   assert.equal(d.sealedSelect.children.length,2);
   assert.equal(d.sealedReference.hidden,false);
   assert.match(d.sealedReference.children[0].textContent,/\$31.95/);
+  assert.match(d.sealedReference.children[1].textContent,/Cached or older quote/);
   assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"No verified price");
   d.sealedSelect.value="box";d.sealedSelect.events.change();
   assert.match(d.sealedDetails.textContent,/36 packs/);
@@ -84,10 +86,19 @@ const settle=()=>new Promise(resolve=>setImmediate(resolve));
   assert.equal(d.purchasePanel.hidden,true);
   assert.equal(d.headliners.hidden,true);
   assert.ok(events.includes("mtg_threshold_changed"));assert.ok(events.includes("mtg_sealed_selected"));
-  const legacy=setup({"./data/hits.json":{generatedAt:generation,minimumPriceExclusive:20,products:[{...products[0],hits:[hit(1,25)]}]}});
+  const legacy=setup({"/tools/mtg-hits/data/hits.json":{generatedAt:generation,minimumPriceExclusive:20,products:[{...products[0],hits:[hit(1,25)]}]}});
   await settle();assert.equal(legacy.d.minimumPrice.min,"20");
   assert.equal(legacy.d.hitsGrid.children.length,1);
   legacy.d.minimumPrice.value="5";legacy.d.minimumPrice.events.change();
   assert.match(legacy.d.status.textContent,/Enter a valid minimum/);
+  const fixed=setup(fixtures, "MH3");await settle();
+  assert.equal(fixed.d.setSelect.disabled,true);
+  assert.equal(fixed.d.setSelect.children.length,1);
+  assert.equal(fixed.d.productSelect.value,"mh3-play");
+  fixed.d.productSelect.value="mh3-collector";fixed.d.productSelect.events.change();
+  assert.equal(fixed.d.headliners.hidden,false);
+  const linked=setup(fixtures, "", "https://jakemato.com/tools/mtg-hits/?set=SLD");await settle();
+  assert.equal(linked.d.setSelect.value,"SLD");
+  assert.equal(linked.d.setSelect.disabled,false);
   console.log("PASS: lazy set load, inclusive threshold, lower price, pagination, sealed selector/link, missing quote, empty result, invalid input, set switch and legacy data.");
 })().catch(error=>{console.error(error);process.exitCode=1;});
