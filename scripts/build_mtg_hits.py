@@ -5,6 +5,7 @@ MTGJSON identifies the *actual product sheets*, including cross-set cards and
 foil/nonfoil slots. MTGJSON supplies daily TCGplayer prices and print-specific
 purchase links; Scryfall printing IDs identify the correct card images. No card is included simply because it shares a set name.
 """
+from concurrent.futures import ThreadPoolExecutor
 import csv
 import datetime as dt
 import io
@@ -25,12 +26,13 @@ OUTPUT = ROOT / "tools/mtg-hits/data/hits.json"
 MIN_PRICE = 0.0
 USER_AGENT = "JakematoMTGHits/1.0 (https://jakemato.com)"
 PACK_TYPES = {"PLAY": "Play Booster", "COLLECTOR": "Collector Booster",
-              "DRAFT": "Draft Booster", "SET": "Set Booster"}
+              "DRAFT": "Draft Booster", "SET": "Set Booster",
+              "DEFAULT": "Booster", "JUMPSTART": "Jumpstart Booster", "THEME": "Theme Booster",
+              "EPILOGUE": "Epilogue Booster", "BEYOND": "Beyond Booster"}
 TYPES = {"expansion", "core", "masters", "draft_innovation", "remastered",
          "funny", "premium_deck"}
-# Include the requested set, even after it passes the rolling release window.
+# Always retain the originally requested set.
 ALWAYS_INCLUDE = {"MH3"}
-EARLIEST_RELEASE = "2024-01-01"
 # Exceptional inserts whose pack eligibility is explicitly confirmed by Wizards,
 # even if they are omitted from the booster sheets or have no market price.
 TRK_SIGNED_SOURCE = "https://magic.wizards.com/en/news/feature/collecting-star-trek"
@@ -86,7 +88,7 @@ def pack_type_by_config(set_record):
             subtype = next((key for key in PACK_TYPES
                             if key.lower() + " booster" in name), "")
         if subtype not in PACK_TYPES:
-            continue
+            subtype = "DEFAULT"
         for linked in (product.get("contents") or {}).get("pack", []):
             if linked.get("set", "").upper() == set_record["code"].upper():
                 result[linked.get("code")] = subtype
@@ -211,7 +213,7 @@ def sealed_products_for_config(record, config_id, kind):
             # Only a unique, conventional pack/box is eligible for a standard Mana Pool URL.
             name = slug(item["name"])
             suffix = slug(PACK_TYPES[kind] + " " + offer_kind)
-            standard = len(items) == 1 and name == slug(record["name"]) + "-" + suffix
+            standard = kind in {"PLAY", "DRAFT", "SET", "COLLECTOR"} and len(items) == 1 and name == slug(record["name"]) + "-" + suffix
             offer = sealed_offer(item, offer_kind, code, kind, standard)
             if offer_kind == "box":
                 refs = (item.get("contents") or {}).get("sealed") or []
@@ -304,65 +306,203 @@ def collect_boosters(record, cache):
     return products
 
 
-def collect_secret_lair(cache):
-    """Include only named drops with explicitly enumerated contents.
+# Publisher-documented exceptions to incomplete upstream drop records. Collector
+# numbers identify the exact printing, never a same-name reprint.
+DUNE_SOURCE = "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
+VALENTINE_SOURCE = "https://secretlair.wizards.com/us/en/product/629374/valentine-s-day-2021"
+DOCUMENTED_DROPS = {
+    "valentines-day-2021": ("Secret Lair Drop Valentine's Day 2021", ("nonfoil", "foil"),
+        215, ["Goblin Rabblemaster", "Monastery Swiftspear", "Boros Charm",
+              "Gisela, Blade of Goldnight", "Goblin"], VALENTINE_SOURCE,
+        "Heliod, Sun-Crowned was omitted from original shipments and sent separately. The four cards and Goblin token below are the documented original drop contents; any separately listed bonus is not guaranteed."),
+    "dune-balance-of-power": ("Secret Lair x Dune: Balance of Power", ("nonfoil", "foil"),
+        2912, ["Paul Atreides, Ducal Heir", "Reverend Mother Jessica", "Padishah Emperor Shaddam IV",
+               "Baron Vladimir Harkonnen", "Chani, Blade of Sietch Tabr", "Mohiam, Imperial Truthsayer",
+               "Muad'Dib, Prophet Foretold", "Princess Irulan Corrino"], DUNE_SOURCE,
+        "Publisher-listed fixed contents; unknown bonus cards are not included."),
+    "dune-deserts-of-arrakis": ("Secret Lair x Dune: Deserts of Arrakis", ("nonfoil", "foil"),
+        2920, ["Shai-Hulud", "Weathered Wayfarer", "Sandwurm Convergence", "Blackblade Reforged",
+               "Quicksilver Amulet", "Wurm"], DUNE_SOURCE,
+        "Publisher-listed fixed contents; unknown bonus cards are not included."),
+    "dune-spice": ("Secret Lair x Dune: Spice", ("foil",),
+        2926, ["Halo Fountain", "Revel in Riches", "Hedge Shredder", "Cultivator's Caravan",
+               "Darksteel Forge", "Treasure"], DUNE_SOURCE,
+        "Halo foil edition. Publisher-listed fixed contents; unknown bonus cards are not included."),
+}
 
-    Some SLD product records are incomplete; those cannot be certified and are
-    deliberately excluded, including mystery bonus cards.
-    """
+
+def documented_key(name):
+    canonical = slug(name.replace("'", "").replace("’", ""))
+    for key, (_, finishes, _, _, _, _) in DOCUMENTED_DROPS.items():
+        if key not in canonical:
+            continue
+        # A bundle or another separately named product is not the same SKU.
+        if any(word in canonical.split("-") for word in ("bundle", "superdrop", "display")):
+            continue
+        finish = "nonfoil" if "non-foil" in canonical or "nonfoil" in canonical else (
+            "foil" if "foil" in canonical or key == "dune-spice" else "nonfoil")
+        if finish in finishes:
+            return key, finish
+    return None
+
+
+def collect_secret_lair(cache, include_documented=True):
+    """Connect exact sealed product/deck records and direct bonus references."""
     record = set_data("SLD", cache)
-    lookup = {}
-    for item in record.get("sealedProduct", []):
-        if not (item.get("name") or "").startswith("Secret Lair Drop"):
-            continue  # Bundles/decks are not individual SLD drops.
-        contents = item.get("contents") or {}
-        for included in contents.get("card", []):
-            lookup.setdefault(included.get("set", "SLD").upper(), set()).add(
-                included.get("uuid"))
     cards = {}
-    for code in lookup:
-        try:
-            for card in set_data(code, cache).get("cards", []):
-                cards[card["uuid"]] = card
-        except Exception as error:
-            print("Could not read Secret Lair source", code, error, flush=True)
+    loaded = set()
 
-    drops = []
-    for product in record.get("sealedProduct", []):
-        if not (product.get("name") or "").startswith("Secret Lair Drop"):
-            continue
-        included = (product.get("contents") or {}).get("card") or []
-        if not included:
-            continue
+    def load_cards(code):
+        code = (code or "SLD").upper()
+        source = set_data(code, cache)
+        if code not in loaded:
+            for card in (source.get("cards") or []) + (source.get("tokens") or []):
+                cards[card["uuid"]] = card
+            loaded.add(code)
+        return source
+
+    load_cards("SLD")
+    # Some deck UUIDs are tokens or cards from another set. Resolve exact
+    # source UUIDs, never use a name-only search to infer a printing.
+    def deck_entries(deck):
+        refs = [r for zone in ("mainBoard", "sideBoard", "commander", "tokens")
+                for r in (deck.get(zone) or []) if isinstance(r, dict)]
         entries, missing = set(), 0
-        for ref in included:
-            card = cards.get(ref.get("uuid"))
-            sid = (card or {}).get("identifiers", {}).get("scryfallId")
-            if not sid:
+        for ref in refs:
+            uuid = ref.get("uuid")
+            if uuid not in cards and ref.get("set"):
+                try:
+                    load_cards(ref["set"])
+                except Exception:
+                    missing += 1
+                    continue
+            card = cards.get(uuid)
+            finish = "etched" if ref.get("isEtched") else ("foil" if ref.get("isFoil") else "nonfoil")
+            if card and (finish in (card.get("finishes") or []) or not card.get("finishes")):
+                entries.add((uuid, finish))
+            else:
+                missing += 1
+        return entries, missing
+
+    drops, used_decks, seen_documented = [], set(), set()
+    source_decks = record.get("decks") or []
+    by_sealed_uuid = {}
+    for deck in source_decks:
+        for uuid in deck.get("sealedProductUuids") or []:
+            by_sealed_uuid.setdefault(uuid, []).append(deck)
+
+    def apply_documented(product, keyfinish):
+        key, finish = keyfinish
+        _, _, first, names, source, note = DOCUMENTED_DROPS[key]
+        entries = set()
+        for number, name in enumerate(names, first):
+            # Match exact collector number and canonical printing name.
+            card = next((c for c in cards.values()
+                         if str(c.get("number")) == str(number)
+                         and slug(c.get("name", "")) == slug(name)
+                         and finish in (c.get("finishes") or [])), None)
+            if not card:
+                uuid = f"documented:sld:{number}:{finish}"
+                card = {"uuid": uuid, "name": name, "setCode": "SLD",
+                        "number": str(number), "finishes": [finish]}
+                cards[uuid] = card
+            entries.add((card["uuid"], finish))
+        # A directly enumerated additional printing can be shown as optional,
+        # but never include the separately shipped Heliod in the sealed drop.
+        extra = {(u, f) for u, f in product.get("_direct", set()) - entries
+                 if str(cards[u].get("number")) not in {str(n) for n in range(first, first + len(names))}
+                 and not (key == "valentines-day-2021" and
+                          (str(cards[u].get("number")) == "214" or cards[u].get("name") == "Heliod, Sun-Crowned"))}
+        product.update(_entries=entries | extra, _additional_entries=extra, _unresolved=0,
+                       contentsNote=note, contentsSource=source)
+        seen_documented.add(keyfinish)
+
+    def finish_product(product):
+        product.pop("_direct", None)
+        product["_cards"] = {uuid: cards[uuid] for uuid, _ in product["_entries"]}
+        drops.append(product)
+
+    for item in record.get("sealedProduct") or []:
+        name, uuid = item.get("name", ""), item.get("uuid")
+        if not uuid:
+            continue
+        normalized = slug(name)
+        special = documented_key(name) if include_documented else None
+        # Individual named drops, including newer "Secret Lair x ..." naming.
+        if (not special and not normalized.startswith(("secret-lair-drop", "secret-lair-x-"))) or any(
+                word in normalized.split("-") for word in ("bundle", "superdrop", "display")):
+            continue
+        contents = item.get("contents") or {}
+        linked = list(by_sealed_uuid.get(uuid, []))
+        missing = 0
+        for ref in contents.get("deck") or []:
+            code = (ref.get("set") or "SLD").upper()
+            try:
+                matches = [d for d in load_cards(code).get("decks") or []
+                           if d.get("name") == ref.get("name")]
+                if len(matches) == 1:
+                    linked.extend(matches)
+                else:
+                    missing += 1
+            except Exception as error:
+                print("Missing Secret Lair deck", ref, error, flush=True)
+                missing += 1
+        primary, direct = set(), set()
+        for deck in linked:
+            used_decks.add(deck.get("name"))
+            entries, unresolved = deck_entries(deck)
+            primary.update(entries)
+            missing += unresolved
+        for ref in contents.get("card") or []:
+            try:
+                load_cards(ref.get("set", "SLD"))
+            except Exception:
                 missing += 1
                 continue
-            if ref.get("etched"):
-                finish = "etched"
-            else:
-                finish = "foil" if ref.get("foil") else "nonfoil"
-            if finish in (card.get("finishes") or []):
-                entries.add((ref["uuid"], finish))
+            card = cards.get(ref.get("uuid"))
+            finish = "etched" if ref.get("etched") else ("foil" if ref.get("foil") else "nonfoil")
+            if card and (finish in (card.get("finishes") or []) or not card.get("finishes")):
+                direct.add((ref["uuid"], finish))
             else:
                 missing += 1
-        # Don't claim all contents verified if the underlying product is incomplete.
-        if not entries:
+        product = {"id": "sld:" + uuid, "set": "SLD", "setName": "Secret Lair", "name": name,
+                   "type": "secret-lair", "sealedOffers": [sealed_offer(item, "drop")],
+                   "_entries": primary | direct, "_direct": direct, "_unresolved": missing,
+                   "_additional_entries": direct - primary if primary else set(),
+                   "contentsNote": ("Listed deck contents and separately identified additional cards; unknown bonuses are not guaranteed."
+                                    if primary else "Only source-listed cards are available; the complete fixed drop contents may not be recorded.")}
+        if special:
+            apply_documented(product, special)
+        if product["_entries"]:
+            finish_product(product)
+
+    # For named individual decks lacking sealed SKU links, expose the listed
+    # contents without inventing a retail product match or sealed price.
+    for deck in source_decks:
+        name = deck.get("name") or ""
+        typ = slug(deck.get("type") or "")
+        if not name or name in used_decks or typ not in {"secret-lair", "secret-lair-drop", "sld"}:
             continue
-        drops.append({
-            "id": "sld:" + product["uuid"],
-            "set": "SLD",
-            "setName": "Secret Lair",
-            "name": product["name"],
-            "type": "secret-lair",
-            "sealedOffers": [sealed_offer(product, "drop")],
-            "_entries": entries,
-            "_cards": {uuid: cards[uuid] for uuid, _ in entries},
-            "_unresolved": missing
-        })
+        if include_documented and documented_key(name):
+            continue
+        entries, missing = deck_entries(deck)
+        if entries:
+            finish_product({"id": "sld:deck:" + slug(name), "set": "SLD", "setName": "Secret Lair",
+                            "name": name, "type": "secret-lair", "sealedOffers": [],
+                            "_entries": entries, "_unresolved": missing,
+                            "contentsNote": "Source-listed fixed contents. No verified sealed retail SKU is available; unknown bonuses are not included."})
+
+    if include_documented:
+        for key, (name, finishes, _, _, _, _) in DOCUMENTED_DROPS.items():
+            for finish in finishes:
+                if (key, finish) in seen_documented:
+                    continue
+                label = name + (" (Halo Foil)" if key == "dune-spice" else
+                                " (Foil)" if finish == "foil" else " (Nonfoil)")
+                product = {"id": f"sld:documented:{key}:{finish}", "set": "SLD", "setName": "Secret Lair",
+                           "name": label, "type": "secret-lair", "sealedOffers": []}
+                apply_documented(product, (key, finish))
+                finish_product(product)
     return drops
 
 
@@ -389,20 +529,21 @@ def public_hit(card, finish, price_record, allow_unpriced=False):
     if not allow_unpriced and (not tcg or tcg["price"] <= MIN_PRICE):
         return None
     sid = (card.get("identifiers") or {}).get("scryfallId")
-    if not sid or len(sid) < 3:
+    if (not sid or len(sid) < 3) and not allow_unpriced:
         return None
-    image = "https://cards.scryfall.io/normal/front/" + sid[0] + "/" + sid[1] + "/" + sid + ".jpg"
+    image = ("https://cards.scryfall.io/normal/front/" + sid[0] + "/" + sid[1] + "/" + sid + ".jpg"
+             if sid and len(sid) >= 3 else None)
     retailers = {"tcgplayer": {**(tcg or {}), "url": retailer_link(card, "tcgplayer", finish)}}
     for retailer in ("cardkingdom", "manapool"):
         quote = retail_quote(price_record, retailer, field)
         url = (retailer_link(card, retailer, finish) if retailer == "cardkingdom"
-               else mana_printing_link(card))
+               else mana_printing_link(card) if sid else None)
         if quote or url:
             retailers[retailer] = {**(quote or {}), "url": url}
             if retailer == "manapool":
                 retailers[retailer]["search"] = True
     return {
-        "id": sid, "name": card["name"], "set": card.get("setCode", "").upper(),
+        "id": sid or card.get("uuid"), "name": card["name"], "set": card.get("setCode", "").upper(),
         "number": card.get("number", ""), "finish": finish, "price": tcg["price"] if tcg else None,
         "image": image, "tcgplayer": retailers["tcgplayer"]["url"], "retailers": retailers,
     }
@@ -529,6 +670,7 @@ def make_catalog(products, prices, sealed_reference=None):
     for product in products:
         seen, product_hits = set(), []
         cards = product.pop("_cards")
+        additional = product.pop("_additional_entries", set())
         supplemental = product.pop("_headliner_cards", {})
         if product["set"] == "TRK" and product["type"] == "collector":
             product["headliners"] = signed_headliners(supplemental, prices)
@@ -539,12 +681,14 @@ def make_catalog(products, prices, sealed_reference=None):
             if not card:
                 product["_unresolved"] += 1
                 continue
-            hit = public_hit(card, finish, prices.get(uuid))
+            hit = public_hit(card, finish, prices.get(uuid), allow_unpriced=product["type"] == "secret-lair")
             if (hit and (uuid, finish) not in seen and
                     (hit["set"], str(hit["number"]).upper(), hit["finish"]) not in featured):
                 seen.add((uuid, finish))
+                if (uuid, finish) in additional:
+                    hit["treatment"] = "Source-listed additional card"
                 product_hits.append(hit)
-        product_hits.sort(key=lambda h: (-h["price"], h["name"], h["finish"]))
+        product_hits.sort(key=lambda h: (bool(h.get("treatment")), h["price"] is None, -(h["price"] or 0), h["name"], h["finish"]))
         for offer in product.get("sealedOffers", []):
             product_id = sealed_product_id(offer)
             if product_id and (sealed_reference or {}).get(product_id):
@@ -564,19 +708,35 @@ def make_catalog(products, prices, sealed_reference=None):
     return published
 
 
+def historical_set_codes(listing, today):
+    """All released paper booster sets, including historical configurations."""
+    return ALWAYS_INCLUDE | {
+        s["code"].upper() for s in listing
+        if s.get("code") and "1993" <= (s.get("releaseDate") or "") <= today
+        and not s.get("isOnlineOnly") and
+        (s.get("type") in TYPES or any(
+            str(p.get("category", "")).upper() == "BOOSTER_PACK"
+            for p in (s.get("sealedProduct") or [])))
+    }
+
+
 def build():
     cache = {}
     listing = request_json(BASE + "/SetList.json").get("data", [])
     now = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    selected = [s for s in listing if
-                (s.get("code", "").upper() in ALWAYS_INCLUDE or
-                 (EARLIEST_RELEASE <= (s.get("releaseDate") or "") <= now and
-                  s.get("type") in TYPES and not s.get("isOnlineOnly")))]
-    codes = set(s["code"].upper() for s in selected) | ALWAYS_INCLUDE
+    codes = sorted(historical_set_codes(listing, now) - {"SLD"})
+
+    def prefetch(code):
+        try:
+            set_data(code, cache)
+        except Exception as error:
+            print("Set unavailable", code, error, flush=True)
+
+    # Fetch official per-set files with bounded concurrency. Never scrape shops.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(prefetch, codes))
     products = []
-    for code in sorted(codes):
-        if code == "SLD":
-            continue
+    for code in codes:
         try:
             record = set_data(code, cache)
             products.extend(collect_boosters(record, cache))
@@ -586,10 +746,14 @@ def build():
         products.extend(collect_secret_lair(cache))
     except Exception as error:
         print("Secret Lair data unavailable", error, flush=True)
-    ids = {uuid for p in products for uuid, _ in p["_entries"]}
+    ids = {uuid for p in products for uuid, _ in p["_entries"] if not uuid.startswith("documented:")}
     print("Products", len(products), "unique printings", len(ids), flush=True)
     if not ids:
         raise RuntimeError("No verified product sheets found; refusing empty output")
+    if not any(p["set"] == "LTR" for p in products):
+        raise RuntimeError("Expected Lord of the Rings booster data missing; preserving old catalog")
+    if not any("Dune:" in p["name"] or "Dune " in p["name"] for p in products if p["set"] == "SLD"):
+        raise RuntimeError("Expected Dune products missing; preserving old catalog")
     prices = fetch_daily_prices()
     coverage = sum(uuid in prices for uuid in ids)
     print("Printings with pricing records:", coverage, "of", len(ids), flush=True)

@@ -24,10 +24,7 @@ cream/green/rounded-card style.
   foil link goes to TCGplayer. Unpriced ordinary versions are omitted from the threshold list. Card Kingdom and Mana Pool quotes are included only for the same UUID and finish, when reported in the USD retail feed; no conversion or substitution across finishes.
 - **Exceptional inserts:** Wizards' official Star Trek collecting guide confirms seven actor-signed English headliners in Collector Boosters only. The list (TRK 1701, 1701D, 1702–1706) appears separately independent of market quote or threshold. Exact printing data is used when available; unknown prices and images are never substituted.
 - **Sealed prices:** the optional [TCG Prices daily data](https://tcgprices.app/data) (CC BY 4.0) supplies independent US/USD in-stock store lows matched by exact TCGplayer product ID. These are not TCGplayer prices; missing, stale, or unmatched rows remain unavailable. If the complete sealed feed is unavailable, exact-ID quotes from the previous successful catalog can be retained for up to seven days, explicitly labeled cached. A successful feed that omits a product does not trigger a stale fallback for that product. Feed errors do not block the daily singles refresh.
-- **Coverage:** paper booster releases from 2024 onward (where source
-  sheets and product classifications exist), with MH3 always included,
-  plus individually documented Secret Lair drops. It is not an
-  exhaustive historical database. Unresolved references are flagged
+- **Coverage:** paper booster releases from 1993 onward wherever source-specific collation data exists, including traditional sets, other physical booster releases, and individually documented Secret Lair drops. Digital sets, products with no known booster configuration, and mystery bonuses are not assumed. Unresolved references are flagged
   on the product rather than silently claimed to be complete.
 
 ## Updating

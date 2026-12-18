@@ -6,6 +6,7 @@ const minimum = el("minimumPrice"), thresholdHint = el("thresholdHint"), updated
 const statusBox = el("status"), results = el("results"), title = el("resultsTitle"), count = el("resultsCount");
 const grid = el("hitsGrid"), more = el("showMore"), purchasePanel = el("purchasePanel");
 const sealedSelect = el("sealedSelect"), sealedDetails = el("sealedDetails"), sealedRetailers = el("sealedRetailers");
+const dropNote = el("dropNote") || document.createElement("p");
 const headlinerSection = el("headliners"), headlinerGrid = el("headlinerGrid"), sealedReference = el("sealedReference");
 let products = [], catalog = null, setHits = null, selectedVersion = 0, filtered = [], shown = 0;
 const PAGE_SIZE = 40;
@@ -150,8 +151,10 @@ function appendPage() {
   const end = Math.min(shown + PAGE_SIZE, filtered.length);
   for (; shown < end; shown++) part.append(renderHit(filtered[shown]));
   grid.append(part);
-  count.textContent = filtered.length + " priced " + (filtered.length === 1 ? "printing" : "printings") +
-    " · showing " + shown;
+  const fixed = getProduct()?.type === "secret-lair";
+  count.textContent = fixed ? filtered.length + " listed printings · " +
+    filtered.filter(h => Number.isFinite(h.price)).length + " priced · showing " + shown :
+    filtered.length + " priced " + (filtered.length === 1 ? "printing" : "printings") + " · showing " + shown;
   more.hidden = shown >= filtered.length;
   if (!more.hidden) more.textContent = "Show " + Math.min(PAGE_SIZE, filtered.length - shown) + " more cards";
 }
@@ -166,19 +169,37 @@ function showProduct({updateSealed = true} = {}) {
   grid.replaceChildren(); more.hidden = true;
   results.hidden = !product;
   if (updateSealed) { populateSealed(product); renderHeadliners(product); }
+  dropNote.hidden = true;
   if (!product) { setStatus("No verified products match this selection."); return; }
   title.textContent = product.setName + " — " + product.name;
   const hits = isLegacy() ? product.hits : setHits?.[product.id];
   if (!Array.isArray(hits)) { setStatus("Product prices are temporarily unavailable.", true); count.textContent = ""; return; }
-  const cutoff = threshold();
+  const fixed = product.type === "secret-lair";
+  minimum.disabled = fixed;
+  thresholdHint.textContent = fixed ? "Fixed drop: all identified contents are shown."
+    : isLegacy() ? "Older catalog: lower-priced cards appear after the next refresh." : "Based on TCGplayer price.";
+  if (fixed) {
+    dropNote.hidden = false;
+    dropNote.replaceChildren(node("span", (product.contentsNote || "Source-listed contents may be incomplete.") +
+      (product.sealedOffers?.length ? "" : " No verified sealed retail product link is available.")));
+    try {
+      const source = new URL(product.contentsSource);
+      if (source.protocol === "https:" && ["magic.wizards.com", "secretlair.wizards.com"].includes(source.hostname)) {
+        const a = node("a", " Publisher's contents listing ↗");
+        a.href = source.href; a.target = "_blank"; a.rel = "noopener noreferrer";
+        dropNote.append(a);
+      }
+    } catch (_) {}
+  }
+  const cutoff = fixed ? 0 : threshold();
   if (cutoff === null) { setStatus("Enter a valid minimum of " + money(Number(minimum.min)) + " or more."); count.textContent = ""; return; }
-  filtered = hits.filter(hit => Number.isFinite(hit.price) && hit.price >= cutoff);
+  filtered = fixed ? hits.slice() : hits.filter(hit => Number.isFinite(hit.price) && hit.price >= cutoff);
   shown = 0;
   if (product.unresolved > 0) {
     setStatus("Some card/finish references could not be verified (" + product.unresolved +
       "). Results may be incomplete." + (filtered.length ? "" : " No reported prices meet this threshold."));
   } else if (!filtered.length) {
-    setStatus("No priced printings meet the " + money(cutoff) + " minimum today.");
+    setStatus(fixed ? "No identified contents are available yet." : "No priced printings meet the " + money(cutoff) + " minimum today.");
   } else statusBox.hidden = true;
   appendPage();
 }
@@ -219,7 +240,7 @@ async function updateSet() {
   el("searchRow").style.display = code === "SLD" ? "block" : "none";
   dropSearch.value = ""; dropSearch.disabled = true; productSelect.disabled = true;
   productSelect.replaceChildren(option("", "Loading products…"));
-  results.hidden = true; purchasePanel.hidden = true; headlinerSection.hidden = true;
+  results.hidden = true; purchasePanel.hidden = true; headlinerSection.hidden = true; dropNote.hidden = true;
   setStatus("Loading verified pack data…");
   try {
     const hits = isLegacy() ? null : await fetchSet(code);

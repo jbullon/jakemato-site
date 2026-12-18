@@ -19,7 +19,7 @@ class Element {
 }
 const ids = ["setSelect","productSelect","dropSearch","minimumPrice","thresholdHint","updated","status",
   "results","resultsTitle","resultsCount","hitsGrid","showMore","purchasePanel","sealedSelect","sealedDetails",
-  "sealedRetailers","searchRow","headliners","headlinerGrid","sealedReference"];
+  "sealedRetailers","searchRow","headliners","headlinerGrid","sealedReference","dropNote"];
 const generation = "2026-12-17T01:00:00+00:00";
 const hit = (n, price) => ({name:"Card "+n,price,set:"MH3",number:String(n),finish:"nonfoil",retailers:{
   tcgplayer:{price,date:"2026-12-17",url:"https://www.tcgplayer.com/product/123"},
@@ -35,7 +35,7 @@ const hits = [...Array.from({length:45}, (_,i)=>hit(i,25)),hit(45,20),hit(46,5),
 const fixtures = {
   "/tools/mtg-hits/data/hits.json":{schemaVersion:2,generatedAt:generation,products},
   "/tools/mtg-hits/data/sets/MH3.json":{generatedAt:generation,hits:{"mh3-play":hits,"mh3-collector":[hit(0,50)]}},
-  "/tools/mtg-hits/data/sets/SLD.json":{generatedAt:generation,hits:{"sld-test":[hit(0,3)]}}
+  "/tools/mtg-hits/data/sets/SLD.json":{generatedAt:generation,hits:{"sld-test":[hit(0,3),{...hit(1,0),price:null}]}}
 };
 function setup(fixtures, pageSet = "", href = "https://jakemato.com/tools/mtg-hits/") {
   const d = Object.fromEntries(ids.map(id=>[id,new Element(id.endsWith("Select")?"select":"div")]));
@@ -81,8 +81,11 @@ const settle=()=>new Promise(resolve=>setImmediate(resolve));
   assert.equal(d.headlinerGrid.children[0].children[1].children[1].textContent,"No verified market price");
   assert.equal(d.hitsGrid.children.length,0);
   d.minimumPrice.value="nope";d.minimumPrice.events.change();assert.match(d.status.textContent,/Enter a valid minimum/);
-  d.minimumPrice.value="0";d.setSelect.value="SLD";d.setSelect.events.change();await settle();
-  assert.equal(d.hitsGrid.children.length,1);
+  d.minimumPrice.value="100";d.setSelect.value="SLD";d.setSelect.events.change();await settle();
+  assert.equal(d.hitsGrid.children.length,2);
+  assert.equal(d.minimumPrice.disabled,true);
+  assert.match(d.resultsCount.textContent,/2 listed printings · 1 priced/);
+  assert.equal(d.dropNote.hidden,false);
   assert.equal(d.purchasePanel.hidden,true);
   assert.equal(d.headliners.hidden,true);
   assert.ok(events.includes("mtg_threshold_changed"));assert.ok(events.includes("mtg_sealed_selected"));

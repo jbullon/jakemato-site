@@ -221,9 +221,65 @@ class ProductAccuracyTests(unittest.TestCase):
             ]
         }
         with patch.object(hits, "set_data", return_value=record):
-            products = hits.collect_secret_lair({})
+            products = hits.collect_secret_lair({}, include_documented=False)
         self.assertEqual(len(products), 1)
         self.assertEqual(products[0]["_entries"], {("sld-card", "foil")})
+
+
+    def test_historical_paper_boosters(self):
+        listing = [
+            {"code":"LEA","releaseDate":"1993-08-05","type":"core"},
+            {"code":"LTR","releaseDate":"2023-06-23","type":"expansion"},
+            {"code":"DGM","releaseDate":"2013-05-03","type":"expansion"},
+            {"code":"JMP","releaseDate":"2020-07-17","type":"draft_innovation"},
+            {"code":"ANA","releaseDate":"2018-09-27","type":"core","isOnlineOnly":True},
+            {"code":"P","releaseDate":"2001-01-01","type":"promo"},
+            {"code":"FUT","releaseDate":"2028-01-01","type":"expansion"},
+        ]
+        self.assertEqual(hits.historical_set_codes(listing,"2026-12-17"), {"MH3","LEA","LTR","DGM","JMP"})
+        card = sample_card("old", "abc-old", ["nonfoil"])
+        record = {"code":"LEA","name":"Limited Edition Alpha","cards":[card],
+                  "booster":{"default":{"boosters":[{"contents":{"regular":1}}],
+                                        "sheets":{"regular":{"cards":{"old":1}}}}}}
+        product, = hits.collect_boosters(record, {"LEA":record})
+        self.assertEqual(product["name"],"Booster")
+        self.assertEqual(product["_entries"],{("old","nonfoil")})
+
+    def test_nested_drop_deck_and_source_listed_bonus(self):
+        card = dict(sample_card("main","abc-main",["foil","nonfoil"]), name="Main",number="1",setCode="SLD")
+        bonus = dict(sample_card("bonus","abc-bonus",["foil"]),name="Bonus",number="2",setCode="SLD")
+        record = {"code":"SLD","cards":[card, bonus], "decks":[
+            {"name":"Fixed Drop (Foil)","code":"SLD","type":"Secret Lair Drop",
+             "mainBoard":[{"uuid":"main","count":1,"isFoil":True}],
+             "sealedProductUuids":["drop"]}], "sealedProduct":[
+            {"uuid":"drop","name":"Secret Lair Drop Fixed (Foil)",
+             "contents":{"deck":[{"set":"SLD","name":"Fixed Drop (Foil)"}],
+                         "card":[{"uuid":"bonus","set":"SLD","foil":True}]}}]}
+        raw = hits.collect_secret_lair({"SLD":record}, include_documented=False)
+        product, = hits.make_catalog(raw,{})
+        self.assertEqual(len(product["hits"]), 2)
+        self.assertEqual(product["hits"][0]["name"],"Main")
+        self.assertIsNone(product["hits"][0]["price"])
+        self.assertEqual(product["hits"][1]["treatment"],"Source-listed additional card")
+        self.assertTrue(all(c["finish"]=="foil" for c in product["hits"]))
+
+    def test_documented_valentine_and_dune_fallback(self):
+        forest = dict(sample_card("forest","abc-forest",["foil"]),name="Forest",number="572",setCode="SLD")
+        record = {"cards":[forest],"sealedProduct":[{"uuid":"valentine",
+                   "name":"Secret Lair Drop Valentine's Day 2021",
+                   "identifiers":{"tcgplayerProductId":"232600"},
+                   "contents":{"card":[{"uuid":"forest","set":"SLD","foil":True}]}}]}
+        published = hits.make_catalog(hits.collect_secret_lair({"SLD":record}),{})
+        valentine = next(p for p in published if p["id"]=="sld:valentine")
+        self.assertEqual({h["number"] for h in valentine["hits"]},{"215","216","217","218","219","572"})
+        self.assertEqual(valentine["sealedOffers"][0]["retailers"]["tcgplayer"]["url"],"https://www.tcgplayer.com/product/232600")
+        self.assertIn("separately",valentine["contentsNote"])
+        dune = [p for p in published if "Dune:" in p["name"]]
+        self.assertEqual(len(dune),5)
+        spice = next(p for p in dune if "Spice" in p["name"])
+        self.assertEqual(len(spice["hits"]),6)
+        self.assertTrue(all(h["price"] is None and h["image"] is None and h["finish"]=="foil" for h in spice["hits"]))
+        self.assertEqual(spice["sealedOffers"],[])
 
 
 if __name__ == "__main__":
