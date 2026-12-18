@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Spreadsheet Rescue — Free Excel &amp; CSV Cleaner | Jakemato</title>
-  <meta name="description" content="Clean Excel and CSV data for free. Remove duplicates, trim spaces, normalize dates and preview every change before downloading a clean CSV. Files stay on your device.">
+  <meta name="description" content="Clean Excel and CSV data for free. Remove duplicates, trim spaces, normalize dates and preview every change before downloading a clean Excel or CSV file. Files stay on your device.">
   <link rel="canonical" href="https://jakemato.com/tools/spreadsheet-rescue/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Spreadsheet Rescue — Get your sheet together">
-  <meta property="og:description" content="Clean messy spreadsheets without uploading them. Preview your fixes and export a clean CSV.">
+  <meta property="og:description" content="Clean messy spreadsheets without uploading them. Preview your fixes and export a clean Excel or CSV file.">
   <meta property="og:url" content="https://jakemato.com/tools/spreadsheet-rescue/">
   <script src="/assets/theme.js?v=1"></script>
   <link rel="stylesheet" href="/assets/theme.css?v=2">
@@ -17,7 +17,9 @@
   <link rel="stylesheet" href="/assets/data-suite.css?v=1">
   <script defer src="cleaner.js?v=1"></script>
   <script defer src="xlsx.js?v=1"></script>
-  <script defer src="rescue.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/report-tools.css?v=1">
+  <script defer src="/assets/workbook-export.js?v=1"></script><script defer src="/assets/report-core.js?v=1"></script><script defer src="/assets/report-ui.js?v=1"></script>
+  <script defer src="rescue.js?v=2"></script>
 </head>
 <body class="jm-themed jm-tool rescue">
   <a class="skip" href="#main">Skip to content</a>
@@ -106,16 +108,17 @@
           <div class="pagination"><button id="prev" type="button">← Previous</button><span id="page-info" aria-live="polite"></span><button id="next" type="button">Next →</button></div>
           <div class="export-box">
             <div><strong>Download your clean copy</strong><p id="export-info" class="muted"></p></div>
-            <button type="button" class="primary" id="download">Download CSV ↓</button>
+            <div class="export-actions"><button type="button" class="primary" id="download-xlsx">Download Excel ↓</button><button type="button" id="download">Download CSV ↓</button></div>
           </div>
           <p class="warning" id="export-warning" hidden></p>
           <p class="muted" id="export-status" role="status"></p>
+          <div id="report-tools" hidden></div>
         </section>
       </div>
     </section>
     <section class="details">
       <div><h2>Clean spreadsheets without uploading them</h2><p>Remove duplicate records, clear unused rows, fix extra spaces, standardize header names and normalize date text. Preview the original and cleaned data before you download.</p></div>
-      <div><h2>What happens to my Excel file?</h2><p>Rescue reads one worksheet at a time and exports a new CSV of its stored cell values. Excel formulas, visual formatting, merged-cell layout, charts and macros are not preserved. Formula results can be stale or missing; formatted dates, currencies and IDs may appear as their underlying values. Always check the preview.</p></div>
+      <div><h2>What happens to my Excel file?</h2><p>Rescue reads one worksheet at a time and exports a new Excel workbook or CSV of its stored cell values. Excel formulas, visual formatting, merged-cell layout, charts and macros are not preserved. Formula results can be stale or missing; formatted dates, currencies and IDs may appear as their underlying values. Always check the preview.</p></div>
       <div><h2>Privacy and size limits</h2><p>Files are processed in this browser's memory, not sent to a server or saved by this tool. Maximum 15 MB, 50,000 rows, 200 columns and 500,000 cells per sheet. Closing or refreshing clears your work. CSV is plain text; use your spreadsheet application's text import option for IDs with leading zeros.</p></div>
     </section>
     <footer><span>Spreadsheet Rescue · Built by Jake</span><a href="/privacy/">Privacy</a><a href="/">All tools</a></footer>
