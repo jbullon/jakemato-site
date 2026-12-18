@@ -171,6 +171,45 @@ class ProductAccuracyTests(unittest.TestCase):
         self.assertNotIn("price",published["sealedOffers"][0]["retailers"]["tcgplayer"])
         self.assertNotIn("referenceQuote",published["sealedOffers"][1])
 
+    def test_mana_sealed_requires_permission(self):
+        with patch.dict("os.environ", {}, clear=True), patch.object(hits.urllib.request, "urlopen") as fetch:
+            self.assertEqual(hits.fetch_mana_sealed(), {})
+            fetch.assert_not_called()
+
+    def test_mana_sealed_exact_id_listing_and_validation(self):
+        now = dt.datetime(2026, 12, 18, 1, tzinfo=dt.timezone.utc)
+        row = {"product_type": "mtg_sealed", "product_id": "fixture",
+               "tcgplayer_product_id": 100, "language_id": "EN",
+               "low_price": 3195, "available_quantity": 2,
+               "url": "https://manapool.com/sealed/example/pack"}
+        payload = {"meta": {"as_of": now.isoformat()}, "data": [
+            row,
+            {**row, "tcgplayer_product_id": 101, "available_quantity": 0},
+            {**row, "tcgplayer_product_id": 102, "language_id": "JA"},
+            {**row, "tcgplayer_product_id": 103, "low_price": 0},
+            {**row, "tcgplayer_product_id": 104, "url": "https://not-manapool.example/sealed/pack"},
+            {**row, "tcgplayer_product_id": 105, "low_price": True},
+            {**row, "tcgplayer_product_id": 106, "product_type": "mtg_single"},
+            {**row, "tcgplayer_product_id": 107},
+            {**row, "tcgplayer_product_id": 107, "product_id": "different", "url": "https://manapool.com/sealed/example/box"},
+        ]}
+        quotes = hits.parse_mana_sealed(payload, now)
+        self.assertEqual(set(quotes), {"100"})
+        self.assertEqual(quotes["100"]["price"], 31.95)
+        self.assertEqual(quotes["100"]["kind"], "lowest_listing")
+        self.assertEqual(quotes["100"]["url"], row["url"])
+        self.assertEqual(hits.parse_mana_sealed(payload, now + dt.timedelta(days=3)), {})
+        self.assertEqual(hits.parse_mana_sealed(payload, now - dt.timedelta(hours=1)), {})
+        self.assertEqual(hits.parse_mana_sealed({"data": [row]}, now), {})
+        product = {"id":"p", "set":"TRK", "setName":"Star Trek", "name":"Booster",
+                   "type":"play", "sealedOffers":[hits.sealed_offer(
+                       {"uuid": str(i), "name":"Test", "identifiers":{"tcgplayerProductId":str(i)}}, "pack")
+                       for i in (100,101)], "_cards":{}, "_entries":set(), "_unresolved":0}
+        published = hits.make_catalog([product], {}, mana_sealed=quotes)[0]["sealedOffers"]
+        self.assertEqual(published[0]["retailers"]["manapool"], quotes["100"])
+        self.assertNotIn("price", published[0]["retailers"]["tcgplayer"])
+        self.assertNotIn("price", published[1]["retailers"].get("manapool", {}))
+
     def test_feed_failure_only_preserves_recent_exact_cached_quotes(self):
         today = dt.date(2026, 12, 17)
         quote = {"price": 25, "date": "2026-12-16", "stores": 2, "url":"https://tcgprices.app/data"}

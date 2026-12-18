@@ -12,6 +12,7 @@ import io
 import gzip
 import json
 import math
+import os
 import re
 import unicodedata
 import urllib.parse
@@ -47,6 +48,7 @@ TRK_SIGNED = {
 }
 SEALED_REFERENCE_URL = "https://tcgprices.app/data/sealed-prices.csv"
 SEALED_REFERENCE_CREDIT = "https://tcgprices.app/data"
+MANA_SEALED_URL = "https://manapool.com/api/v1/prices/sealed"
 
 
 
@@ -649,6 +651,79 @@ def fetch_sealed_reference():
         return {}
 
 
+def parse_mana_sealed(payload, now=None):
+    """Accept only fresh, in-stock English sealed offers with exact TCGplayer IDs.
+
+    API low_price is an asking/listing price in USD cents, not a market price.
+    Reject ambiguous mappings rather than guessing which pack or box is meant.
+    """
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
+        return {}
+    try:
+        stamp = dt.datetime.fromisoformat(payload["meta"]["as_of"].replace("Z", "+00:00"))
+        if stamp.tzinfo is None:
+            return {}
+        stamp = stamp.astimezone(dt.timezone.utc)
+        age = now - stamp
+    except (ValueError, TypeError, KeyError, AttributeError, OverflowError):
+        return {}
+    if not -dt.timedelta(minutes=5) <= age <= dt.timedelta(hours=48):
+        return {}
+    quotes, identities, ambiguous = {}, {}, set()
+    for row in payload["data"]:
+        if not isinstance(row, dict) or row.get("product_type") != "mtg_sealed" or row.get("language_id") != "EN":
+            continue
+        product_id = row.get("tcgplayer_product_id")
+        cents, stock = row.get("low_price"), row.get("available_quantity")
+        if type(product_id) is not int or product_id <= 0:
+            continue
+        if type(cents) is not int or cents <= 0 or type(stock) is not int or stock <= 0:
+            continue
+        url, identity = row.get("url"), row.get("product_id")
+        if not isinstance(url, str) or not isinstance(identity, str) or not identity:
+            continue
+        try:
+            parts = urllib.parse.urlsplit(url)
+            if (parts.scheme != "https" or parts.netloc != "manapool.com"
+                    or not parts.path.startswith("/sealed/") or parts.query or parts.fragment):
+                continue
+        except ValueError:
+            continue
+        key = str(product_id)
+        if key in identities and identities[key] != (identity, url):
+            ambiguous.add(key)
+            continue
+        identities[key] = (identity, url)
+        quote = {"price": cents / 100, "date": stamp.date().isoformat(),
+                 "asOf": stamp.isoformat(), "kind": "lowest_listing", "url": url}
+        if key not in quotes or quote["price"] < quotes[key]["price"]:
+            quotes[key] = quote
+    return {key: quote for key, quote in quotes.items() if key not in ambiguous}
+
+
+def fetch_mana_sealed():
+    # Public API access alone is not permission to redistribute its prices.
+    # Set this variable ONLY after Mana Pool explicitly approves the daily
+    # export, caching/public GitHub JSON, and commercial price display.
+    if os.environ.get("MANAPOOL_SEALED_APPROVED") != "true":
+        print("Mana Pool sealed export disabled pending written permission.", flush=True)
+        return {}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(
+                MANA_SEALED_URL, headers={"User-Agent": USER_AGENT, "Accept": "application/json"}),
+                timeout=45) as response:
+            raw = response.read(8_000_001)
+        if len(raw) > 8_000_000:
+            raise ValueError("Mana Pool sealed export exceeds safety limit")
+        quotes = parse_mana_sealed(json.loads(raw))
+        print("Fresh Mana Pool sealed quotes:", len(quotes), flush=True)
+        return quotes
+    except (OSError, ValueError, TypeError) as error:
+        print("Optional Mana Pool sealed export unavailable:", error, flush=True)
+        return {}
+
+
 def previous_catalog(path=OUTPUT):
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
@@ -696,7 +771,7 @@ def cached_sealed_reference(previous, today=None):
     return result
 
 
-def make_catalog(products, prices, sealed_reference=None):
+def make_catalog(products, prices, sealed_reference=None, mana_sealed=None):
     published = []
     for product in products:
         seen, product_hits = set(), []
@@ -731,6 +806,10 @@ def make_catalog(products, prices, sealed_reference=None):
                 if quote:
                     existing = offer["retailers"].setdefault(retailer, {})
                     existing.update(quote)
+            if product_id and product_id in (mana_sealed or {}):
+                # Use the exact marketplace listing price and link together.
+                # Never assign a Mana Pool price to the TCGplayer row.
+                offer["retailers"]["manapool"] = mana_sealed[product_id].copy()
         product["hits"] = product_hits
         product["unresolved"] = product.pop("_unresolved")
         published.append(product)
@@ -796,7 +875,7 @@ def build():
     if not references:
         references = cached_sealed_reference(previous)
         print("Using", len(references), "explicitly cached sealed references", flush=True)
-    catalog = make_catalog(products, prices, references)
+    catalog = make_catalog(products, prices, references, fetch_mana_sealed())
     print("Matched sealed reference quotes:", sum("referenceQuote" in offer for p in catalog for offer in p.get("sealedOffers", [])), flush=True)
     write_catalog(catalog)
 

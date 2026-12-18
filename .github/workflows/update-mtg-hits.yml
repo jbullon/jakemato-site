@@ -63,6 +63,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Compile current product sheets and daily prices
+        env:
+          MANAPOOL_SEALED_APPROVED: ${{ vars.MANAPOOL_SEALED_APPROVED }}
         run: python scripts/build_mtg_hits.py
       - name: Generate indexable set pages and sitemap
         run: python scripts/build_mtg_set_pages.py

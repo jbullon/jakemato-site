@@ -60,10 +60,15 @@ function retailerRows(target, quotes, sealed = false) {
     const row = node("div", null, "retailer-row");
     const info = node("div");
     info.append(node("strong", label));
-    const price = Number.isFinite(quote?.price) && quote.price > 0 ? money(quote.price) : "No verified price";
-    info.append(node("small", price + (quote?.date ? " · " + quote.date : "")));
-    row.append(info);
     const url = safeUrl(quote?.url);
+    const listing = sealed && quote?.kind === "lowest_listing";
+    const age = listing ? Date.now() - Date.parse(quote.asOf) : 0;
+    const fresh = !listing || (Number.isFinite(age) && age >= -300000 && age <= 172800000);
+    const priced = fresh && Number.isFinite(quote?.price) && quote.price > 0;
+    const price = priced ? money(quote.price) : sealed && url ? "Price not in current feed" : "No verified price";
+    info.append(node("small", price + (priced && listing ? " · Lowest listing" : "") +
+      (priced && quote?.date ? " · " + quote.date : "")));
+    row.append(info);
     if (url) {
       const a = node("a", (quote.search ? "Find on " : "View on ") + label + " ↗");
       a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";

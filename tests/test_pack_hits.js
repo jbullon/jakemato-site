@@ -26,7 +26,7 @@ const hit = (n, price) => ({name:"Card "+n,price,set:"MH3",number:String(n),fini
   cardkingdom:{price:price+0.1,url:"https://www.cardkingdom.com/example"}}});
 const offers = [
   {id:"pack",name:"Play Booster Pack",kind:"pack",referenceQuote:{cached:true,price:31.95,date:"2026-12-17",stores:5,url:"https://tcgprices.app/test"},retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/1"}}},
-  {id:"box",name:"Play Booster Box",kind:"box",packCount:36,retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/2"}}}
+  {id:"box",name:"Play Booster Box",kind:"box",packCount:36,retailers:{tcgplayer:{url:"https://www.tcgplayer.com/product/2"},manapool:{price:114.99,kind:"lowest_listing",date:new Date().toISOString().slice(0,10),asOf:new Date().toISOString(),url:"https://manapool.com/sealed/example/box"}}}
 ];
 const products = [{id:"mh3-play",set:"MH3",setName:"Modern Horizons 3",name:"Play Booster",type:"play",sealedOffers:offers},
   {id:"mh3-collector",set:"MH3",setName:"Modern Horizons 3",name:"Collector Booster",type:"collector",headliners:[{name:"Signed card",set:"MH3",number:"1000",finish:"foil",price:null,treatment:"Actor-signed headliner",retailers:{}}]},
@@ -66,12 +66,19 @@ const settle=()=>new Promise(resolve=>setImmediate(resolve));
   assert.equal(d.sealedReference.hidden,false);
   assert.match(d.sealedReference.children[0].textContent,/\$31.95/);
   assert.match(d.sealedReference.children[1].textContent,/Cached or older quote/);
-  assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"No verified price");
+  assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"Price not in current feed");
   d.sealedSelect.value="box";d.sealedSelect.events.change();
   assert.match(d.sealedDetails.textContent,/36 packs/);
   assert.equal(d.sealedReference.hidden,true);
-  assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"No verified price");
+  assert.equal(d.sealedRetailers.children[0].children[0].children[1].textContent,"Price not in current feed");
   assert.equal(d.sealedRetailers.children[0].children[1].href,"https://www.tcgplayer.com/product/2");
+  assert.match(d.sealedRetailers.children[2].children[0].children[1].textContent,/\$114\.99 · Lowest listing/);
+  assert.equal(d.sealedRetailers.children[2].children[1].href,"https://manapool.com/sealed/example/box");
+  const expiredFixtures = structuredClone(fixtures);
+  expiredFixtures["/tools/mtg-hits/data/hits.json"].products[0].sealedOffers[1].retailers.manapool.asOf = "2000-01-01T00:00:00Z";
+  const expired = setup(expiredFixtures); await settle();
+  expired.d.sealedSelect.value = "box"; expired.d.sealedSelect.events.change();
+  assert.equal(expired.d.sealedRetailers.children[2].children[0].children[1].textContent,"Price not in current feed");
   d.minimumPrice.value="100";d.minimumPrice.events.change();
   assert.equal(d.hitsGrid.children.length,0);
   assert.match(d.status.textContent,/No priced printings/);

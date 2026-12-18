@@ -129,7 +129,7 @@ def directory_page(template, pages):
       <p><a href="{TOOL_PATH}">Open the complete Pack Hits tool</a></p>
     </section>
 ''' + s[end:]
-    return replace_once(s, '  <script src="/tools/mtg-hits/pack-hits.js?v=4"></script>\n', '')
+    return replace_once(s, '  <script src="/tools/mtg-hits/pack-hits.js?v=5"></script>\n', '')
 
 
 def updated_sitemap(path, urls):

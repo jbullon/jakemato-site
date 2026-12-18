@@ -59,7 +59,7 @@ class PagesTest(unittest.TestCase):
             self.assertIn("Valuable &lt;card&gt;", trk)
             self.assertIn("$42.50", trk)
             self.assertIn('data-initial-set="TRK"', trk)
-            self.assertIn('src="/tools/mtg-hits/pack-hits.js?v=4"', trk)
+            self.assertIn('src="/tools/mtg-hits/pack-hits.js?v=5"', trk)
             parser = PageParser()
             parser.feed(trk)
             self.assertEqual(parser.canonicals, ["https://jakemato.com/tools/mtg-hits/sets/star-trek/"])
