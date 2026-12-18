@@ -1,0 +1,121 @@
+/* Shared Jakemato palette. Content remains on opaque, high-contrast surfaces. */
+body.jm-themed {
+  --jm-ink: #142a20;
+  --jm-muted: #3d5347;
+  --jm-line: #a7b9a6;
+  --jm-paper: #fffaf0;
+  --jm-forest: #143b2c;
+  --jm-banner: radial-gradient(ellipse at 98% 5%, #41684a 0%, transparent 55%),
+    linear-gradient(123deg, #10392d 0%, #1c4939 64%, #2e5140 100%);
+  min-height: 100vh;
+  background-color: #cfdece;
+  background-image:
+    radial-gradient(ellipse at 2% 0%, #f0dfb9 0%, transparent 56%),
+    radial-gradient(ellipse at 100% 0%, #a9c8af 0%, transparent 62%),
+    linear-gradient(148deg, #e4e8d0 0%, #c2d4c1 53%, #cfdece 100%);
+  background-size: 100% 60rem;
+  background-repeat: no-repeat;
+  color: var(--jm-ink);
+}
+
+body.jm-home {
+  --ink: var(--jm-ink);
+  --muted: var(--jm-muted);
+  --line: var(--jm-line);
+  --paper: var(--jm-paper);
+}
+.jm-home .hero {
+  background: var(--jm-banner);
+  box-shadow: 0 14px 36px rgba(24, 58, 39, .13);
+}
+.jm-home .feature { background: #21503b; }
+.jm-home .tool,
+.jm-home .project {
+  background: var(--jm-paper);
+  box-shadow: 0 4px 14px rgba(24, 58, 39, .055);
+}
+
+body.jm-tool {
+  --ink: var(--jm-ink);
+  --muted: var(--jm-muted);
+  --line: var(--jm-line);
+  --card: var(--jm-paper);
+  --accent: #2b6445;
+}
+.jm-tool .shell {
+  padding-top: 30px;
+}
+.jm-tool .back-link {
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.jm-tool .shell > header {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid #21513b;
+  border-radius: 20px;
+  background: var(--jm-banner);
+  box-shadow: 0 10px 25px rgba(23, 60, 43, .15);
+  color: #fffaf0;
+  margin-bottom: 20px;
+}
+.jm-tool .shell > header h1 {
+  font-size: clamp(2rem, 5vw, 3.65rem);
+  line-height: 1.07;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+.jm-tool .shell > header .eyebrow {
+  color: #dcefa7;
+  letter-spacing: .09em;
+}
+.jm-tool .shell > header .intro {
+  color: #e4ebdf;
+  margin-top: 13px;
+}
+.jm-tool .shell > nav a {
+  color: #24563a;
+  font-weight: 700;
+}
+.jm-tool .filters {
+  background-color: #f3f4e5;
+  border-color: #91ac93;
+  box-shadow: 0 5px 16px rgba(23, 60, 43, .075);
+}
+.jm-tool :is(.purchase-panel, .hit, .movie-card, .stremio-panel, .panel, .status, .status-message) {
+  box-shadow: 0 3px 12px rgba(23, 60, 43, .05);
+}
+.jm-tool .purchase-panel { background-color: #f6f0df; }
+.jm-tool .hit:not(#headliners .hit) { border-top: 2px solid #9db89e; }
+.jm-tool :is(.results-heading, .date-heading) h2 { color: #143b2c; }
+.jm-tool .notes a { color: #21583b; }
+.jm-tool :is(input, select, button, a):focus-visible {
+  outline: 3px solid #286547;
+  outline-offset: 2px;
+}
+.jm-tool .shell > header a:focus-visible {
+  outline-color: #dcefa7;
+}
+.jm-tool select, .jm-tool input:not([type="checkbox"]):not([type="radio"]) {
+  border-color: #8ba090;
+}
+.jm-tool #headliners .hit { border-color: #bca879; }
+
+/* Keep the playtest's distinct charcoal/red branding. */
+body.jm-playtest {
+  min-height: 100vh;
+  background-color: #dadddf;
+  background-image: radial-gradient(ellipse at 8% 2%, #ead5d3 0%, transparent 52%),
+    linear-gradient(145deg, #e0e3e5 0%, #ccd2d7 65%, #dadddf 100%);
+  background-size: 100% 60rem;
+  background-repeat: no-repeat;
+}
+.jm-themed .notice { background-color: var(--jm-paper); }
+@media (max-width: 540px) {
+  .jm-tool .shell { padding-top: 20px; }
+  .jm-tool .shell > header { padding: 22px 19px; border-radius: 16px; }
+}
+@media (forced-colors: active) {
+  body.jm-themed, body.jm-playtest, .jm-themed .hero, .jm-tool .shell > header {
+    background-image: none;
+  }
+}

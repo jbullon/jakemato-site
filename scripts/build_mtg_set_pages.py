@@ -93,7 +93,7 @@ def set_page(template, name, code, page_slug, products, shard, generated_at):
     s = replace_once(s, f'property="og:description" content="{old_desc}"', f'property="og:description" content="{esc(desc)}"')
     s = replace_once(s, f'rel="canonical" href="{ORIGIN}{TOOL_PATH}"', f'rel="canonical" href="{canonical}"')
     s = replace_once(s, f'property="og:url" content="{ORIGIN}{TOOL_PATH}"', f'property="og:url" content="{canonical}"')
-    s = replace_once(s, '<h1>MTG Pack Hits.</h1>', f'<h1>{esc(name)} Pack Hits.</h1>')
+    s = replace_once(s, '<h1>MTG Pack Hits</h1>', f'<h1>{esc(name)} Pack Hits</h1>')
     s = replace_once(s, '<p class="intro">Pick a real booster product or a Secret Lair drop. See the exact card printings and finishes that meet your chosen minimum price, compare retailer quotes, and find the exact product.</p>',
                      f'<p class="intro">Discover valuable {esc(name)} card printings, select a verified booster and price threshold, then compare retailer quotes and sealed pack or box prices.</p>')
     s = replace_once(s, '<select id="setSelect" disabled><option>Loading sets…</option></select>',
@@ -121,7 +121,7 @@ def directory_page(template, pages):
     start = s.index('    <header>')
     end = s.index('    <footer>')
     s = s[:start] + f'''    <header><p class="eyebrow">MTG Pack Hits · by Jakemato</p>
-      <h1>Browse Magic sets.</h1>
+      <h1>Browse Magic sets</h1>
       <p class="intro">Choose a set to explore its verified booster products, most valuable printings and available price comparisons.</p>
     </header>
     <section class="notes"><h2>Sets</h2><ul class="set-directory">{items}</ul>
