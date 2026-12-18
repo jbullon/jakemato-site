@@ -44,8 +44,8 @@
 .suite-audit .table-scroll{max-height:300px}.suite-audit table{font-size:.8rem}
 .suite-audit .warning{margin-top:0}
 .schema-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:17px;align-items:start}
-.schema-table th:first-child{width:28%}.schema-table th:nth-child(2){width:29%}.schema-table th:nth-child(3){width:34%}
-.schema-table td{vertical-align:middle}.schema-table .remove-field{padding:7px 10px;font-size:.79rem}
+.schema-table th:first-child{width:27%}.schema-table th:nth-child(2){width:28%}.schema-table th:nth-child(3){width:32%}.schema-table th:last-child,.schema-table td:last-child{min-width:94px;white-space:nowrap}
+.schema-table td{vertical-align:middle}.schema-table .remove-field{padding:7px 10px;font-size:.79rem;white-space:nowrap}
 .schema-table input,.schema-table select{font-size:.86rem!important}
 #schema-table tbody input::placeholder{font-size:.8rem}
 .generator-setting .suite-form-grid{grid-template-columns:1fr 1fr}
