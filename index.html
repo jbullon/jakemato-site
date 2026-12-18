@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jakemato — Free online tools for collectors and curious people</title>
-  <meta name="description" content="Find valuable Magic booster cards, create free static QR codes, and discover recent movie releases with Jakemato's free online tools.">
+  <meta name="description" content="Find valuable Magic booster cards, clean spreadsheets, generate static QR codes, and discover recent movies with Jakemato's free online tools.">
   <link rel="canonical" href="https://jakemato.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Jakemato">
@@ -32,7 +32,7 @@
     .feature p{font-size:.98rem;margin:0;color:#d9e5d7}.feature-link{display:flex;align-items:center;justify-content:space-between;font-weight:700;color:var(--accent);gap:12px}
     .arrow{font-size:1.3rem;line-height:1;flex:none}
     section.block{margin:50px 0}.section-title{font-size:1.65rem;letter-spacing:-.04em;margin:0 0 18px}
-    .tools{display:grid;grid-template-columns:1fr 1fr;gap:18px}.tool{min-width:0;display:flex;flex-direction:column;gap:16px;justify-content:space-between;min-height:204px;padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--paper);text-decoration:none;transition:border-color .15s,transform .15s}
+    .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tool{min-width:0;display:flex;flex-direction:column;gap:16px;justify-content:space-between;min-height:204px;padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--paper);text-decoration:none;transition:border-color .15s,transform .15s}
     .tool:hover,.project:hover{border-color:var(--green);transform:translateY(-2px)}
     .tool-kicker{font-size:.85rem;font-weight:700;color:var(--green)}.tool h3{font-size:1.65rem;letter-spacing:-.045em;line-height:1.12;margin:7px 0 8px}.tool p{margin:0;color:var(--muted);max-width:490px}
     .tool-link{font-weight:700;color:var(--green);display:flex;align-items:center;justify-content:space-between}
@@ -40,6 +40,7 @@
     .project strong{font-size:1rem;letter-spacing:-.02em}.project span{font-size:.9rem;color:var(--muted)}
     footer{border-top:1px solid var(--line);margin-top:58px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0 34px;color:var(--muted);font-size:.87rem}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     .skip{position:absolute;left:12px;top:-100px;padding:12px;background:white;color:#17251e;z-index:10}.skip:focus{top:12px}
+    @media(min-width:761px) and (max-width:1000px){.tools{grid-template-columns:1fr 1fr}}
     @media(max-width:760px){.wrap{width:calc(100% - 32px)}.top{padding:19px 0}.hero{grid-template-columns:1fr;padding:29px 24px;border-radius:20px;gap:26px}.feature{min-height:0;padding:22px}.tools{grid-template-columns:1fr;gap:12px}.tool{min-height:175px;padding:22px}.projects{grid-template-columns:1fr}.section-title{font-size:1.5rem}section.block{margin:36px 0}nav{gap:16px}nav a{font-size:.86rem}}
     @media(max-width:350px){nav{gap:10px}.brand{font-size:1.3rem} .brand-mark{display:none}.wrap{width:calc(100% - 24px)}}
     @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -82,6 +83,10 @@
       <section class="block" id="tools" aria-labelledby="tools-title">
         <h2 class="section-title" id="tools-title">More free tools</h2>
         <div class="tools">
+          <a class="tool" href="/tools/spreadsheet-rescue/" data-track="spreadsheet_rescue_opened">
+            <div><div class="tool-kicker">Productivity</div><h3>Spreadsheet Rescue</h3><p>Clean Excel and CSV data, remove duplicate rows, and preview every fix. Your files stay on your device.</p></div>
+            <div class="tool-link">Clean a spreadsheet <span class="arrow" aria-hidden="true">↗</span></div>
+          </a>
           <a class="tool" href="/tools/qr/">
             <div><div class="tool-kicker">Everyday utility</div><h3>Static QR Code Generator</h3><p>Create a permanent static QR code for a website and download it as a PNG. No account or redirect required.</p></div>
             <div class="tool-link">Generate a QR code <span class="arrow" aria-hidden="true">↗</span></div>
