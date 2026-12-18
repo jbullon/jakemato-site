@@ -27,5 +27,6 @@ assert.equal(x.escaped,3);
 assert.deepEqual(R.parseDelimited(x.text).rows,[["ID","'=HYPERLINK(1)","'\tfoo","-15.5","+5e3","a,b",'"hello"',"'  @SUM(1)"]]);
 assert.equal(R.clean([["A"],["A"]],{header:false,duplicates:true}).output.length,1);
 assert.deepEqual(R.clean(p.rows,{}).output,p.rows);
+assert.equal(R.clean([["A"],[""],[""]],{duplicates:true}).output.length,3);
 assert.throws(()=>R.validate([Array(201).fill("a")]),/limit/);
 console.log("Spreadsheet Rescue unit checks passed");
