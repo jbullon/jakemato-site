@@ -245,6 +245,15 @@ class ProductAccuracyTests(unittest.TestCase):
         self.assertEqual(product["name"],"Booster")
         self.assertEqual(product["_entries"],{("old","nonfoil")})
 
+    def test_unique_display_names_for_historical_variants(self):
+        record = {"code":"LTR","name":"The Lord of the Rings: Tales of Middle-earth"}
+        def label(config, kind, name):
+            return hits.booster_display_name(record,config,kind,[{"kind":"pack","name":record["name"]+" "+name}])
+        self.assertEqual(label("collector","COLLECTOR","Collector Booster Pack"),"Collector Booster")
+        self.assertEqual(label("collector-special","COLLECTOR","Special Edition Collector Booster Pack"),"Special Edition Collector Booster")
+        self.assertEqual(label("box-topper","DEFAULT","Box Topper Pack"),"Box Topper Pack")
+        self.assertEqual(label("jumpstart-v2","JUMPSTART","Jumpstart Vol 2 Booster Pack"),"Jumpstart Vol 2 Booster")
+
     def test_nested_drop_deck_and_source_listed_bonus(self):
         card = dict(sample_card("main","abc-main",["foil","nonfoil"]), name="Main",number="1",setCode="SLD")
         bonus = dict(sample_card("bonus","abc-bonus",["foil"]),name="Bonus",number="2",setCode="SLD")
@@ -269,11 +278,16 @@ class ProductAccuracyTests(unittest.TestCase):
                    "name":"Secret Lair Drop Valentine's Day 2021",
                    "identifiers":{"tcgplayerProductId":"232600"},
                    "contents":{"card":[{"uuid":"forest","set":"SLD","foil":True}]}}]}
+        record["sealedProduct"].append({"uuid":"replacement","name":"Secret Lair Drop Valentine's Day 2021 Replacement Heliod Pack",
+                                         "contents":{}})
         published = hits.make_catalog(hits.collect_secret_lair({"SLD":record}),{})
         valentine = next(p for p in published if p["id"]=="sld:valentine")
         self.assertEqual({h["number"] for h in valentine["hits"]},{"215","216","217","218","219","572"})
         self.assertEqual(valentine["sealedOffers"][0]["retailers"]["tcgplayer"]["url"],"https://www.tcgplayer.com/product/232600")
         self.assertIn("separately",valentine["contentsNote"])
+        replacement = next(p for p in published if p["id"]=="sld:replacement")
+        self.assertEqual([h["number"] for h in replacement["hits"]],["214"])
+        self.assertEqual(replacement["hits"][0]["name"],"Heliod, Sun-Crowned")
         dune = [p for p in published if "Dune:" in p["name"]]
         self.assertEqual(len(dune),5)
         spice = next(p for p in dune if "Spice" in p["name"])

@@ -223,6 +223,23 @@ def sealed_products_for_config(record, config_id, kind):
     return offers
 
 
+def booster_display_name(record, config_id, kind, offers):
+    """Expose exact product variants (e.g. Japanese, box topper, special edition)."""
+    packs = [o["name"] for o in offers if o["kind"] == "pack"]
+    if len(packs) == 1:
+        name = packs[0]
+        prefix = record["name"] + " "
+        if name.casefold().startswith(prefix.casefold()):
+            name = name[len(prefix):]
+        if name.endswith(" Booster Pack") or name == "Booster Pack":
+            name = name[:-5]
+        return name
+    name = PACK_TYPES[kind]
+    if config_id.lower() not in {"default", kind.lower()}:
+        name += " (" + config_id.replace("-", " ").replace("_", " ").title() + ")"
+    return name
+
+
 def finish_for_sheet(card, sheet_name, is_foil):
     """Never attach a price for a finish the particular printing cannot have."""
     finishes = set(card.get("finishes") or [])
@@ -285,13 +302,14 @@ def collect_boosters(record, cache):
                     entries.add((uuid, finish))
                 else:
                     missing += 1
+        offers = sealed_products_for_config(record, config_id, kind)
         products.append({
             "id": "booster:" + record["code"].upper() + ":" + str(config_id),
             "set": record["code"].upper(),
             "setName": record["name"],
-            "name": PACK_TYPES[kind],
+            "name": booster_display_name(record, config_id, kind, offers),
             "type": kind.lower(),
-            "sealedOffers": sealed_products_for_config(record, config_id, kind),
+            "sealedOffers": offers,
             "_entries": entries,
             "_cards": {uuid: card_by_uuid[uuid] for uuid, _ in entries},
             "_unresolved": missing,
@@ -303,6 +321,12 @@ def collect_boosters(record, cache):
                 and "foil" in (card.get("finishes") or [])
             } if record["code"].upper() == "TRK" and kind == "COLLECTOR" else {},
         })
+    names = {}
+    for p in products:
+        names[p["name"]] = names.get(p["name"], 0) + 1
+    for p in products:
+        if names[p["name"]] > 1:
+            p["name"] += " (" + p["id"].rsplit(":", 1)[-1].replace("-", " ").title() + ")"
     return products
 
 
@@ -311,6 +335,10 @@ def collect_boosters(record, cache):
 DUNE_SOURCE = "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
 VALENTINE_SOURCE = "https://secretlair.wizards.com/us/en/product/629374/valentine-s-day-2021"
 DOCUMENTED_DROPS = {
+    "valentines-day-2021-replacement-heliod-pack": (
+        "Secret Lair Drop Valentine's Day 2021 Replacement Heliod Pack", ("nonfoil", "foil"),
+        214, ["Heliod, Sun-Crowned"], VALENTINE_SOURCE,
+        "This is the separately shipped replacement Heliod pack, not the original Valentine's Day drop."),
     "valentines-day-2021": ("Secret Lair Drop Valentine's Day 2021", ("nonfoil", "foil"),
         215, ["Goblin Rabblemaster", "Monastery Swiftspear", "Boros Charm",
               "Gisela, Blade of Goldnight", "Goblin"], VALENTINE_SOURCE,
@@ -335,6 +363,9 @@ def documented_key(name):
     canonical = slug(name.replace("'", "").replace("’", ""))
     for key, (_, finishes, _, _, _, _) in DOCUMENTED_DROPS.items():
         if key not in canonical:
+            continue
+        remainder = canonical.split(key, 1)[-1]
+        if remainder not in {"", "-foil", "-foil-edition", "-nonfoil", "-non-foil", "-nonfoil-edition", "-non-foil-edition", "-halo-foil", "-halo-foil-edition"}:
             continue
         # A bundle or another separately named product is not the same SKU.
         if any(word in canonical.split("-") for word in ("bundle", "superdrop", "display")):
