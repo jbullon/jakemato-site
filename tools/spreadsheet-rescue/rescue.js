@@ -12,6 +12,7 @@
     $("case").value="";$("date").value="";$("header-row").checked=true;$("delimiter").value="auto";
   }
   function clear(){
+    ReportUI.clear();
     generation++;source=null;rows=null;result=null;mode="cleaned";page=0;
     $("file").value="";$("file-settings").hidden=true;$("workspace").hidden=true;
     $("sheet").replaceChildren();$("column").replaceChildren();$("filename").textContent="";
@@ -21,6 +22,7 @@
     $("browse").focus();
   }
   function start(name){
+    ReportUI.clear();
     generation++;source=null;rows=null;result=null;mode="cleaned";page=0;
     $("file-settings").hidden=true;$("workspace").hidden=true;
     $("preview-table").tHead.replaceChildren();$("preview-table").tBodies[0].replaceChildren();
@@ -88,6 +90,7 @@
     }catch(e){if(ticket===generation){rows=null;result=null;$("workspace").hidden=true;message(e.message||"Unable to read this file.",true);}}
   }
   async function refreshSource(){
+    ReportUI.clear();
     if(!source)return;
     const ticket=++generation;
     rows=null;result=null;$("workspace").hidden=true;message("Reading selected data…");
@@ -113,9 +116,12 @@
     $("change-stats").textContent=fmt(result.cellsChanged+result.headersChanged)+" cells or headers changed · "+fmt(result.emptyRemoved+result.duplicateRemoved)+" rows removed"+(result.dateSkipped?" · "+fmt(result.dateSkipped)+" dates left unchanged":"");
     const escaped=result.output.reduce((sum,r)=>sum+r.filter(Rescue.needsEscape).length,0);
     $("export-warning").hidden=escaped===0;
-    $("export-warning").textContent=escaped?fmt(escaped)+" potentially formula-like values will receive a leading apostrophe in the download to prevent spreadsheet formula execution. The preview shows the original text.":"";
-    $("export-info").textContent=fmt(result.records.length)+" data rows · "+fmt(rows[0].length)+" columns · UTF-8 CSV";
-    $("download").disabled=result.output.length===0;
+    $("export-warning").textContent=escaped?fmt(escaped)+" potentially formula-like values will receive a leading apostrophe in the CSV download to prevent spreadsheet formula execution. The preview shows the original text.":"";
+    $("export-info").textContent=fmt(result.records.length)+" data rows · "+fmt(rows[0].length)+" columns · Excel or UTF-8 CSV";
+    $("download").disabled=$("download-xlsx").disabled=result.output.length===0;
+    const header=$("header-row").checked;
+    const reportHeaders=header?result.headers:rows[0].map((_,i)=>"Column "+WorkbookExport.columnName(i));
+    ReportUI.setData({headers:reportHeaders,rows:result.records.map(r=>r.after),header,filename:source.name.replace(/\.[^.]+$/,"")+"-cleaned"});
     $("export-status").textContent="";
     render();
   }
@@ -179,6 +185,11 @@
   $("reset").addEventListener("click",()=>{for(const k of fixed)$(k).checked=false;$("case").value="";$("date").value="";calculate();});
   for(const t of ["original","cleaned","changes"])$("tab-"+t).addEventListener("click",()=>{mode=t;page=0;render();});
   $("prev").addEventListener("click",()=>{page--;render();});$("next").addEventListener("click",()=>{page++;render();});
+  $("download-xlsx").addEventListener("click",()=>{
+    if(!result||!result.output.length)return;
+    try{WorkbookExport.download(result.output,source.name.replace(/\.[^.]+$/,"")+"-cleaned.xlsx",{header:$("header-row").checked});$("export-status").textContent="Your Excel download was started. A new workbook was created; original formatting and formulas are not retained.";}
+    catch(e){$("export-status").textContent=e.message;}
+  });
   $("download").addEventListener("click",()=>{
     if(!result||!result.output.length)return;
     const csv=Rescue.exportCSV(result.output),url=URL.createObjectURL(new Blob([csv.text],{type:"text/csv;charset=utf-8"}));
