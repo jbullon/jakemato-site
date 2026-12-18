@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Dummy Data Generator — Free Synthetic CSV Test Data | Jakemato</title>
+  <meta name="description" content="Generate fictional, reproducible spreadsheet data. Choose business reporting templates or custom columns, add intentional data quality problems, preview, and download free CSV test data.">
+  <link rel="canonical" href="https://jakemato.com/tools/dummy-data/"><meta property="og:title" content="Dummy Data Generator — Create realistic test spreadsheets"><meta property="og:description" content="Custom synthetic datasets, repeatable seeds, business templates and optional messy data. Entirely on your device."><meta property="og:url" content="https://jakemato.com/tools/dummy-data/">
+  <script src="/assets/theme.js?v=1"></script><link rel="stylesheet" href="/assets/theme.css?v=2"><link rel="stylesheet" href="/tools/spreadsheet-rescue/rescue.css?v=1"><link rel="stylesheet" href="/assets/data-suite.css?v=1">
+  <script defer src="/tools/spreadsheet-rescue/cleaner.js?v=1"></script><script defer src="generator-core.js?v=1"></script><script defer src="generator.js?v=1"></script>
+</head>
+<body class="jm-themed jm-tool rescue">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main" class="shell">
+    <div class="jm-theme-bar"><a class="back-link" href="/">← Jakemato tools</a><button type="button" class="jm-theme-toggle" data-jm-theme-toggle hidden>Dark mode</button></div>
+    <nav class="suite-nav" aria-label="Data and reporting tools"><a href="/tools/spreadsheet-rescue/">Spreadsheet Rescue</a><a href="/tools/spreadsheet-rescue/fusion/">Spreadsheet Fusion</a><a href="./" aria-current="page">Dummy Data Generator</a></nav>
+    <header class="suite-hero"><div><span class="eyebrow">Data &amp; reporting</span><h1>Dummy Data Generator</h1><p class="intro">Create repeatable, fictional test data for spreadsheets, dashboards and application prototypes. Build your own schema or start with a business template.</p></div></header>
+    <div class="schema-layout">
+      <section class="panel" aria-labelledby="schema-heading">
+        <div class="section-head"><h2 id="schema-heading">Dataset schema</h2><span class="privacy-chip">● On-device generation</span></div>
+        <div class="suite-inline"><label for="template" class="muted">Template</label><select id="template"><option value="cases">Customer support cases</option><option value="sales">Sales transactions</option><option value="inventory">Inventory records</option><option value="employees">Employee records</option><option value="custom">Custom dataset</option></select><button id="apply-template" type="button">Load template</button></div>
+        <p class="suite-help">Edit column names and types. Numeric options use <strong>min:max</strong>, categories use <strong>A|B|C</strong>, and identifiers use a prefix. Empty numeric options use a default range.</p>
+        <div class="suite-table-scroll"><table id="schema-table" class="schema-table"><thead><tr><th scope="col">Column name</th><th scope="col">Data type</th><th scope="col">Options</th><th scope="col">Remove</th></tr></thead><tbody></tbody></table></div>
+        <div class="generator-actions"><button type="button" id="add-field">+ Add column</button><span class="muted" id="field-count"></span></div>
+        <p class="suite-help">Case-specific timestamps share a common generated timeline. Time to action is elapsed hours, not business hours. Some case closing times are naturally blank.</p>
+      </section>
+      <section class="panel generator-setting" aria-labelledby="generator-heading">
+        <div class="section-head"><h2 id="generator-heading">Generate</h2></div>
+        <div class="suite-form-grid">
+          <label class="span-two">Number of data rows<input type="number" id="row-count" min="1" max="10000" value="1000" step="1"></label>
+          <label class="span-two">Random seed<input id="seed" maxlength="100" type="text" value="jakemato-2026"></label>
+          <label>Start date<input type="date" id="start" value="2026-10-01"></label>
+          <label>Date range (days)<input type="number" id="days" min="1" max="3650" value="31" step="1"></label>
+        </div>
+        <button type="button" id="new-seed" class="text-button">Generate a new seed</button>
+        <hr class="suite-divider"><h3>Intentional data quality issues</h3>
+        <label class="suite-checkbox"><input type="checkbox" id="duplicates"> Duplicate records (5% of rows)</label>
+        <label class="suite-checkbox"><input type="checkbox" id="missing"> Missing values (about 4% of non-ID populated cells)</label>
+        <label class="suite-checkbox"><input type="checkbox" id="capitalization"> Inconsistent capitalization</label>
+        <label class="suite-checkbox"><input type="checkbox" id="whitespace"> Extra whitespace</label>
+        <label class="suite-checkbox"><input type="checkbox" id="dates"> Mixed date formatting</label>
+        <p class="suite-help">Optional issues introduce deliberately imperfect data. Use the same seed and settings to reproduce a dataset.</p>
+        <div class="generator-actions"><button class="primary" type="button" id="generate">Generate dataset</button></div>
+        <p id="message" class="suite-message" role="status"></p>
+      </section>
+    </div>
+    <section id="result" class="panel" hidden aria-labelledby="result-heading">
+      <div class="section-head"><h2 id="result-heading">Generated data</h2><span id="result-count" class="muted"></span></div>
+      <p id="issue-summary" class="stats"></p><div class="table-scroll" tabindex="0" role="region" aria-label="Generated dataset preview"><table id="table"><thead></thead><tbody></tbody></table></div>
+      <div class="pagination"><button id="prev" type="button">← Previous</button><span id="page-info" aria-live="polite"></span><button id="next" type="button">Next →</button></div>
+      <p id="export-warning" class="warning" hidden></p>
+      <div class="export-box"><div><strong>Download your dataset</strong><p class="muted">CSV includes all generated rows and column headers.</p></div><button type="button" class="primary" id="download">Download CSV ↓</button></div>
+      <p class="muted" id="export-status" role="status"></p>
+    </section>
+    <section class="details"><div><h2>Test business reporting workflows</h2><p>Create representative cases, orders, inventory, and employee datasets without customer or employee information. Names and companies are fictional combinations; accidental real-name matches are possible.</p></div><div><h2>Make tests reproducible</h2><p>The same seed, schema and options generates the same data. Inject duplicates, missing cells and messy formatting to practice cleanup in <a href="/tools/spreadsheet-rescue/">Spreadsheet Rescue</a> or combine reports using <a href="/tools/spreadsheet-rescue/fusion/">Spreadsheet Fusion</a>.</p></div><div><h2>Local and free</h2><p>Generate up to 10,000 rows and 40 columns. No account, no file upload, no analytics script. Data is generated in browser memory; refresh to clear the current result.</p></div></section>
+    <footer><span>Dummy Data Generator · Built by Jake</span><a href="/privacy/">Privacy</a><a href="/">All tools</a></footer>
+  </main>
+</body></html>
