@@ -1,26 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt44879019",
-      "type": "movie",
-      "name": "Cameron Winter at Carnegie Hall",
-      "poster": "https://image.tmdb.org/t/p/w185/2M76qcM9nL31pnQemARtd3P9tCH.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 19, 2026 • Limited theatrical • NR • IMDb 7.9",
-      "imdbRating": "7.9",
-      "trailers": [
-        {
-          "source": "E8olY56RpkU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt34888646",
       "type": "movie",
       "name": "I Can Only Imagine 2",
@@ -273,10 +253,8 @@
       "poster": "https://image.tmdb.org/t/p/w185/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "posterShape": "poster",
       "genres": [
-        "History",
         "Drama",
-        "Comedy",
-        "Thriller"
+        "Comedy"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 25, 2026 • Limited theatrical • PG-13 • IMDb 7.2",
@@ -305,6 +283,26 @@
       "trailers": [
         {
           "source": "T1SAZTIZnrQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37304295",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w185/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 25, 2026 • Digital • NR • IMDb 7.3",
+      "imdbRating": "7.3",
+      "trailers": [
+        {
+          "source": "52zHLYf25M0",
           "type": "Trailer"
         }
       ]
@@ -526,27 +524,6 @@
       ]
     },
     {
-      "id": "tt34718200",
-      "type": "movie",
-      "name": "The Debut",
-      "poster": "https://image.tmdb.org/t/p/w185/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Music",
-        "Comedy",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Theatrical • R • IMDb 7.8",
-      "imdbRating": "7.8",
-      "trailers": [
-        {
-          "source": "lF9n06SMDPU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt35514120",
       "type": "movie",
       "name": "Werwulf",
@@ -744,6 +721,26 @@
       ]
     },
     {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "poster": "https://image.tmdb.org/t/p/w185/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • NR • IMDb 6.3",
+      "imdbRating": "6.3",
+      "trailers": [
+        {
+          "source": "9CKu3WoMYCg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt22084616",
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
@@ -774,8 +771,8 @@
         "Documentary"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 29, 2026 • Digital / TV • NR • IMDb 5.7",
-      "imdbRating": "5.7",
+      "description": "US release: December 29, 2026 • Digital / TV • NR • IMDb 5.8",
+      "imdbRating": "5.8",
       "trailers": [
         {
           "source": "PUMCdBd-qLQ",
@@ -843,24 +840,6 @@
       ]
     },
     {
-      "id": "tt34379182",
-      "type": "movie",
-      "name": "Everything Is Not OK",
-      "poster": "https://image.tmdb.org/t/p/w185/RQir12OiuIg4bwAWNDOaEKClT2.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 1, 2027 • Digital • NR",
-      "trailers": [
-        {
-          "source": "sc6ufCIP9Gk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt1312221",
       "type": "movie",
       "name": "Frankenstein",
@@ -896,24 +875,6 @@
       "trailers": [
         {
           "source": "0z9o6EP6wvw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt44350394",
-      "type": "movie",
-      "name": "The Algorithm of Us",
-      "poster": "https://image.tmdb.org/t/p/w185/bWj8pcrzBWa5X3oEL1hbGVTYQ4n.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Science Fiction"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 1, 2027 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "42pweVaFmfA",
           "type": "Trailer"
         }
       ]
@@ -1022,8 +983,8 @@
         "Horror"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 5, 2027 • Digital • NR • IMDb 7.9",
-      "imdbRating": "7.9",
+      "description": "US release: January 5, 2027 • Digital • NR • IMDb 8.0",
+      "imdbRating": "8.0",
       "trailers": [
         {
           "source": "_YejHSGQQ8M",
@@ -1046,64 +1007,6 @@
       "trailers": [
         {
           "source": "nnSQS43Eil8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39385921",
-      "type": "movie",
-      "name": "Faceless",
-      "poster": "https://image.tmdb.org/t/p/w185/rIpoPqKAmZfJjRW1qKoE462UcAe.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 6, 2027 • Digital • R",
-      "trailers": [
-        {
-          "source": "EC2ybL2YwFE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37498811",
-      "type": "movie",
-      "name": "You Deserve Each Other",
-      "poster": "https://image.tmdb.org/t/p/w185/vqbrdjGSVwXNBfVsCV6kOzFYXly.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 6, 2027 • Digital • PG-13",
-      "trailers": [
-        {
-          "source": "hOhcYXglbh4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43635807",
-      "type": "movie",
-      "name": "Knee High By the Fourth of July",
-      "poster": "https://image.tmdb.org/t/p/w185/j1sC7NI5TXL0DOWeq9BWb94wA89.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Family"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 7, 2027 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "IigWz4eIeO8",
           "type": "Trailer"
         }
       ]
@@ -1245,26 +1148,6 @@
       ]
     },
     {
-      "id": "tt37967547",
-      "type": "movie",
-      "name": "INK",
-      "poster": "https://image.tmdb.org/t/p/w185/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 8, 2027 • Digital • R • IMDb 6.9",
-      "imdbRating": "6.9",
-      "trailers": [
-        {
-          "source": "-IK_cCkRqfU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt32409947",
       "type": "movie",
       "name": "Light Pillar",
@@ -1295,8 +1178,8 @@
         "Documentary"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 8, 2027 • Limited theatrical • PG-13 • IMDb 7.7",
-      "imdbRating": "7.7",
+      "description": "US release: January 8, 2027 • Limited theatrical • PG-13 • IMDb 7.8",
+      "imdbRating": "7.8",
       "trailers": [
         {
           "source": "oWofWD4gdbE",
@@ -1659,28 +1542,6 @@
       ]
     },
     {
-      "id": "tt22183852",
-      "type": "movie",
-      "name": "Tangles",
-      "poster": "https://image.tmdb.org/t/p/w185/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Comedy",
-        "History"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 15, 2027 • Limited theatrical • R • IMDb 8.0",
-      "imdbRating": "8.0",
-      "trailers": [
-        {
-          "source": "mdGrH_f4wJw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt35935357",
       "type": "movie",
       "name": "The Beekeeper 2",
@@ -1831,8 +1692,8 @@
         "Action"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 19, 2027 • Digital • NR • IMDb 6.6",
-      "imdbRating": "6.6",
+      "description": "US release: January 19, 2027 • Digital • NR • IMDb 6.7",
+      "imdbRating": "6.7",
       "trailers": [
         {
           "source": "VJ6OUj5wWrQ",
@@ -1874,25 +1735,6 @@
       "trailers": [
         {
           "source": "ujndmhBXFUE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38220998",
-      "type": "movie",
-      "name": "A Long Winter",
-      "poster": "https://image.tmdb.org/t/p/w185/wj4CICdz6ikL37KzFG3D5MNk4LC.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 22, 2027 • Theatrical • R • IMDb 6.6",
-      "imdbRating": "6.6",
-      "trailers": [
-        {
-          "source": "MpIwPydkWac",
           "type": "Trailer"
         }
       ]
@@ -1972,8 +1814,8 @@
         "Family"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 22, 2027 • Limited theatrical • PG • IMDb 7.9",
-      "imdbRating": "7.9",
+      "description": "US release: January 22, 2027 • Limited theatrical • PG • IMDb 8.0",
+      "imdbRating": "8.0",
       "trailers": [
         {
           "source": "o8C3_DgvKPw",
@@ -2013,8 +1855,8 @@
         "Drama"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 22, 2027 • Premiere • NR • IMDb 7.0",
-      "imdbRating": "7.0",
+      "description": "US release: January 22, 2027 • Premiere • NR • IMDb 6.9",
+      "imdbRating": "6.9",
       "trailers": [
         {
           "source": "9A0f2qU49P4",
@@ -2126,8 +1968,8 @@
         "Drama"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 23, 2027 • Premiere • NR • IMDb 7.6",
-      "imdbRating": "7.6",
+      "description": "US release: January 23, 2027 • Premiere • NR • IMDb 7.7",
+      "imdbRating": "7.7",
       "trailers": [
         {
           "source": "cQYYZwb15ag",
@@ -2146,8 +1988,8 @@
         "Family"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 24, 2027 • Premiere • NR • IMDb 8.6",
-      "imdbRating": "8.6",
+      "description": "US release: January 24, 2027 • Premiere • NR • IMDb 8.5",
+      "imdbRating": "8.5",
       "trailers": [
         {
           "source": "MkTq4gWGTO4",
@@ -2248,8 +2090,8 @@
         "History"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 29, 2027 • Theatrical • NR • IMDb 7.2",
-      "imdbRating": "7.2",
+      "description": "US release: January 29, 2027 • Theatrical • NR • IMDb 7.1",
+      "imdbRating": "7.1",
       "trailers": [
         {
           "source": "ISYAoVc2f_4",
@@ -2376,6 +2218,27 @@
       ]
     },
     {
+      "id": "tt29491420",
+      "type": "movie",
+      "name": "Vindicta",
+      "poster": "https://image.tmdb.org/t/p/w185/pwWOiEk5eoskwytDzTbvSKhb9at.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller",
+        "War",
+        "Drama"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 30, 2027 • Theatrical • NR • IMDb 7.2",
+      "imdbRating": "7.2",
+      "trailers": [
+        {
+          "source": "CHf3OyB2q1I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt48309078",
       "type": "movie",
       "name": "Working Musician: Bach Plays the Berkshires",
@@ -2460,7 +2323,7 @@
       "id": "tt33295857",
       "type": "movie",
       "name": "Karōshi",
-      "poster": "https://image.tmdb.org/t/p/w185/xOwetUoCyca3yYlqZ5rlElgXiTV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
@@ -2526,8 +2389,8 @@
         "Drama"
       ],
       "releaseInfo": "2027",
-      "description": "US release: February 6, 2027 • Premiere • NR • IMDb 6.2",
-      "imdbRating": "6.2",
+      "description": "US release: February 6, 2027 • Premiere • NR • IMDb 6.1",
+      "imdbRating": "6.1",
       "trailers": [
         {
           "source": "gFjcRckTeAk",
@@ -2694,25 +2557,6 @@
       "trailers": [
         {
           "source": "JciwN7x6mB8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32358921",
-      "type": "movie",
-      "name": "Dao",
-      "poster": "https://image.tmdb.org/t/p/w185/ehsdt10j3GBcQWlzUb00egBqHYh.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: February 19, 2027 • Limited theatrical • NR • IMDb 6.2",
-      "imdbRating": "6.2",
-      "trailers": [
-        {
-          "source": "WRPQEHBacfs",
           "type": "Trailer"
         }
       ]
