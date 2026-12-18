@@ -6,6 +6,7 @@
   const dirtyKeys=["duplicates","missing","capitalization","whitespace","dates"];
   function status(text,type=""){$("message").textContent=text;$("message").className="suite-message"+(type?" "+type:"");}
   function dirty(){
+    ReportUI.clear();
     generated=null;page=0;$("result").hidden=true;$("table").tHead.replaceChildren();$("table").tBodies[0].replaceChildren();$("export-status").textContent="";
     status("Settings changed. Generate a dataset to preview.");
   }
@@ -33,6 +34,7 @@
       const flags={};for(const k of dirtyKeys)flags[k]=$(k).checked;
       generated=Dummy.generate({columns:schema,rows:$("row-count").value,seed:$("seed").value,start:$("start").value,days:$("days").value,dirty:flags});page=0;
       $("result").hidden=false;
+      ReportUI.setData({headers:generated.rows[0],rows:generated.rows.slice(1),header:true,filename:"dummy-data"});
       $("result-count").textContent=fmt(generated.rows.length-1)+" data rows · "+fmt(generated.rows[0].length)+" columns";
       const s=generated.stats;
       $("issue-summary").textContent="Injected: "+fmt(s.duplicates)+" duplicate rows · "+fmt(s.missing)+" missing cells · "+fmt(s.whitespace)+" whitespace changes · "+fmt(s.capitalization)+" capitalization edits · "+fmt(s.dates)+" mixed dates";
@@ -57,6 +59,10 @@
   for(const id of ["row-count","seed","start","days",...dirtyKeys])$(id).addEventListener("input",dirty);
   $("new-seed").addEventListener("click",()=>{const bytes=new Uint32Array(2);crypto.getRandomValues(bytes);$("seed").value=Array.from(bytes,x=>x.toString(16).padStart(8,"0")).join("");dirty();});
   $("generate").addEventListener("click",generate);$("prev").addEventListener("click",()=>{page--;render();});$("next").addEventListener("click",()=>{page++;render();});
+  $("download-xlsx").addEventListener("click",()=>{
+    if(!generated)return;
+    try{WorkbookExport.download(generated.rows,"dummy-data.xlsx");$("export-status").textContent="Your Excel download was started.";}catch(e){$("export-status").textContent=e.message;}
+  });
   $("download").addEventListener("click",()=>{
     if(!generated)return;
     const csv=Rescue.exportCSV(generated.rows),url=URL.createObjectURL(new Blob([csv.text],{type:"text/csv;charset=utf-8"})),a=el("a");

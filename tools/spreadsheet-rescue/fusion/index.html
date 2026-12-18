@@ -4,12 +4,14 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Spreadsheet Fusion — Merge Excel and CSV Files | Jakemato</title>
-  <meta name="description" content="Combine spreadsheet tabs or files, map matching columns, append monthly reports, or join tables by a key. Preview duplicate records and conflicts before exporting a CSV. Free, private and local.">
+  <meta name="description" content="Combine spreadsheet tabs or files, map matching columns, append monthly reports, or join tables by a key. Preview duplicate records and conflicts before exporting Excel or CSV. Free, private and local.">
   <link rel="canonical" href="https://jakemato.com/tools/spreadsheet-rescue/fusion/">
   <meta property="og:title" content="Spreadsheet Fusion — Merge Excel and CSV files"><meta property="og:description" content="Combine tables, align columns and join by shared IDs without uploading your files."><meta property="og:url" content="https://jakemato.com/tools/spreadsheet-rescue/fusion/">
   <script src="/assets/theme.js?v=1"></script>
   <link rel="stylesheet" href="/assets/theme.css?v=2"><link rel="stylesheet" href="../rescue.css?v=1"><link rel="stylesheet" href="/assets/data-suite.css?v=1">
-  <script defer src="../cleaner.js?v=1"></script><script defer src="../xlsx.js?v=1"></script><script defer src="/tools/dummy-data/generator-core.js?v=1"></script><script defer src="fusion-core.js?v=1"></script><script defer src="fusion.js?v=1"></script>
+  <script defer src="../cleaner.js?v=1"></script><script defer src="../xlsx.js?v=1"></script><script defer src="/tools/dummy-data/generator-core.js?v=1"></script><script defer src="fusion-core.js?v=1"></script><link rel="stylesheet" href="/assets/report-tools.css?v=1">
+  <script defer src="/assets/workbook-export.js?v=1"></script><script defer src="/assets/report-core.js?v=1"></script><script defer src="/assets/report-ui.js?v=1"></script>
+  <script defer src="fusion.js?v=2"></script>
 </head>
 <body class="jm-themed jm-tool rescue">
   <a class="skip" href="#main">Skip to content</a>
@@ -62,9 +64,10 @@
       <div class="pagination"><button type="button" id="prev">← Previous</button><span id="page-info" aria-live="polite"></span><button type="button" id="next">Next →</button></div>
       <section class="suite-audit" id="conflicts-wrap" hidden><h3>Conflicting values</h3><p id="conflict-info" class="suite-help"></p><div class="table-scroll" tabindex="0" role="region" aria-label="Conflicting values"><table id="conflicts"><thead></thead><tbody></tbody></table></div></section>
       <p id="export-warning" class="warning" hidden></p>
-      <div class="export-box"><div><strong>Download the consolidated CSV</strong><p class="muted">All output rows, not just the current page or filter. Source files stay unchanged.</p></div><button id="download" class="primary" type="button">Download CSV ↓</button></div><p id="export-status" class="muted" role="status"></p>
+      <div class="export-box"><div><strong>Download the consolidated table</strong><p class="muted">All output rows, not just the current page or filter. Source files stay unchanged.</p></div><div class="export-actions"><button type="button" class="primary" id="download-xlsx">Download Excel ↓</button><button type="button" id="download">Download CSV ↓</button></div></div><p id="export-status" class="muted" role="status"></p>
+          <div id="report-tools" hidden></div>
     </section>
-    <section class="details"><div><h2>Append monthly or quarterly reports</h2><p>Rows stack by mapped header instead of column position. Missing fields remain blank. Repeated record IDs are flagged when a key is selected, not removed.</p></div><div><h2>Join tables by case number or another unique key</h2><p>Match records by exact text keys. Conflicting nonblank values are listed for review; repeated IDs within a source block joins to prevent accidental many-to-many expansion.</p></div><div><h2>File and data limits</h2><p>Up to 12 source tables, 30 MB combined input files, 50,000 output rows including the header, 200 output columns, 400 combined source columns and 500,000 data cells. Excel stored values only: formulas, formatting, dates stored as serials and charts are not reconstructed. Outputs are CSV. Refreshing clears all tables.</p></div></section>
+    <section class="details"><div><h2>Append monthly or quarterly reports</h2><p>Rows stack by mapped header instead of column position. Missing fields remain blank. Repeated record IDs are flagged when a key is selected, not removed.</p></div><div><h2>Join tables by case number or another unique key</h2><p>Match records by exact text keys. Conflicting nonblank values are listed for review; repeated IDs within a source block joins to prevent accidental many-to-many expansion.</p></div><div><h2>File and data limits</h2><p>Up to 12 source tables, 30 MB combined input files, 50,000 output rows including the header, 200 output columns, 400 combined source columns and 500,000 data cells. Excel stored values only: formulas, formatting, dates stored as serials and charts are not reconstructed. Exports create a new single-sheet Excel workbook or CSV. Refreshing clears all tables.</p></div></section>
     <footer><span>Spreadsheet Fusion · Built by Jake</span><a href="/privacy/">Privacy</a><a href="/">All tools</a></footer>
   </main>
 </body></html>

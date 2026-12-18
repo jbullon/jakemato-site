@@ -13,6 +13,7 @@
     for(const e of document.querySelectorAll("#source-list button,#source-list input,#workbooks button,#workbooks select"))e.disabled=value;
   }
   function clearResult(){
+    ReportUI.clear();
     result=null;page=0;$("result").hidden=true;$("table").tHead.replaceChildren();$("table").tBodies[0].replaceChildren();
     $("conflicts").tHead.replaceChildren();$("conflicts").tBodies[0].replaceChildren();$("export-status").textContent="";
   }
@@ -198,7 +199,8 @@
       if(result.omitted)warnings.push(fmt(result.omitted)+" unmatched key or blank-key records excluded by the selected join type.");
       if(!join&&!$("key").value)warnings.push("No record identifier selected; repeated IDs were not checked.");
       $("result-warning").hidden=!warnings.length;$("result-warning").textContent=warnings.join(" ");
-      $("download").disabled=result.blocked;
+      $("download").disabled=$("download-xlsx").disabled=result.blocked;
+      if(!result.blocked)ReportUI.setData({headers:result.headers,rows:result.rows,header:true,filename:"spreadsheet-fusion"});
       const escapeCount=[result.headers,...result.rows].reduce((sum,r)=>sum+r.filter(R.needsEscape).length,0);
       $("export-warning").hidden=!escapeCount;$("export-warning").textContent=escapeCount?fmt(escapeCount)+" formula-like text values will receive a leading apostrophe in the CSV to prevent formula execution.":"";
       renderResult();renderConflicts();status("config-message","Combined table is ready for review.","success");
@@ -251,6 +253,10 @@
   });
   $("build").addEventListener("click",build);
   $("filter").addEventListener("change",()=>{page=0;renderResult();});$("prev").addEventListener("click",()=>{page--;renderResult();});$("next").addEventListener("click",()=>{page++;renderResult();});
+  $("download-xlsx").addEventListener("click",()=>{
+    if(!result||result.blocked)return;
+    try{WorkbookExport.download([result.headers,...result.rows],"spreadsheet-fusion.xlsx");$("export-status").textContent="Your Excel download was started.";}catch(e){$("export-status").textContent=e.message;}
+  });
   $("download").addEventListener("click",()=>{
     if(!result||result.blocked)return;
     const csv=R.exportCSV([result.headers,...result.rows]);const url=URL.createObjectURL(new Blob([csv.text],{type:"text/csv;charset=utf-8"}));const a=el("a");
