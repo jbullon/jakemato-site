@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Spreadsheet Fusion — Merge Excel and CSV Files | Jakemato</title>
+  <meta name="description" content="Combine spreadsheet tabs or files, map matching columns, append monthly reports, or join tables by a key. Preview duplicate records and conflicts before exporting a CSV. Free, private and local.">
+  <link rel="canonical" href="https://jakemato.com/tools/spreadsheet-rescue/fusion/">
+  <meta property="og:title" content="Spreadsheet Fusion — Merge Excel and CSV files"><meta property="og:description" content="Combine tables, align columns and join by shared IDs without uploading your files."><meta property="og:url" content="https://jakemato.com/tools/spreadsheet-rescue/fusion/">
+  <script src="/assets/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=2"><link rel="stylesheet" href="../rescue.css?v=1"><link rel="stylesheet" href="/assets/data-suite.css?v=1">
+  <script defer src="../cleaner.js?v=1"></script><script defer src="../xlsx.js?v=1"></script><script defer src="/tools/dummy-data/generator-core.js?v=1"></script><script defer src="fusion-core.js?v=1"></script><script defer src="fusion.js?v=1"></script>
+</head>
+<body class="jm-themed jm-tool rescue">
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main" class="shell">
+    <div class="jm-theme-bar"><a class="back-link" href="/">← Jakemato tools</a><button type="button" class="jm-theme-toggle" data-jm-theme-toggle hidden>Dark mode</button></div>
+    <nav class="suite-nav" aria-label="Data and reporting tools"><a href="/tools/spreadsheet-rescue/">Spreadsheet Rescue</a><a href="./" aria-current="page">Spreadsheet Fusion</a><a href="/tools/dummy-data/">Dummy Data Generator</a></nav>
+    <header class="suite-hero"><div><span class="eyebrow">Spreadsheet Rescue · Data &amp; reporting</span><h1>Spreadsheet Fusion</h1><p class="intro">Combine monthly reports or match records by a shared ID. Review matching columns and conflicts before exporting a clean, consolidated table.</p></div></header>
+    <section class="panel" aria-labelledby="sources-title">
+      <div class="section-head"><h2 id="sources-title">Add your tables</h2><span class="privacy-chip">● On-device processing</span></div>
+      <div class="drop-zone suite-drop" id="drop-zone">
+        <strong>Drop files here or select multiple</strong><p>CSV, TSV or .xlsx · 15 MB per file</p>
+        <button type="button" class="primary" id="browse">Choose files</button><input type="file" id="files" accept=".csv,.tsv,.xlsx" multiple hidden>
+        <div class="suite-buttons"><button type="button" class="text-button" id="sample-append">Try monthly report sample</button><button type="button" class="text-button" id="sample-join">Try case + action plan sample</button></div>
+      </div>
+      <p class="suite-message" role="status" id="message">No uploads, sign-in, or analytics scripts on this page.</p>
+      <div id="source-list" class="suite-source-list"></div><div id="workbooks" class="suite-workbooks"></div>
+      <div class="suite-source-controls" id="source-controls" hidden><button id="clear" type="button">Clear all sources</button><span class="muted">Changing source tables or header settings resets suggested mappings.</span></div>
+      <noscript><p>Enable JavaScript to combine tables locally.</p></noscript>
+    </section>
+    <section class="suite-grid" id="config" hidden aria-label="Fusion configuration">
+      <section class="panel" aria-labelledby="operation-heading">
+        <div class="section-head"><h2 id="operation-heading">Combine method</h2></div>
+        <label class="stacked">Operation<select id="mode"><option value="append">Append rows</option><option value="join">Join by shared ID</option></select></label>
+        <p id="mode-help" class="suite-help"></p>
+        <label class="stacked" id="key-wrap">Record identifier<select id="key"></select></label>
+        <p id="key-help" class="suite-help"></p>
+        <div id="join-options" hidden>
+          <label class="stacked">Join type<select id="join-type"><option value="full">Full — keep all records</option><option value="left">Left — keep first table records</option><option value="inner">Inner — matched in every table</option></select></label>
+          <hr class="suite-divider">
+          <label class="stacked">When matched values conflict<select id="conflict-policy"><option value="block">Review first (block export)</option><option value="first">Keep first nonblank value</option><option value="last">Keep last nonblank value</option></select></label>
+          <p class="suite-help">The key must be unique within each source for joins. Blank keys never match.</p>
+        </div>
+        <label class="suite-checkbox"><input id="trim-keys" type="checkbox"> Ignore leading/trailing spaces in record identifiers</label>
+        <label class="suite-checkbox"><input id="provenance" type="checkbox" checked> Include source table in output</label>
+        <button type="button" class="primary" id="build">Preview combined table</button>
+        <p class="suite-message" id="config-message" role="status"></p>
+      </section>
+      <section class="panel" aria-labelledby="mapping-heading">
+        <div class="section-head"><h2 id="mapping-heading">Review column matching</h2><button type="button" class="text-button" id="reset-mapping">Reset suggestions</button></div>
+        <p class="suite-help">Suggested matches use normalized headers and a small reporting-field alias list. Review every match; unmatched columns remain separate. Exclude columns you don't need.</p>
+        <div id="mappings"></div>
+        <div class="suite-inline"><label for="new-column" class="muted">New output column</label><input id="new-column" type="text" maxlength="100" placeholder="e.g. Region"><button id="add-column" type="button">Add column</button></div>
+      </section>
+    </section>
+    <section class="panel" id="result" hidden aria-labelledby="result-heading">
+      <div class="section-head"><h2 id="result-heading">Combined table</h2><span id="result-count" class="muted"></span></div>
+      <div id="metrics" class="suite-metrics"></div><p id="result-warning" class="warning" hidden></p>
+      <div class="suite-result-header"><span class="muted" id="preview-info"></span><label>Show<select id="filter"><option value="all">All output rows</option><option value="flagged">Flagged rows only</option></select></label></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Combined spreadsheet preview"><table id="table"><thead></thead><tbody></tbody></table></div>
+      <div class="pagination"><button type="button" id="prev">← Previous</button><span id="page-info" aria-live="polite"></span><button type="button" id="next">Next →</button></div>
+      <section class="suite-audit" id="conflicts-wrap" hidden><h3>Conflicting values</h3><p id="conflict-info" class="suite-help"></p><div class="table-scroll" tabindex="0" role="region" aria-label="Conflicting values"><table id="conflicts"><thead></thead><tbody></tbody></table></div></section>
+      <p id="export-warning" class="warning" hidden></p>
+      <div class="export-box"><div><strong>Download the consolidated CSV</strong><p class="muted">All output rows, not just the current page or filter. Source files stay unchanged.</p></div><button id="download" class="primary" type="button">Download CSV ↓</button></div><p id="export-status" class="muted" role="status"></p>
+    </section>
+    <section class="details"><div><h2>Append monthly or quarterly reports</h2><p>Rows stack by mapped header instead of column position. Missing fields remain blank. Repeated record IDs are flagged when a key is selected, not removed.</p></div><div><h2>Join tables by case number or another unique key</h2><p>Match records by exact text keys. Conflicting nonblank values are listed for review; repeated IDs within a source block joins to prevent accidental many-to-many expansion.</p></div><div><h2>File and data limits</h2><p>Up to 12 source tables, 30 MB combined input files, 50,000 output rows including the header, 200 output columns, 400 combined source columns and 500,000 data cells. Excel stored values only: formulas, formatting, dates stored as serials and charts are not reconstructed. Outputs are CSV. Refreshing clears all tables.</p></div></section>
+    <footer><span>Spreadsheet Fusion · Built by Jake</span><a href="/privacy/">Privacy</a><a href="/">All tools</a></footer>
+  </main>
+</body></html>
