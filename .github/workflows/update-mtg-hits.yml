@@ -11,6 +11,9 @@ on:
       - "tools/mtg-hits/index.html"
       - "tools/mtg-hits/pack-hits.js"
       - "tests/test_pack_hits.js"
+      - "assets/theme.css"
+      - "assets/theme.js"
+      - "tests/test_theme.js"
       - "sitemap.xml"
       - ".github/workflows/update-mtg-hits.yml"
   schedule:
@@ -26,6 +29,9 @@ on:
       - "tools/mtg-hits/index.html"
       - "tools/mtg-hits/pack-hits.js"
       - "tests/test_pack_hits.js"
+      - "assets/theme.css"
+      - "assets/theme.js"
+      - "tests/test_theme.js"
       - "sitemap.xml"
       - ".github/workflows/update-mtg-hits.yml"
 
@@ -49,6 +55,8 @@ jobs:
           python -m unittest discover -s tests -p "test_mtg*.py" -v
           node --check tools/mtg-hits/pack-hits.js
           node tests/test_pack_hits.js
+          node --check assets/theme.js
+          node tests/test_theme.js
 
   refresh:
     if: github.event_name != 'pull_request'
