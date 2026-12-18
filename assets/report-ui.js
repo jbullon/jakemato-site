@@ -35,7 +35,8 @@
       const old=columns;const previous=filterCol.value;
       const entries=[...sourceEntries,...rules.map((r,i)=>[String(source.headers.length+i),r.name.value.trim()||"Calculated column "+(i+1)])];
       filterCol.replaceChildren(...select([["","No filter"],...entries]).children);
-      if(!reset&&entries.some(([v])=>v===previous))filterCol.value=previous;
+      filterCol.value=!reset&&entries.some(([v])=>v===previous)?previous:"";
+      if(filterCol.value==="")filterCol.selectedIndex=0;
       columnBox.replaceChildren();columns=entries.map(([value,name],index)=>{
         const selected=check(name,reset?true:old[index]?.selected.i.checked??true),numeric=check("Number",reset?false:old[index]?.numeric.i.checked??false);
         numeric.i.setAttribute("aria-label","Export "+name+" as number");
