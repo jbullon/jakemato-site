@@ -228,6 +228,25 @@
       ]
     },
     {
+      "id": "tt28228084",
+      "type": "movie",
+      "name": "King",
+      "poster": "https://image.tmdb.org/t/p/w185/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 24, 2026 • Theatrical • NR",
+      "trailers": [
+        {
+          "source": "6AEju7_sZxg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt37171180",
       "type": "movie",
       "name": "Artificial",
@@ -289,23 +308,40 @@
       ]
     },
     {
-      "id": "tt35233952",
+      "id": "tt53143431",
       "type": "movie",
-      "name": "GROTESQQQUE",
-      "poster": "https://image.tmdb.org/t/p/w185/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+      "name": "FAUST",
+      "poster": "https://image.tmdb.org/t/p/w185/xzDcHKEhdFdWjNR0rEegjoj2lIj.jpg",
       "posterShape": "poster",
       "genres": [
-        "Animation",
-        "Science Fiction",
-        "Action",
+        "Horror",
+        "Fantasy",
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Digital • R • IMDb 7.2",
-      "imdbRating": "7.2",
+      "description": "US release: December 25, 2026 • Premiere • PG-13",
       "trailers": [
         {
-          "source": "8jOO9ONJr3M",
+          "source": "wbLJBYM6F8A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt50771378",
+      "type": "movie",
+      "name": "Felix Black Xmas",
+      "poster": "https://image.tmdb.org/t/p/w185/pLoQLlDHYiRIkVF8X1kfVvQDFJE.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Animation"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 25, 2026 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "kUISYppDkKY",
           "type": "Trailer"
         }
       ]
@@ -364,25 +400,6 @@
       "trailers": [
         {
           "source": "8jkjlW_vyn0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38958590",
-      "type": "movie",
-      "name": "Mission: Cross 2",
-      "poster": "https://image.tmdb.org/t/p/w185/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Digital • NR",
-      "trailers": [
-        {
-          "source": "aDrr_NnPoAY",
           "type": "Trailer"
         }
       ]
@@ -461,6 +478,27 @@
       "trailers": [
         {
           "source": "t-yPlxz2i3Y",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34718200",
+      "type": "movie",
+      "name": "The Debut",
+      "poster": "https://image.tmdb.org/t/p/w185/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 25, 2026 • Theatrical • R • IMDb 7.8",
+      "imdbRating": "7.8",
+      "trailers": [
+        {
+          "source": "lF9n06SMDPU",
           "type": "Trailer"
         }
       ]
@@ -601,27 +639,6 @@
       ]
     },
     {
-      "id": "tt17490712",
-      "type": "movie",
-      "name": "Mortal Kombat II",
-      "poster": "https://image.tmdb.org/t/p/w185/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 28, 2026 • Digital • R • IMDb 6.2",
-      "imdbRating": "6.2",
-      "trailers": [
-        {
-          "source": "qGyIEis2T2o",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt32221490",
       "type": "movie",
       "name": "Blockhead",
@@ -684,6 +701,27 @@
       ]
     },
     {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • PG-13 • IMDb 7.8",
+      "imdbRating": "7.8",
+      "trailers": [
+        {
+          "source": "P3uI5sLosKU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt43704183",
       "type": "movie",
       "name": "They're Here",
@@ -738,6 +776,25 @@
       "trailers": [
         {
           "source": "E8olY56RpkU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39094466",
+      "type": "movie",
+      "name": "Look Back",
+      "poster": "https://image.tmdb.org/t/p/w185/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 30, 2026 • Limited theatrical • PG-13 • IMDb 7.6",
+      "imdbRating": "7.6",
+      "trailers": [
+        {
+          "source": "DeIUm7m_4q4",
           "type": "Trailer"
         }
       ]
@@ -820,6 +877,25 @@
       "trailers": [
         {
           "source": "9WZllcEgWrM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34378250",
+      "type": "movie",
+      "name": "Pendulum",
+      "poster": "https://image.tmdb.org/t/p/w185/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Limited theatrical • R",
+      "trailers": [
+        {
+          "source": "0z9o6EP6wvw",
           "type": "Trailer"
         }
       ]
@@ -959,45 +1035,6 @@
       ]
     },
     {
-      "id": "tt43552467",
-      "type": "movie",
-      "name": "Amongst The Trees",
-      "poster": "https://image.tmdb.org/t/p/w185/oU1usk2c6jDsTu5edjBdQVH8dTQ.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Drama"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 4, 2027 • Digital • NR",
-      "trailers": [
-        {
-          "source": "17NGlpP74VM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32629031",
-      "type": "movie",
-      "name": "Death Border",
-      "poster": "https://image.tmdb.org/t/p/w185/4KSfgVJCH7fFLqgYot8j8ghxCQ2.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 5, 2027 • Digital • NR",
-      "trailers": [
-        {
-          "source": "jEt2g_LdiuA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt15768836",
       "type": "movie",
       "name": "The Caged",
@@ -1012,6 +1049,25 @@
       "trailers": [
         {
           "source": "_YejHSGQQ8M",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38503564",
+      "type": "movie",
+      "name": "Cookie Queens",
+      "poster": "https://image.tmdb.org/t/p/w185/3OgOZ7TAV2sbn6J0yDAR4itAY6r.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 6, 2027 • Digital • G • IMDb 5.9",
+      "imdbRating": "5.9",
+      "trailers": [
+        {
+          "source": "nnSQS43Eil8",
           "type": "Trailer"
         }
       ]
@@ -1095,6 +1151,25 @@
       ]
     },
     {
+      "id": "tt39150008",
+      "type": "movie",
+      "name": "Barbara Forever",
+      "poster": "https://image.tmdb.org/t/p/w185/kYjCmL8sg17zoKtm5Pb6Cn4H0nB.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 8, 2027 • Digital • NR • IMDb 7.4",
+      "imdbRating": "7.4",
+      "trailers": [
+        {
+          "source": "8WW89Vm5O6A",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt22379462",
       "type": "movie",
       "name": "Billy Knight",
@@ -1109,6 +1184,25 @@
       "trailers": [
         {
           "source": "u7LPjmId2ZM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33335610",
+      "type": "movie",
+      "name": "Clarissa",
+      "poster": "https://image.tmdb.org/t/p/w185/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 8, 2027 • Premiere • NR • IMDb 6.9",
+      "imdbRating": "6.9",
+      "trailers": [
+        {
+          "source": "sJAqmdXaM8U",
           "type": "Trailer"
         }
       ]
@@ -1173,6 +1267,26 @@
       ]
     },
     {
+      "id": "tt37967547",
+      "type": "movie",
+      "name": "INK",
+      "poster": "https://image.tmdb.org/t/p/w185/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 8, 2027 • Digital • R • IMDb 6.9",
+      "imdbRating": "6.9",
+      "trailers": [
+        {
+          "source": "-IK_cCkRqfU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt32409947",
       "type": "movie",
       "name": "Light Pillar",
@@ -1208,26 +1322,6 @@
       "trailers": [
         {
           "source": "oWofWD4gdbE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt8613988",
-      "type": "movie",
-      "name": "The Liberation",
-      "poster": "https://image.tmdb.org/t/p/w185/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 8, 2027 • Theatrical • NR • IMDb 7.0",
-      "imdbRating": "7.0",
-      "trailers": [
-        {
-          "source": "L3FUDA_I-BQ",
           "type": "Trailer"
         }
       ]
@@ -1270,6 +1364,25 @@
       "trailers": [
         {
           "source": "rSe4mqP1Mj0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt46024727",
+      "type": "movie",
+      "name": "Midday Meal",
+      "poster": "https://image.tmdb.org/t/p/w185/lBbCi71qH8vsozzuozCoxH9K19B.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 11, 2027 • Premiere • NR • IMDb 8.4",
+      "imdbRating": "8.4",
+      "trailers": [
+        {
+          "source": "UozbZfAxC5Y",
           "type": "Trailer"
         }
       ]
@@ -1748,27 +1861,6 @@
       ]
     },
     {
-      "id": "tt38886745",
-      "type": "movie",
-      "name": "Frank and Percy",
-      "poster": "https://image.tmdb.org/t/p/w185/2m6PhtYk27IqH0OOowdzcfmAdIe.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 17, 2027 • Premiere • NR • IMDb 8.0",
-      "imdbRating": "8.0",
-      "trailers": [
-        {
-          "source": "TD53yGurQsw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt37332038",
       "type": "movie",
       "name": "Get On With It",
@@ -1886,27 +1978,6 @@
       ]
     },
     {
-      "id": "tt21235248",
-      "type": "movie",
-      "name": "Ghostbusters: Frozen Empire",
-      "poster": "https://image.tmdb.org/t/p/w185/e1J2oNzSBdou01sUvriVuoYp0pJ.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Comedy"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 22, 2027 • Digital • PG-13 • IMDb 6.1",
-      "imdbRating": "6.1",
-      "trailers": [
-        {
-          "source": "X7Di42uUaF0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt43702464",
       "type": "movie",
       "name": "Gods Don't Give Gifts",
@@ -1971,27 +2042,6 @@
       ]
     },
     {
-      "id": "tt36639956",
-      "type": "movie",
-      "name": "Iron Boy",
-      "poster": "https://image.tmdb.org/t/p/w185/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Family"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 22, 2027 • Limited theatrical • PG • IMDb 8.0",
-      "imdbRating": "8.0",
-      "trailers": [
-        {
-          "source": "o8C3_DgvKPw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt27706987",
       "type": "movie",
       "name": "Lords of War",
@@ -2028,25 +2078,6 @@
       "trailers": [
         {
           "source": "9A0f2qU49P4",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35952345",
-      "type": "movie",
-      "name": "Relentless",
-      "poster": "https://image.tmdb.org/t/p/w185/ayRUGgLpbUSx8FAniLRyFP7iQEU.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 22, 2027 • Limited theatrical / Digital • NR",
-      "trailers": [
-        {
-          "source": "K-0F4mtGjY8",
           "type": "Trailer"
         }
       ]
@@ -2208,6 +2239,87 @@
       ]
     },
     {
+      "id": "tt46000528",
+      "type": "movie",
+      "name": "Big Shoes To Fill",
+      "poster": "https://image.tmdb.org/t/p/w185/uhvx6qzZf3ltSfJoWzR4lJKycCA.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 28, 2027 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "6lgOAIe0qVg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt27995870",
+      "type": "movie",
+      "name": "Nicolás de Jesús' Now You See Me...",
+      "poster": "https://image.tmdb.org/t/p/w185/z1nELGUselYiNhQy1Ksq2CHudD9.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 28, 2027 • Limited theatrical • R",
+      "trailers": [
+        {
+          "source": "UM1_7Cwszao",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt6157414",
+      "type": "movie",
+      "name": "Nightmare Hospital",
+      "poster": "https://image.tmdb.org/t/p/w185/4Q4toTEZP85BHogCIKYnDofmufC.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Drama"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 28, 2027 • Digital • R",
+      "trailers": [
+        {
+          "source": "OoOM5rZeKNg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35893068",
+      "type": "movie",
+      "name": "Drag",
+      "poster": "https://image.tmdb.org/t/p/w185/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 29, 2027 • Theatrical • R • IMDb 7.8",
+      "imdbRating": "7.8",
+      "trailers": [
+        {
+          "source": "c8nUxziusk4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt27052307",
       "type": "movie",
       "name": "Maserati: The Brothers",
@@ -2223,6 +2335,45 @@
       "trailers": [
         {
           "source": "ISYAoVc2f_4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt37360759",
+      "type": "movie",
+      "name": "Slayground",
+      "poster": "https://image.tmdb.org/t/p/w185/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 29, 2027 • Theatrical • R",
+      "trailers": [
+        {
+          "source": "J1rximt1bEQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt8382400",
+      "type": "movie",
+      "name": "The Night of Broken Glass",
+      "poster": "https://image.tmdb.org/t/p/w185/48rgedy0EC8ysHHltGlwygmuVhL.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "History",
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 29, 2027 • Theatrical • NR",
+      "trailers": [
+        {
+          "source": "RLQXZNscfcY",
           "type": "Trailer"
         }
       ]
@@ -2244,6 +2395,43 @@
       "trailers": [
         {
           "source": "evIumJkQ8c4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35606013",
+      "type": "movie",
+      "name": "The Rescue",
+      "poster": "https://image.tmdb.org/t/p/w185/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Western",
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 29, 2027 • Theatrical • NR",
+      "trailers": [
+        {
+          "source": "nzNYomSd5Ls",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt26341409",
+      "type": "movie",
+      "name": "Visitation",
+      "poster": "https://image.tmdb.org/t/p/w185/g8rTLIm36lKW47zc8WKijA4XcQG.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 29, 2027 • Theatrical • R",
+      "trailers": [
+        {
+          "source": "1X66GJm6ZmQ",
           "type": "Trailer"
         }
       ]
@@ -2291,6 +2479,24 @@
       ]
     },
     {
+      "id": "tt48309078",
+      "type": "movie",
+      "name": "Working Musician: Bach Plays the Berkshires",
+      "poster": "https://image.tmdb.org/t/p/w185/lH7wBI01gYWoOriu4mm1VE6qH1s.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 30, 2027 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "Rj8-F4-K7xs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt25404142",
       "type": "movie",
       "name": "The VelociPastor 2",
@@ -2333,6 +2539,27 @@
       ]
     },
     {
+      "id": "tt34512981",
+      "type": "movie",
+      "name": "Ice Age: Boiling Point",
+      "poster": "https://image.tmdb.org/t/p/w185/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: February 5, 2027 • Theatrical • PG",
+      "trailers": [
+        {
+          "source": "uYtay82EPfk",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt33295857",
       "type": "movie",
       "name": "Karōshi",
@@ -2347,26 +2574,6 @@
       "trailers": [
         {
           "source": "kFaq56Xp_Z8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35621542",
-      "type": "movie",
-      "name": "Remain",
-      "poster": "https://image.tmdb.org/t/p/w185/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Mystery",
-        "Horror"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: February 5, 2027 • Theatrical • NR",
-      "trailers": [
-        {
-          "source": "Fso81Ypg9T4",
           "type": "Trailer"
         }
       ]
@@ -2452,6 +2659,68 @@
       ]
     },
     {
+      "id": "tt35515220",
+      "type": "movie",
+      "name": "Fucktoys",
+      "poster": "https://image.tmdb.org/t/p/w185/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: February 12, 2027 • Limited theatrical • NR • IMDb 7.1",
+      "imdbRating": "7.1",
+      "trailers": [
+        {
+          "source": "7GSTsiEyDN4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt30342445",
+      "type": "movie",
+      "name": "If You Should Leave Before Me",
+      "poster": "https://image.tmdb.org/t/p/w185/rBwjNvNw8EA63kWds8oifQI5pgr.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Comedy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: February 12, 2027 • Limited theatrical • R • IMDb 7.2",
+      "imdbRating": "7.2",
+      "trailers": [
+        {
+          "source": "gPZpwVgE-hY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33042320",
+      "type": "movie",
+      "name": "In a Violent Nature: Part 2",
+      "poster": "https://image.tmdb.org/t/p/w185/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: February 12, 2027 • Theatrical • NR • IMDb 5.9",
+      "imdbRating": "5.9",
+      "trailers": [
+        {
+          "source": "1nnW2jBOZEs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt9077514",
       "type": "movie",
       "name": "Narnia: The Magician's Nephew",
@@ -2486,28 +2755,6 @@
       "trailers": [
         {
           "source": "qfoQF9k9HQQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31339071",
-      "type": "movie",
-      "name": "CoComelon: The Movie",
-      "poster": "https://image.tmdb.org/t/p/w185/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
-        "Fantasy",
-        "Comedy"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: February 19, 2027 • Theatrical • G",
-      "trailers": [
-        {
-          "source": "JciwN7x6mB8",
           "type": "Trailer"
         }
       ]
@@ -2634,6 +2881,29 @@
       ]
     },
     {
+      "id": "tt16369708",
+      "type": "movie",
+      "name": "The Imaginary",
+      "poster": "https://image.tmdb.org/t/p/w185/xGImONYZnE2Wxc7N99JAifREs5Z.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: February 23, 2027 • Digital / Physical • PG • IMDb 6.8",
+      "imdbRating": "6.8",
+      "trailers": [
+        {
+          "source": "_x_8dzLkaJY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt8992304",
       "type": "movie",
       "name": "K-POP: The Debut",
@@ -2648,6 +2918,25 @@
       "trailers": [
         {
           "source": "_eco9F8FXK0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36391995",
+      "type": "movie",
+      "name": "River Warrior",
+      "poster": "https://image.tmdb.org/t/p/w185/axzP5ErFAm5DmauzD2A4EnUyXsN.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary",
+        "Adventure"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: February 26, 2027 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "_0PJN9YiBJE",
           "type": "Trailer"
         }
       ]
@@ -2885,6 +3174,24 @@
       "trailers": [
         {
           "source": "D0qtEXdMje0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt4540534",
+      "type": "movie",
+      "name": "The Nightingale",
+      "poster": "https://image.tmdb.org/t/p/w185/b6CN8AAjev9ud7z9DXCKk0ipAsm.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: March 19, 2027 • Theatrical • NR",
+      "trailers": [
+        {
+          "source": "gNHr2-JjKRM",
           "type": "Trailer"
         }
       ]
