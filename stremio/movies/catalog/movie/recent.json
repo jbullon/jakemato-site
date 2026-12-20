@@ -203,6 +203,23 @@
       ]
     },
     {
+      "id": "tt44126403",
+      "type": "movie",
+      "name": "Mr. Planets Make Love",
+      "poster": "https://image.tmdb.org/t/p/w185/1aaM1v7xm5ExonRfEDTZDYWGFlm.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Mystery",
+        "Romance",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Premiere • NR • IMDb 9.6",
+      "imdbRating": "9.6"
+    },
+    {
       "id": "tt52595848",
       "type": "movie",
       "name": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
@@ -461,7 +478,7 @@
       "posterShape": "poster",
       "genres": [
         "Science Fiction",
-        "Adventure"
+        "Drama"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 18, 2026 • Theatrical • PG-13 • IMDb 7.9",
@@ -1242,7 +1259,7 @@
     {
       "id": "tt37922558",
       "type": "movie",
-      "name": "Castration Movie ⅗ Year of the Hyaena",
+      "name": "Castration Movie ⅗: Year of the Hyaena",
       "poster": "https://image.tmdb.org/t/p/w185/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
       "posterShape": "poster",
       "genres": [
@@ -1444,6 +1461,20 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt33888334",
+      "type": "movie",
+      "name": "Oh, This Unspeakable Void",
+      "poster": "https://image.tmdb.org/t/p/w185/knxomBCHcmYGTqDF5NnQaN9SLND.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 13, 2026 • Limited theatrical • NR • IMDb 7.5",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt53583829",
@@ -2199,7 +2230,13 @@
         "Documentary"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 11, 2026 • Digital • NR"
+      "description": "US release: December 11, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "3yHWJGFgn1w",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt36957857",
@@ -2622,7 +2659,7 @@
       "id": "tt53285330",
       "type": "movie",
       "name": "The New Guard",
-      "poster": "https://image.tmdb.org/t/p/w185/2RUgYdHgNO6myAI35htvYCl1FAs.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/fPnlwatvWTLX41v3jBEW9oZNtpd.jpg",
       "posterShape": "poster",
       "genres": [
         "Documentary"
@@ -2945,6 +2982,20 @@
       ]
     },
     {
+      "id": "tt53070221",
+      "type": "movie",
+      "name": "Ingkong",
+      "poster": "https://image.tmdb.org/t/p/w185/iodKWDhvGVncBx1RA8rFxo2Czbj.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary",
+        "Drama",
+        "Family"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 9, 2026 • Premiere • NR"
+    },
+    {
       "id": "tt39115122",
       "type": "movie",
       "name": "Heart Attack",
@@ -3180,6 +3231,27 @@
       "trailers": [
         {
           "source": "wixzainceAE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "poster": "https://image.tmdb.org/t/p/w185/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 8, 2026 • Digital • R • IMDb 6.2",
+      "imdbRating": "6.2",
+      "trailers": [
+        {
+          "source": "MVvWKh336m4",
           "type": "Trailer"
         }
       ]
@@ -5576,6 +5648,43 @@
       ]
     },
     {
+      "id": "tt43607699",
+      "type": "movie",
+      "name": "A Dot in the Ocean",
+      "poster": "https://image.tmdb.org/t/p/w185/yUVlJGiXSQVoeoAGS6rxQ02UfRU.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 2, 2026 • Theatrical • PG-13",
+      "trailers": [
+        {
+          "source": "U87AlDmK-ss",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Whalefall",
+      "poster": "https://image.tmdb.org/t/p/w185/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 1, 2026 • Digital • PG-13 • IMDb 6.3",
+      "imdbRating": "6.3",
+      "trailers": [
+        {
+          "source": "1dyCLoB0-nA",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt32261958",
       "type": "movie",
       "name": "Verity",
@@ -7479,6 +7588,18 @@
       ]
     },
     {
+      "id": "tt35321241",
+      "type": "movie",
+      "name": "Secret Admirer",
+      "poster": "https://image.tmdb.org/t/p/w185/ja7goBqxo1Y4Rl7jJZMfWxgCa0Z.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 25, 2026 • Digital • NR"
+    },
+    {
       "id": "tt43621069",
       "type": "movie",
       "name": "Lilo & Scratch",
@@ -7935,7 +8056,7 @@
       "id": "tt35410859",
       "type": "movie",
       "name": "Fjord",
-      "poster": "https://image.tmdb.org/t/p/w185/3YeBtM00zpUfCBqcx3ZNNeqdXuE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
       "posterShape": "poster",
       "genres": [
         "Drama"
@@ -8423,6 +8544,28 @@
       ]
     },
     {
+      "id": "tt20755012",
+      "type": "movie",
+      "name": "Rebelle",
+      "poster": "https://image.tmdb.org/t/p/w185/cT5t0nkw5ZTnPR7rIA4NEg3xo6x.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 22, 2026 • Limited theatrical • NR • IMDb 5.4",
+      "imdbRating": "5.4",
+      "trailers": [
+        {
+          "source": "-3tCgrZ73g8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt47973863",
       "type": "movie",
       "name": "Peppa Pig: Perfect Holiday",
@@ -8548,6 +8691,25 @@
       "trailers": [
         {
           "source": "MaflmYBzgrM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt35935205",
+      "type": "movie",
+      "name": "Anathema",
+      "poster": "https://image.tmdb.org/t/p/w185/hm8gKcRPAZCozVjSCb3EJu8LxMO.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 22, 2026 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "apOdsfN3WH0",
           "type": "Trailer"
         }
       ]
@@ -9131,6 +9293,25 @@
       "releaseInfo": "2026",
       "description": "US release: November 21, 2026 • Premiere • NR • IMDb 7.1",
       "imdbRating": "7.1"
+    },
+    {
+      "id": "tt43634562",
+      "type": "movie",
+      "name": "Zombie Bloodlines",
+      "poster": "https://image.tmdb.org/t/p/w185/lwVSBjQJjLUlGkgEWm9OeLThPmo.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 20, 2026 • Digital • NR • IMDb 3.6",
+      "imdbRating": "3.6",
+      "trailers": [
+        {
+          "source": "Dk1YpmzCqrI",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt42204235",
@@ -10012,6 +10193,25 @@
       "trailers": [
         {
           "source": "ptbPSR9pAB8",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt47002384",
+      "type": "movie",
+      "name": "70 Syaal",
+      "poster": "https://image.tmdb.org/t/p/w185/1ipAwdaOvzHoAb4yd4rcl89kVHC.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 20, 2026 • Theatrical • NR • IMDb 5.6",
+      "imdbRating": "5.6",
+      "trailers": [
+        {
+          "source": "eZ3jvj8ar5s",
           "type": "Trailer"
         }
       ]
