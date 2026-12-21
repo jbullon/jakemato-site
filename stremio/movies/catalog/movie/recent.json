@@ -1,6 +1,45 @@
 {
   "metas": [
     {
+      "id": "tt33763941",
+      "type": "movie",
+      "name": "Passenger",
+      "poster": "https://image.tmdb.org/t/p/w185/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 21, 2026 • Digital • R • IMDb 5.5",
+      "imdbRating": "5.5",
+      "trailers": [
+        {
+          "source": "eNIn8kW1kyE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34888646",
+      "type": "movie",
+      "name": "I Can Only Imagine 2",
+      "poster": "https://image.tmdb.org/t/p/w185/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 21, 2026 • Digital • PG • IMDb 7.0",
+      "imdbRating": "7.0",
+      "trailers": [
+        {
+          "source": "8MLqWdUOZYQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt21086728",
       "type": "movie",
       "name": "Everything is Temporary",
@@ -98,6 +137,24 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: December 18, 2026 • Digital • NR"
+    },
+    {
+      "id": "tt39315310",
+      "type": "movie",
+      "name": "The Undertone of David Jansen",
+      "poster": "https://image.tmdb.org/t/p/w185/vXhwpQidm84bq8VRFnHnLXllVec.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "PJFA5V3S94E",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt29020147",
@@ -610,7 +667,7 @@
       "id": "tt32637236",
       "type": "movie",
       "name": "After the Silence",
-      "poster": "https://image.tmdb.org/t/p/w185/uXH2VhnaCDdNYlTVMc99KECxA0h.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
       "posterShape": "poster",
       "genres": [
         "Mystery",
@@ -1705,6 +1762,18 @@
       ]
     },
     {
+      "id": "tt43728599",
+      "type": "movie",
+      "name": "Arbiter",
+      "poster": "https://image.tmdb.org/t/p/w185/nKNHnQYuUK5QyrNGYU71uaPleFY.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 12, 2026 • Digital • PG-13"
+    },
+    {
       "id": "tt34491649",
       "type": "movie",
       "name": "Zero A.D.: The Birth of Christ",
@@ -2204,7 +2273,8 @@
       "genres": [
         "Animation",
         "Action",
-        "Science Fiction"
+        "Science Fiction",
+        "Family"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 11, 2026 • Digital • G • IMDb 4.1",
@@ -3264,7 +3334,13 @@
       "posterShape": "poster",
       "genres": [],
       "releaseInfo": "2026",
-      "description": "US release: December 8, 2026 • Premiere • NR"
+      "description": "US release: December 8, 2026 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "IHdSGtj96-s",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt10098420",
@@ -3307,21 +3383,6 @@
           "type": "Trailer"
         }
       ]
-    },
-    {
-      "id": "tt53142449",
-      "type": "movie",
-      "name": "The Vanishing of Kane204",
-      "poster": "https://image.tmdb.org/t/p/w185/lYkYAZo36LsrDgF9vvn7hBZu0Bf.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 7, 2026 • Digital • NR • IMDb 8.4",
-      "imdbRating": "8.4"
     },
     {
       "id": "tt32357218",
@@ -6383,6 +6444,20 @@
       ]
     },
     {
+      "id": "tt44066646",
+      "type": "movie",
+      "name": "18 Months",
+      "poster": "https://image.tmdb.org/t/p/w185/nDxEYvnzDDsCGnICUdg5L3ptThA.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 1, 2026 • Digital • NR • IMDb 6.7",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt28650488",
       "type": "movie",
       "name": "The Super Mario Galaxy Movie",
@@ -6443,6 +6518,18 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt53510582",
+      "type": "movie",
+      "name": "Query",
+      "poster": "https://image.tmdb.org/t/p/w185/vEFJxwqu4qa2MavtXTrpTVEs8kI.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 30, 2026 • Digital • NR"
     },
     {
       "id": "tt32547691",
@@ -7597,7 +7684,13 @@
         "Horror"
       ],
       "releaseInfo": "2026",
-      "description": "US release: November 25, 2026 • Digital • NR"
+      "description": "US release: November 25, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "GQqRcOBm0_s",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt43621069",
@@ -8179,7 +8272,13 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: November 24, 2026 • Digital • NR • IMDb 7.3",
-      "imdbRating": "7.3"
+      "imdbRating": "7.3",
+      "trailers": [
+        {
+          "source": "WoP43-lor9Y",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt39201392",
@@ -9293,948 +9392,6 @@
       "releaseInfo": "2026",
       "description": "US release: November 21, 2026 • Premiere • NR • IMDb 7.1",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt43634562",
-      "type": "movie",
-      "name": "Zombie Bloodlines",
-      "poster": "https://image.tmdb.org/t/p/w185/lwVSBjQJjLUlGkgEWm9OeLThPmo.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 3.6",
-      "imdbRating": "3.6",
-      "trailers": [
-        {
-          "source": "Dk1YpmzCqrI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt42204235",
-      "type": "movie",
-      "name": "XI: Thou Shalt Not Be Indifferent",
-      "poster": "https://image.tmdb.org/t/p/w185/71X5cj6FcmwDKFYrrq0EEzAMMVQ.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • NR"
-    },
-    {
-      "id": "tt44373021",
-      "type": "movie",
-      "name": "Woodmor: The Face of Death",
-      "poster": "https://image.tmdb.org/t/p/w185/sHslVZITbQxE2Klraiv27S9qjr7.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR • IMDb 5.1",
-      "imdbRating": "5.1"
-    },
-    {
-      "id": "tt51689403",
-      "type": "movie",
-      "name": "Wonderland",
-      "poster": "https://image.tmdb.org/t/p/w185/oCsQxPsCZTpYk6FnnzIuoWpINVt.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Fantasy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR",
-      "trailers": [
-        {
-          "source": "pEPyfZ44E1k",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36980873",
-      "type": "movie",
-      "name": "Without Prejudice",
-      "poster": "https://image.tmdb.org/t/p/w185/6DEbaYQvyPrhSuolNnoJ5TJyCUR.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "History",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • PG",
-      "trailers": [
-        {
-          "source": "75jlty6ybK0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36377420",
-      "type": "movie",
-      "name": "What the Crows Saw",
-      "poster": "https://image.tmdb.org/t/p/w185/2IjJ7bqGO8fZZenNAXgijJN2Ks6.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt36303063",
-      "type": "movie",
-      "name": "Unbearable Christmas",
-      "poster": "https://image.tmdb.org/t/p/w185/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 4.6",
-      "imdbRating": "4.6",
-      "trailers": [
-        {
-          "source": "W9T5eteQStw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt41546982",
-      "type": "movie",
-      "name": "Two Brothers",
-      "poster": "https://image.tmdb.org/t/p/w185/vzagrzoSlOqXsFP5uIEc31ikuzc.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt32400294",
-      "type": "movie",
-      "name": "Trash's Revenge",
-      "poster": "https://image.tmdb.org/t/p/w185/ph3Z0XNMHSnfnonVvlbjj01iNdH.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt38638044",
-      "type": "movie",
-      "name": "Trash Alley Heroes",
-      "poster": "https://image.tmdb.org/t/p/w185/5IbNj6g6nTarBJbN8r1f2W1dnRT.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt41869493",
-      "type": "movie",
-      "name": "Too Cheap",
-      "poster": "https://image.tmdb.org/t/p/w185/z379KHfpUEojIGZ0W3joIaURanF.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "poster": "https://image.tmdb.org/t/p/w185/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • R • IMDb 7.2",
-      "imdbRating": "7.2",
-      "trailers": [
-        {
-          "source": "k1MVnzd2aVc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31728330",
-      "type": "movie",
-      "name": "They Will Kill You",
-      "poster": "https://image.tmdb.org/t/p/w185/6oI4oQKTWMVUlr8Ivqydp28Ruu6.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • R • IMDb 6.3",
-      "imdbRating": "6.3",
-      "trailers": [
-        {
-          "source": "s0PGrtw0X1Q",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31973693",
-      "type": "movie",
-      "name": "The Roses",
-      "poster": "https://image.tmdb.org/t/p/w185/99O8HLHklXGzvF2TqiRqr7WddzT.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • R • IMDb 6.6",
-      "imdbRating": "6.6",
-      "trailers": [
-        {
-          "source": "rb3x45F6mrQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31068928",
-      "type": "movie",
-      "name": "The Perfect Warrior",
-      "poster": "https://image.tmdb.org/t/p/w185/bpDOQi5uE6dF11coMMZGxpDVzup.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Action"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt37623446",
-      "type": "movie",
-      "name": "The Inheritance",
-      "poster": "https://image.tmdb.org/t/p/w185/lEXC0OVDE7v0rf9HNCJ8MWcpA8n.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt32558705",
-      "type": "movie",
-      "name": "The Hunger Games: Sunrise on the Reaping",
-      "poster": "https://image.tmdb.org/t/p/w185/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • PG-13 • IMDb 7.4",
-      "imdbRating": "7.4",
-      "trailers": [
-        {
-          "source": "Dr060OLTodE",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0468492",
-      "type": "movie",
-      "name": "The Host",
-      "poster": "https://image.tmdb.org/t/p/w185/dEDLY3KeghKFzks5nTDWdigVikr.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Drama",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • NR • IMDb 7.1",
-      "imdbRating": "7.1",
-      "trailers": [
-        {
-          "source": "0Zq5fL6BQjw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38708063",
-      "type": "movie",
-      "name": "The Assassin(s)",
-      "poster": "https://image.tmdb.org/t/p/w185/vxLkqJHsFmrnOg78KoTvwxXDTKo.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Thriller",
-        "Action"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • NR • IMDb 7.2",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt38985238",
-      "type": "movie",
-      "name": "Tenacity",
-      "poster": "https://image.tmdb.org/t/p/w185/vSYHcbx5Y8kHO4Q7OLBsfojaSbU.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • NR"
-    },
-    {
-      "id": "tt14413964",
-      "type": "movie",
-      "name": "Steps",
-      "poster": "https://image.tmdb.org/t/p/w185/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Fantasy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical / Digital • PG • IMDb 6.7",
-      "imdbRating": "6.7",
-      "trailers": [
-        {
-          "source": "tNV4i3BqUGY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32875599",
-      "type": "movie",
-      "name": "Shadow in the Desert",
-      "poster": "https://image.tmdb.org/t/p/w185/eMV8xovGUkYuhW0gz12a0a2moPu.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt32561687",
-      "type": "movie",
-      "name": "S.O.L.",
-      "poster": "https://image.tmdb.org/t/p/w185/5EtDN4ZvlDugREukEZ3gl0iQBR7.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt4214788",
-      "type": "movie",
-      "name": "Rise of the Wahine",
-      "poster": "https://image.tmdb.org/t/p/w185/d4xsGduTeal2FtnBaBfClmU4XR0.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 5.4",
-      "imdbRating": "5.4",
-      "trailers": [
-        {
-          "source": "v8kjP0VaZ1Y",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt50307582",
-      "type": "movie",
-      "name": "Remember the Removal",
-      "poster": "https://image.tmdb.org/t/p/w185/rBXpi9yG0X49LxBOfm80EKSMBh5.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt45368439",
-      "type": "movie",
-      "name": "Quest for the Heart",
-      "poster": "https://image.tmdb.org/t/p/w185/7s4ZWIws5WiQecaey6ecB8YVebr.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Fantasy",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • NR",
-      "trailers": [
-        {
-          "source": "Mo9U8aTxPmY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt50709058",
-      "type": "movie",
-      "name": "Prism",
-      "poster": "https://image.tmdb.org/t/p/w185/fI2JfHSiwAdOH4nAc4ODS5F6GGd.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Thriller",
-        "Horror",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt48434154",
-      "type": "movie",
-      "name": "Primetime Preacher$",
-      "poster": "https://image.tmdb.org/t/p/w185/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 6.7",
-      "imdbRating": "6.7",
-      "trailers": [
-        {
-          "source": "bkttnVxwp70",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt18351090",
-      "type": "movie",
-      "name": "Perfect Liars",
-      "poster": "https://image.tmdb.org/t/p/w185/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 5.3",
-      "imdbRating": "5.3",
-      "trailers": [
-        {
-          "source": "50v6k3LUcxU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31181657",
-      "type": "movie",
-      "name": "Painted Faces",
-      "poster": "https://image.tmdb.org/t/p/w185/3LdP1sbEeY49010c6OrASmysgRx.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • NR",
-      "trailers": [
-        {
-          "source": "_fd5CrFiOu8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt33402927",
-      "type": "movie",
-      "name": "On Behalf of My Son",
-      "poster": "https://image.tmdb.org/t/p/w185/EE0nu2jPKGio3ICEG193Z7DDSe.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 6.4",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt51595624",
-      "type": "movie",
-      "name": "Nobody Notices When a Rat Goes Missing",
-      "poster": "https://image.tmdb.org/t/p/w185/iH8Eb00aTZzRBiGb4OPg52ZDCp6.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "QFBX-yjp8Kk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt50265045",
-      "type": "movie",
-      "name": "More Than Art: RRR.RAID",
-      "poster": "https://image.tmdb.org/t/p/w185/xq3jbQwAjRIrkNDtPDucDOcUuoa.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt37118301",
-      "type": "movie",
-      "name": "Minotaur",
-      "poster": "https://image.tmdb.org/t/p/w185/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • NR • IMDb 7.6",
-      "imdbRating": "7.6",
-      "trailers": [
-        {
-          "source": "wdFIMrC4oW8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0482006",
-      "type": "movie",
-      "name": "Macbeth 3000: This Time, It's Personal",
-      "poster": "https://image.tmdb.org/t/p/w185/54tu0LLbiNDnY7zOzLzsnrnhoHq.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • NR • IMDb 6.4",
-      "imdbRating": "6.4",
-      "trailers": [
-        {
-          "source": "XxKUypgb5vc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt51456225",
-      "type": "movie",
-      "name": "Jingle Bells, Wedding Bells",
-      "poster": "https://image.tmdb.org/t/p/w185/sB1qF2Q947sGlLAf7n5mZFTC8yk.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 5.5",
-      "imdbRating": "5.5",
-      "trailers": [
-        {
-          "source": "7EGKGz2e-64",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt29518677",
-      "type": "movie",
-      "name": "Investigations of a Breakup",
-      "poster": "https://image.tmdb.org/t/p/w185/vzapEN2CTkA2fi9OzIRYaA3MJQS.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt45384761",
-      "type": "movie",
-      "name": "Hurricane",
-      "poster": "https://image.tmdb.org/t/p/w185/cJGct5wkBl10cJUDsRm79oAopyQ.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt46075476",
-      "type": "movie",
-      "name": "Heaven's Door",
-      "poster": "https://image.tmdb.org/t/p/w185/4QDH8Te4aDIViQyKFUOEDqmIU2Y.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt41298325",
-      "type": "movie",
-      "name": "Gipsy Kings Featuring Tonino Baliardo",
-      "poster": "https://image.tmdb.org/t/p/w185/iJcrOQ5d2aAQwqhqDVIB7KGKJqP.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR",
-      "trailers": [
-        {
-          "source": "9WSwCHGI1qw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt20315818",
-      "type": "movie",
-      "name": "Ezra",
-      "poster": "https://image.tmdb.org/t/p/w185/uXSajviZLZhYUSNL41y1PJ9RisB.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • R • IMDb 6.5",
-      "imdbRating": "6.5",
-      "trailers": [
-        {
-          "source": "lIAvkyGy8vQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39383384",
-      "type": "movie",
-      "name": "Everything Else Is Noise",
-      "poster": "https://image.tmdb.org/t/p/w185/4TlqN3wIrXgFnxNHl5hSTFqfojP.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR • IMDb 6.9",
-      "imdbRating": "6.9",
-      "trailers": [
-        {
-          "source": "un2N0_pkmfA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37363222",
-      "type": "movie",
-      "name": "Elsinore",
-      "poster": "https://image.tmdb.org/t/p/w185/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • R • IMDb 7.8",
-      "imdbRating": "7.8",
-      "trailers": [
-        {
-          "source": "uXc8m8lFxqo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38773658",
-      "type": "movie",
-      "name": "Déjà Vu: The Eye of LuLu",
-      "poster": "https://image.tmdb.org/t/p/w185/dJUYzJIReqi0P5JvjKLr56Xo1XX.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • NR",
-      "trailers": [
-        {
-          "source": "ik3v1Nf_E1I",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt5174704",
-      "type": "movie",
-      "name": "Desert Age: A Rock and Roll Scene History",
-      "poster": "https://image.tmdb.org/t/p/w185/bJkwSQUBAdwRUK3LYpYM4nVTePB.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 7.6",
-      "imdbRating": "7.6",
-      "trailers": [
-        {
-          "source": "z5WjIRjuVH0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31962060",
-      "type": "movie",
-      "name": "Birth of the Black Underworld",
-      "poster": "https://image.tmdb.org/t/p/w185/fsCP5PZgin9ximhKJo4ZzPLILFk.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Limited theatrical • NR",
-      "trailers": [
-        {
-          "source": "huwSjvU-Nsk",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt15845614",
-      "type": "movie",
-      "name": "Billy Preston: That's the Way God Planned It",
-      "poster": "https://image.tmdb.org/t/p/w185/yFqXOi6WIMiXZMvSFvpmQmCZ32t.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 8.8",
-      "imdbRating": "8.8",
-      "trailers": [
-        {
-          "source": "iFWU_475o0c",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38258118",
-      "type": "movie",
-      "name": "Best Pancakes in the County",
-      "poster": "https://image.tmdb.org/t/p/w185/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 5.0",
-      "imdbRating": "5.0",
-      "trailers": [
-        {
-          "source": "JQsr_JLAiq0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43586637",
-      "type": "movie",
-      "name": "Ash and Crayons",
-      "poster": "https://image.tmdb.org/t/p/w185/9ay4eosyvRT6HfWKQwHiBRVvxj2.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Animation"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • NR • IMDb 7.4",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt39848150",
-      "type": "movie",
-      "name": "Ali's Story",
-      "poster": "https://image.tmdb.org/t/p/w185/2PbbjGUQYDpENi0vCUT4wusHY54.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary",
-        "Music",
-        "History"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt35108047",
-      "type": "movie",
-      "name": "After This Death",
-      "poster": "https://image.tmdb.org/t/p/w185/xvsph5MhYx2Lhc3ag6pZNoVFXZN.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 5.8",
-      "imdbRating": "5.8",
-      "trailers": [
-        {
-          "source": "Uvd3v47MDA8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt41963826",
-      "type": "movie",
-      "name": "Acacio's Arm",
-      "poster": "https://image.tmdb.org/t/p/w185/7thox8K4xF7dPqLENwTfMvKnfPh.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "CoOwzq9Hrqo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt31183803",
-      "type": "movie",
-      "name": "A Prayer for the Dying",
-      "poster": "https://image.tmdb.org/t/p/w185/kSxGXegvxbi1HArfrjx6956J3H5.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • NR • IMDb 5.6",
-      "imdbRating": "5.6",
-      "trailers": [
-        {
-          "source": "DESF6YghBuA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0085334",
-      "type": "movie",
-      "name": "A Christmas Story",
-      "poster": "https://image.tmdb.org/t/p/w185/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • PG • IMDb 7.9",
-      "imdbRating": "7.9",
-      "trailers": [
-        {
-          "source": "ptbPSR9pAB8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt47002384",
-      "type": "movie",
-      "name": "70 Syaal",
-      "poster": "https://image.tmdb.org/t/p/w185/1ipAwdaOvzHoAb4yd4rcl89kVHC.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Theatrical • NR • IMDb 5.6",
-      "imdbRating": "5.6",
-      "trailers": [
-        {
-          "source": "eZ3jvj8ar5s",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt38984184",
-      "type": "movie",
-      "name": "418",
-      "poster": "https://image.tmdb.org/t/p/w185/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 20, 2026 • Digital • R • IMDb 6.8",
-      "imdbRating": "6.8",
-      "trailers": [
-        {
-          "source": "eyIkfBMr-mI",
-          "type": "Trailer"
-        }
-      ]
     }
   ]
 }
