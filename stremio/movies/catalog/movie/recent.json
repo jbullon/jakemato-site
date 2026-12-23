@@ -1,6 +1,82 @@
 {
   "metas": [
     {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity",
+      "poster": "https://image.tmdb.org/t/p/w185/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 23, 2026 • Digital • R • IMDb 6.0",
+      "imdbRating": "6.0",
+      "trailers": [
+        {
+          "source": "xdPMKhjMSFs",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "poster": "https://image.tmdb.org/t/p/w185/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller",
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 23, 2026 • Digital • R • IMDb 7.7",
+      "imdbRating": "7.7",
+      "trailers": [
+        {
+          "source": "fJH-wfSXnWg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32557122",
+      "type": "movie",
+      "name": "The Angry Birds Movie 3",
+      "poster": "https://image.tmdb.org/t/p/w185/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 23, 2026 • Theatrical • PG",
+      "trailers": [
+        {
+          "source": "FjYzudbOzlY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39384188",
+      "type": "movie",
+      "name": "Revenge",
+      "poster": "https://image.tmdb.org/t/p/w185/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 23, 2026 • Digital • NR"
+    },
+    {
       "id": "tt2321555",
       "type": "movie",
       "name": "The Cat in the Hat",
@@ -71,6 +147,26 @@
       "trailers": [
         {
           "source": "AMLCbpM1fRQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt9149942",
+      "type": "movie",
+      "name": "Magic Hour",
+      "poster": "https://image.tmdb.org/t/p/w185/skZIjSo1fKq59OdJb838gUTENU5.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 22, 2026 • Digital • NR • IMDb 8.1",
+      "imdbRating": "8.1",
+      "trailers": [
+        {
+          "source": "bbcibJy-f3g",
           "type": "Trailer"
         }
       ]
@@ -394,6 +490,79 @@
       ]
     },
     {
+      "id": "tt53686804",
+      "type": "movie",
+      "name": "A Milkman Christmas",
+      "poster": "https://image.tmdb.org/t/p/w185/nsdnUtx96aNiSXv3MHVr62SU0dG.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 19, 2026 • Digital • NR"
+    },
+    {
+      "id": "tt51168667",
+      "type": "movie",
+      "name": "Voicemails",
+      "poster": "https://image.tmdb.org/t/p/w185/5j0DtdgCwxogIeKTK0WF8WhWyEX.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Digital • NR"
+    },
+    {
+      "id": "tt39088147",
+      "type": "movie",
+      "name": "Tinseltown High",
+      "poster": "https://image.tmdb.org/t/p/w185/iPw2RMjyMR7uqmth9LK446NttLh.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Digital • NR"
+    },
+    {
+      "id": "tt39315310",
+      "type": "movie",
+      "name": "The Undertone of David Jansen",
+      "poster": "https://image.tmdb.org/t/p/w185/vXhwpQidm84bq8VRFnHnLXllVec.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Premiere • NR",
+      "trailers": [
+        {
+          "source": "PJFA5V3S94E",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt29020147",
+      "type": "movie",
+      "name": "The Raven of Baltimore City",
+      "poster": "https://image.tmdb.org/t/p/w185/zVtkfboxJFkF5r0tvajEjWDjOn5.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Limited theatrical • R",
+      "trailers": [
+        {
+          "source": "1TZXfuZilm0",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt35675558",
       "type": "movie",
       "name": "The Alice Paradox",
@@ -432,6 +601,27 @@
       "trailers": [
         {
           "source": "oAmCTknTA6I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39480279",
+      "type": "movie",
+      "name": "Rain Catcher",
+      "poster": "https://image.tmdb.org/t/p/w185/tgSweRSqm6TP9cLgiacT8UHtiOz.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Limited theatrical / Digital • NR • IMDb 5.1",
+      "imdbRating": "5.1",
+      "trailers": [
+        {
+          "source": "P4A9U-Tejc4",
           "type": "Trailer"
         }
       ]
@@ -747,6 +937,19 @@
       ]
     },
     {
+      "id": "tt39379537",
+      "type": "movie",
+      "name": "Crappy Birthday to You",
+      "poster": "https://image.tmdb.org/t/p/w185/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Digital • R • IMDb 3.8",
+      "imdbRating": "3.8"
+    },
+    {
       "id": "tt1756855",
       "type": "movie",
       "name": "Coyote vs. Acme",
@@ -764,6 +967,25 @@
       "trailers": [
         {
           "source": "kMsiD1Nky5I",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt33335610",
+      "type": "movie",
+      "name": "Clarissa",
+      "poster": "https://image.tmdb.org/t/p/w185/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Limited theatrical • R • IMDb 6.8",
+      "imdbRating": "6.8",
+      "trailers": [
+        {
+          "source": "sJAqmdXaM8U",
           "type": "Trailer"
         }
       ]
@@ -826,6 +1048,26 @@
       "trailers": [
         {
           "source": "1Dbuam1jvw4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32637236",
+      "type": "movie",
+      "name": "After the Silence",
+      "poster": "https://image.tmdb.org/t/p/w185/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Digital • R • IMDb 5.6",
+      "imdbRating": "5.6",
+      "trailers": [
+        {
+          "source": "EV2qSXsLT-E",
           "type": "Trailer"
         }
       ]
@@ -1076,6 +1318,16 @@
       "description": "US release: December 16, 2026 • Premiere • NR"
     },
     {
+      "id": "tt0688342",
+      "type": "movie",
+      "name": "HIGHLY FLAVORED",
+      "poster": "https://image.tmdb.org/t/p/w185/oPPmuRmkH08FpkwwHVTJx7gsAiR.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 16, 2026 • Theatrical • NR"
+    },
+    {
       "id": "tt38884617",
       "type": "movie",
       "name": "Give Me Some Sugah",
@@ -1236,11 +1488,11 @@
         "Crime"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 15, 2026 • Digital • NR • IMDb 7.1",
+      "description": "US release: December 15, 2026 • Digital • R • IMDb 7.1",
       "imdbRating": "7.1",
       "trailers": [
         {
-          "source": "Q2Yl1GxxjgE",
+          "source": "iXA7BmrBBxs",
           "type": "Trailer"
         }
       ]
@@ -1389,6 +1641,19 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt36670576",
+      "type": "movie",
+      "name": "Medusa",
+      "poster": "https://image.tmdb.org/t/p/w185/hpSnBG4RxDZSG70ZkvA1L2MlSr2.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 15, 2026 • Theatrical • NR • IMDb 7.0",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt38572654",
@@ -2084,27 +2349,6 @@
       "trailers": [
         {
           "source": "NLVLsyE4uUA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "poster": "https://image.tmdb.org/t/p/w185/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Thriller",
-        "Comedy",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 11, 2026 • Limited theatrical • R • IMDb 7.7",
-      "imdbRating": "7.7",
-      "trailers": [
-        {
-          "source": "fJH-wfSXnWg",
           "type": "Trailer"
         }
       ]
@@ -2953,28 +3197,6 @@
       "description": "US release: December 10, 2026 • Premiere • NR"
     },
     {
-      "id": "tt32557122",
-      "type": "movie",
-      "name": "The Angry Birds Movie 3",
-      "poster": "https://image.tmdb.org/t/p/w185/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 10, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "FjYzudbOzlY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt32235639",
       "type": "movie",
       "name": "Refraction",
@@ -3183,7 +3405,7 @@
       "id": "tt35514120",
       "type": "movie",
       "name": "Werwulf",
-      "poster": "https://image.tmdb.org/t/p/w185/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "posterShape": "poster",
       "genres": [
         "Horror"
@@ -3510,7 +3732,7 @@
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
-      "poster": "https://image.tmdb.org/t/p/w185/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "posterShape": "poster",
       "genres": [
         "Action",
@@ -3859,7 +4081,7 @@
       "description": "US release: December 6, 2026 • Theatrical • NR",
       "trailers": [
         {
-          "source": "5V-nZdujsGU",
+          "source": "rYyrXEqds3o",
           "type": "Trailer"
         }
       ]
@@ -4116,6 +4338,40 @@
       ]
     },
     {
+      "id": "tt52777685",
+      "type": "movie",
+      "name": "We have the facts and we're shouting yes.",
+      "poster": "https://image.tmdb.org/t/p/w185/bDNQ4YIZOW27peKHcmj04RkBMl9.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "C9KA1833rGg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt28666886",
+      "type": "movie",
+      "name": "Vrushakarma",
+      "poster": "https://image.tmdb.org/t/p/w185/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Limited theatrical • NR • IMDb 6.4",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt32432428",
       "type": "movie",
       "name": "Violent Night 2",
@@ -4134,6 +4390,16 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt52991094",
+      "type": "movie",
+      "name": "Unqualified",
+      "poster": "https://image.tmdb.org/t/p/w185/lNfXm8Xq0Xx2vxluQjO1KBSvNBG.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Premiere • PG-13"
     },
     {
       "id": "tt39386269",
@@ -4360,7 +4626,7 @@
       "id": "tt37969239",
       "type": "movie",
       "name": "The Bend in the River",
-      "poster": "https://image.tmdb.org/t/p/w185/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/eyrQrvISSoh4SVCE2sjlhyFHR14.jpg",
       "posterShape": "poster",
       "genres": [
         "Documentary"
@@ -4456,6 +4722,28 @@
       ]
     },
     {
+      "id": "tt11839518",
+      "type": "movie",
+      "name": "Popiwa",
+      "poster": "https://image.tmdb.org/t/p/w185/yZe5pZUDP3QseVcGNFguo6EDmIb.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Limited theatrical • NR"
+    },
+    {
+      "id": "tt26898876",
+      "type": "movie",
+      "name": "PER – mein letztes Jahr im Profisport",
+      "poster": "https://image.tmdb.org/t/p/w185/wVUimZ7ccbyK3PIuw8IXnq7F8qP.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Digital • NR"
+    },
+    {
       "id": "tt39394364",
       "type": "movie",
       "name": "Peculiar Green",
@@ -4509,6 +4797,26 @@
       ]
     },
     {
+      "id": "tt40657922",
+      "type": "movie",
+      "name": "Omega",
+      "poster": "https://image.tmdb.org/t/p/w185/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Digital • NR • IMDb 3.1",
+      "imdbRating": "3.1",
+      "trailers": [
+        {
+          "source": "ulQODeZSZoI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt9219630",
       "type": "movie",
       "name": "November 1963",
@@ -4528,6 +4836,17 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt52964883",
+      "type": "movie",
+      "name": "Netflix And Chill Christmas",
+      "poster": "https://image.tmdb.org/t/p/w185/zLVm7aKqz3gpuPeEQ5amYs94NiY.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Digital • NR • IMDb 9.0",
+      "imdbRating": "9.0"
     },
     {
       "id": "tt38041864",
@@ -4600,6 +4919,19 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt41115465",
+      "type": "movie",
+      "name": "Janeane Garofalo: With Further Ado",
+      "poster": "https://image.tmdb.org/t/p/w185/uXc63LKAGjsYco8j6wemweuDNX6.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Digital • NR • IMDb 5.4",
+      "imdbRating": "5.4"
     },
     {
       "id": "tt39150251",
@@ -4867,6 +5199,27 @@
       "imdbRating": "9.0"
     },
     {
+      "id": "tt48310712",
+      "type": "movie",
+      "name": "Doomsday Avengers",
+      "poster": "https://image.tmdb.org/t/p/w185/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Theatrical • NR • IMDb 4.3",
+      "imdbRating": "4.3",
+      "trailers": [
+        {
+          "source": "BGKY_HvDdpI",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt48503221",
       "type": "movie",
       "name": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -4925,6 +5278,27 @@
       "trailers": [
         {
           "source": "J6MRNchmZkY",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt41960207",
+      "type": "movie",
+      "name": "Cold Feet",
+      "poster": "https://image.tmdb.org/t/p/w185/za3n0vxsKXCc7STpXrVvFZ3ijf5.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Digital • NR • IMDb 5.3",
+      "imdbRating": "5.3",
+      "trailers": [
+        {
+          "source": "9-r0Jvpdedk",
           "type": "Trailer"
         }
       ]
@@ -5019,6 +5393,26 @@
       "releaseInfo": "2026",
       "description": "US release: December 4, 2026 • Theatrical • NR • IMDb 9.1",
       "imdbRating": "9.1"
+    },
+    {
+      "id": "tt29634374",
+      "type": "movie",
+      "name": "Above the Below",
+      "poster": "https://image.tmdb.org/t/p/w185/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 4, 2026 • Theatrical • R • IMDb 4.6",
+      "imdbRating": "4.6",
+      "trailers": [
+        {
+          "source": "uO4wsV7HEUY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt38220998",
@@ -5116,6 +5510,24 @@
       "genres": [],
       "releaseInfo": "2026",
       "description": "US release: December 3, 2026 • Digital • NR"
+    },
+    {
+      "id": "tt33398476",
+      "type": "movie",
+      "name": "The Hedonist",
+      "poster": "https://image.tmdb.org/t/p/w185/j2t1BzgqKszVREDAwrp4CbR7t0g.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 3, 2026 • Theatrical • NR",
+      "trailers": [
+        {
+          "source": "oFvuNrJrerY",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt21285562",
@@ -5811,7 +6223,9 @@
       "poster": "https://image.tmdb.org/t/p/w185/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "posterShape": "poster",
       "genres": [
-        "Thriller"
+        "Thriller",
+        "Drama",
+        "Horror"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 1, 2026 • Digital • PG-13 • IMDb 6.3",
@@ -5819,26 +6233,6 @@
       "trailers": [
         {
           "source": "1dyCLoB0-nA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "poster": "https://image.tmdb.org/t/p/w185/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 1, 2026 • Digital • R • IMDb 6.0",
-      "imdbRating": "6.0",
-      "trailers": [
-        {
-          "source": "xdPMKhjMSFs",
           "type": "Trailer"
         }
       ]
@@ -6324,6 +6718,16 @@
       ]
     },
     {
+      "id": "tt39345278",
+      "type": "movie",
+      "name": "Finrod and Andreth",
+      "poster": "https://image.tmdb.org/t/p/w185/jRu0uxnrenbEuKJsdmTBRwGD6fs.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2026",
+      "description": "US release: December 1, 2026 • Digital • NR"
+    },
+    {
       "id": "tt35995947",
       "type": "movie",
       "name": "Double Trouble",
@@ -6365,6 +6769,18 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt39773314",
+      "type": "movie",
+      "name": "DeadSick",
+      "poster": "https://image.tmdb.org/t/p/w185/jsauEOG3RYJZbFio8ILqFrpBte.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 1, 2026 • Theatrical • NR"
     },
     {
       "id": "tt52800408",
@@ -7272,6 +7688,21 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt44937438",
+      "type": "movie",
+      "name": "Optimus Prime Awakening",
+      "poster": "https://image.tmdb.org/t/p/w185/9oD6JFK8tiys3nUgN9pHHY5OMcR.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: November 27, 2026 • Digital • NR • IMDb 7.4",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt42940046",
       "type": "movie",
       "name": "On the Last Day of Christmas",
@@ -7675,22 +8106,6 @@
       "releaseInfo": "2026",
       "description": "US release: November 26, 2026 • Theatrical • NR • IMDb 6.5",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt43613803",
-      "type": "movie",
-      "name": "Fool Night",
-      "poster": "https://image.tmdb.org/t/p/w185/aLpcJmRFCxP8DJqnTqHrHtSofE8.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Science Fiction",
-        "Horror",
-        "Thriller",
-        "Animation"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 26, 2026 • Digital • R • IMDb 8.0",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt42807136",
@@ -8113,7 +8528,13 @@
       ],
       "releaseInfo": "2026",
       "description": "US release: November 24, 2026 • Theatrical • NR • IMDb 4.5",
-      "imdbRating": "4.5"
+      "imdbRating": "4.5",
+      "trailers": [
+        {
+          "source": "lbVAUKwqWRU",
+          "type": "Trailer"
+        }
+      ]
     },
     {
       "id": "tt39602215",
@@ -8693,289 +9114,6 @@
       "releaseInfo": "2026",
       "description": "US release: November 23, 2026 • Theatrical • NR • IMDb 7.2",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt52102698",
-      "type": "movie",
-      "name": "Woodly Family Hunting Grounds",
-      "poster": "https://image.tmdb.org/t/p/w185/g425i1HkbAfm1svepOGIpS1PiHw.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Thriller",
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Digital • PG"
-    },
-    {
-      "id": "tt30253335",
-      "type": "movie",
-      "name": "Tough Enough",
-      "poster": "https://image.tmdb.org/t/p/w185/7jtBvl4zUXUT4LEP9sg8Dmq52mi.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt49166472",
-      "type": "movie",
-      "name": "This Land",
-      "poster": "https://image.tmdb.org/t/p/w185/seMxVC1QMyn8pDmHRIPARfVCZHK.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "5PmBoQkMBO0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt36818652",
-      "type": "movie",
-      "name": "There Is Light",
-      "poster": "https://image.tmdb.org/t/p/w185/6HZL08gBimbcf0TPyCcshMarXbU.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Fantasy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt43294063",
-      "type": "movie",
-      "name": "The Scarlet Tamagochi",
-      "poster": "https://image.tmdb.org/t/p/w185/kfhZ7UOJtbvcjjZr6N7K58x9g1M.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Adventure",
-        "Crime",
-        "Animation"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Theatrical • NR • IMDb 7.4",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt43335977",
-      "type": "movie",
-      "name": "Tales of Ardenmore",
-      "poster": "https://image.tmdb.org/t/p/w185/r9motiet8QZHfRZJB4O6talIE5b.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Fantasy",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Theatrical • NR • IMDb 8.8",
-      "imdbRating": "8.8",
-      "trailers": [
-        {
-          "source": "zR3UyJ7lEqo",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt20755012",
-      "type": "movie",
-      "name": "Rebelle",
-      "poster": "https://image.tmdb.org/t/p/w185/cT5t0nkw5ZTnPR7rIA4NEg3xo6x.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Limited theatrical • NR • IMDb 5.4",
-      "imdbRating": "5.4",
-      "trailers": [
-        {
-          "source": "-3tCgrZ73g8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt47973863",
-      "type": "movie",
-      "name": "Peppa Pig: Perfect Holiday",
-      "poster": "https://image.tmdb.org/t/p/w185/he7GN5W8lrhvu09qe6GauTBlFg1.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Theatrical • NR • IMDb 7.1",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt51965668",
-      "type": "movie",
-      "name": "Impossible Burger",
-      "poster": "https://image.tmdb.org/t/p/w185/8orSr9RNbmJUbtIGOas1G2QxAxn.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt44111551",
-      "type": "movie",
-      "name": "Heretical Girls",
-      "poster": "https://image.tmdb.org/t/p/w185/a4yQwAjU0yuTkuZ5WaPKcmbb1tO.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "QoMDZNV9Qj8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39150093",
-      "type": "movie",
-      "name": "Give Me the Ball!",
-      "poster": "https://image.tmdb.org/t/p/w185/3c676NigenwRlT1VmW3do9IU5Hd.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Digital / TV • NR • IMDb 7.8",
-      "imdbRating": "7.8",
-      "trailers": [
-        {
-          "source": "NVPD94LeDGY",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt42401000",
-      "type": "movie",
-      "name": "Ghost Lake",
-      "poster": "https://image.tmdb.org/t/p/w185/1LauDEStO2gsMQQ5tvdUU5tWafe.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt49241138",
-      "type": "movie",
-      "name": "Forgotten Founder: The Untold Story of Samson Occom and Dartmouth",
-      "poster": "https://image.tmdb.org/t/p/w185/xtdXV4O989IvvQdbfqHC0nhU22U.jpg",
-      "posterShape": "poster",
-      "genres": [],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "g5ZgrRg63us",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt52076529",
-      "type": "movie",
-      "name": "Dine & Dash",
-      "poster": "https://image.tmdb.org/t/p/w185/xx95luHMP20rvmBg41Yb7FcaYvC.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Digital • NR • IMDb 9.0",
-      "imdbRating": "9.0",
-      "trailers": [
-        {
-          "source": "o0Y8tQaECEQ",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt44116764",
-      "type": "movie",
-      "name": "Becoming Buffalo",
-      "poster": "https://image.tmdb.org/t/p/w185/vNn68rV2VlYRcw4LLR8Xr0ohjlC.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "MaflmYBzgrM",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35935205",
-      "type": "movie",
-      "name": "Anathema",
-      "poster": "https://image.tmdb.org/t/p/w185/hm8gKcRPAZCozVjSCb3EJu8LxMO.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Premiere • NR",
-      "trailers": [
-        {
-          "source": "apOdsfN3WH0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt0268978",
-      "type": "movie",
-      "name": "A Beautiful Mind",
-      "poster": "https://image.tmdb.org/t/p/w185/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 22, 2026 • Theatrical • PG-13 • IMDb 8.2",
-      "imdbRating": "8.2",
-      "trailers": [
-        {
-          "source": "WFJgUm7iOKw",
-          "type": "Trailer"
-        }
-      ]
     }
   ]
 }
