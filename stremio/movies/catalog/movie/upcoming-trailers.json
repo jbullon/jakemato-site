@@ -1,62 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt30691214",
-      "type": "movie",
-      "name": "Forbidden Fruits",
-      "poster": "https://image.tmdb.org/t/p/w185/nSlKzxvXWOeDC9qZiwkhGuTAKkq.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 26, 2026 • Digital • R • IMDb 5.2",
-      "imdbRating": "5.2",
-      "trailers": [
-        {
-          "source": "0nyUCq9k7_0",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt39126182",
-      "type": "movie",
-      "name": "Merry F-ing Christmas",
-      "poster": "https://image.tmdb.org/t/p/w185/97i9sKA8VQT5o0HWd7K69lgxx4L.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 26, 2026 • Theatrical • NR",
-      "trailers": [
-        {
-          "source": "-2T63Eygioc",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37379455",
-      "type": "movie",
-      "name": "The Trust",
-      "poster": "https://image.tmdb.org/t/p/w185/bzGJOec0N0Qdi00Cni6qulndMMm.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Documentary"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 26, 2026 • Digital • NR",
-      "trailers": [
-        {
-          "source": "xVjpzd-fsJU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt43633789",
       "type": "movie",
       "name": "3rd FLOOR",
@@ -119,8 +63,9 @@
       "poster": "https://image.tmdb.org/t/p/w185/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
       "posterShape": "poster",
       "genres": [
-        "Drama",
-        "Crime"
+        "Thriller",
+        "Crime",
+        "Drama"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 27, 2026 • Digital • R • IMDb 6.5",
@@ -1317,6 +1262,46 @@
       ]
     },
     {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "poster": "https://image.tmdb.org/t/p/w185/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 12, 2027 • Digital • R • IMDb 6.2",
+      "imdbRating": "6.2",
+      "trailers": [
+        {
+          "source": "MVvWKh336m4",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt49447608",
+      "type": "movie",
+      "name": "Untitled Time Travel Project - Part One",
+      "poster": "https://image.tmdb.org/t/p/w185/s9JkXAlAvFnt7CutZhThwKO5tOE.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Comedy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 12, 2027 • Theatrical / TV • NR",
+      "trailers": [
+        {
+          "source": "7VMR6JyT1wU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt13957560",
       "type": "movie",
       "name": "Dumb Money",
@@ -1723,27 +1708,6 @@
       "trailers": [
         {
           "source": "qZQBUop20QA",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "How to Rob a Bank",
-      "poster": "https://image.tmdb.org/t/p/w185/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2027",
-      "description": "US release: January 16, 2027 • Digital • R • IMDb 6.2",
-      "imdbRating": "6.2",
-      "trailers": [
-        {
-          "source": "MVvWKh336m4",
           "type": "Trailer"
         }
       ]
@@ -3382,6 +3346,68 @@
       "trailers": [
         {
           "source": "gNHr2-JjKRM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32561550",
+      "type": "movie",
+      "name": "Godzilla x Kong: Supernova",
+      "poster": "https://image.tmdb.org/t/p/w185/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: March 26, 2027 • Theatrical • NR",
+      "trailers": [
+        {
+          "source": "7-H5jiGZeTM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39110207",
+      "type": "movie",
+      "name": "The Apothecary Diaries: The Late Lady's Treasure",
+      "poster": "https://image.tmdb.org/t/p/w185/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: March 26, 2027 • Limited theatrical • NR • IMDb 8.7",
+      "imdbRating": "8.7",
+      "trailers": [
+        {
+          "source": "mHyNNFpttJE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32359586",
+      "type": "movie",
+      "name": "The Unknown",
+      "poster": "https://image.tmdb.org/t/p/w185/4DHsv1kGRxKUwYLLtrkAFzxGgh0.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Fantasy"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: March 26, 2027 • Limited theatrical • NR • IMDb 6.4",
+      "imdbRating": "6.4",
+      "trailers": [
+        {
+          "source": "vJ3vIzWzFno",
           "type": "Trailer"
         }
       ]
