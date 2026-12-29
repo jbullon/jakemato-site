@@ -1,6 +1,145 @@
 {
   "metas": [
     {
+      "id": "tt43704183",
+      "type": "movie",
+      "name": "They're Here",
+      "poster": "https://image.tmdb.org/t/p/w185/gpcNqdjdLHsApnNxKXJ2f1chrso.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital / TV • NR • IMDb 6.2",
+      "imdbRating": "6.2",
+      "trailers": [
+        {
+          "source": "PUMCdBd-qLQ",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • PG-13 • IMDb 7.8",
+      "imdbRating": "7.8",
+      "trailers": [
+        {
+          "source": "P3uI5sLosKU",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "poster": "https://image.tmdb.org/t/p/w185/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • NR • IMDb 6.3",
+      "imdbRating": "6.3",
+      "trailers": [
+        {
+          "source": "9CKu3WoMYCg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "poster": "https://image.tmdb.org/t/p/w185/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • PG-13 • IMDb 7.1",
+      "imdbRating": "7.1",
+      "trailers": [
+        {
+          "source": "D-n-lqKVr78",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "poster": "https://image.tmdb.org/t/p/w185/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • R • IMDb 7.5",
+      "imdbRating": "7.5",
+      "trailers": [
+        {
+          "source": "job8V254NAE",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt32221490",
+      "type": "movie",
+      "name": "Blockhead",
+      "poster": "https://image.tmdb.org/t/p/w185/8iLtITwcKNrZ3CiVqw2A0JZIYdF.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • NR • IMDb 6.4",
+      "imdbRating": "6.4",
+      "trailers": [
+        {
+          "source": "1HCYaBTDfZg",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt28584045",
+      "type": "movie",
+      "name": "A Philistine in Queens",
+      "poster": "https://image.tmdb.org/t/p/w185/fKfaTU6RezufPw0fdeLVrRnMbEd.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 29, 2026 • Digital • NR",
+      "trailers": [
+        {
+          "source": "FgRtvmNr1VM",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt32558705",
       "type": "movie",
       "name": "The Hunger Games: Sunrise on the Reaping",
@@ -20,6 +159,19 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt54085160",
+      "type": "movie",
+      "name": "The Dootle Dots Present: Our Golden Pond",
+      "poster": "https://image.tmdb.org/t/p/w185/lcsihb4bBx1ULS3Vqt2cFRVW8rj.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 28, 2026 • Digital • NR • IMDb 9.9",
+      "imdbRating": "9.9"
     },
     {
       "id": "tt51165942",
@@ -1013,8 +1165,7 @@
       "poster": "https://image.tmdb.org/t/p/w185/xb4Qjfet96epOyYMhmzrkuCMuBH.jpg",
       "posterShape": "poster",
       "genres": [
-        "Music",
-        "TV Movie"
+        "Music"
       ],
       "releaseInfo": "2026",
       "description": "US release: December 24, 2026 • Digital • NR • IMDb 9.1",
@@ -2261,7 +2412,7 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w185/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "posterShape": "poster",
       "genres": [
         "Science Fiction",
@@ -3595,6 +3746,27 @@
       "trailers": [
         {
           "source": "zj0W7B8JmKw",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
+      "id": "tt39554219",
+      "type": "movie",
+      "name": "Breathe, Brother, Breathe",
+      "poster": "https://image.tmdb.org/t/p/w185/tL4mEZANQtfe2LaBFiJyy6ZLefY.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Family",
+        "Music"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 12, 2026 • Premiere • NR • IMDb 9.2",
+      "imdbRating": "9.2",
+      "trailers": [
+        {
+          "source": "hCM8MNUVbkQ",
           "type": "Trailer"
         }
       ]
@@ -6025,27 +6197,6 @@
       ]
     },
     {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: December 4, 2026 • Limited theatrical • PG-13 • IMDb 7.8",
-      "imdbRating": "7.8",
-      "trailers": [
-        {
-          "source": "P3uI5sLosKU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
       "id": "tt34127385",
       "type": "movie",
       "name": "Sink",
@@ -6552,7 +6703,7 @@
       "id": "tt27725750",
       "type": "movie",
       "name": "Eternal Return",
-      "poster": "https://image.tmdb.org/t/p/w185/cddpSVPenJfpZBKuQhVCmiCa4uD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/yrsfJekfTqxUP9ibxh87BrmaTVg.jpg",
       "posterShape": "poster",
       "genres": [
         "Romance",
@@ -8683,166 +8834,6 @@
       "releaseInfo": "2026",
       "description": "US release: November 29, 2026 • Digital • NR • IMDb 6.9",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt19382829",
-      "type": "movie",
-      "name": "WWE Survivor Series: WarGames 2026",
-      "poster": "https://image.tmdb.org/t/p/w185/bd0RIvxejjzn3aaromB6MXNDmVP.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Digital • PG",
-      "trailers": [
-        {
-          "source": "STZjstREHHU",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37898983",
-      "type": "movie",
-      "name": "Things You Know But Cannot Explain",
-      "poster": "https://image.tmdb.org/t/p/w185/fqR1TxFKEqBHlOjl9KIIrpVyr5j.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Limited theatrical • NR"
-    },
-    {
-      "id": "tt52645597",
-      "type": "movie",
-      "name": "The Muralists",
-      "poster": "https://image.tmdb.org/t/p/w185/3MhQT3EJqmq65O90eg5c7smkW5C.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Animation"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Digital • NR"
-    },
-    {
-      "id": "tt51514758",
-      "type": "movie",
-      "name": "The Christmas Showdown 2",
-      "poster": "https://image.tmdb.org/t/p/w185/isntdghKtKYQY6Gz7fc5WyNOjW4.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Theatrical • NR • IMDb 6.9",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt38985076",
-      "type": "movie",
-      "name": "Stay in the car",
-      "poster": "https://image.tmdb.org/t/p/w185/tT006jgKteCi2hxGE6fwVVxvLYc.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Family"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Limited theatrical • NR"
-    },
-    {
-      "id": "tt44866108",
-      "type": "movie",
-      "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
-      "poster": "https://image.tmdb.org/t/p/w185/x0aKCcBg68QE7iPIarMT6916zel.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Digital • NR • IMDb 6.4",
-      "imdbRating": "6.4",
-      "trailers": [
-        {
-          "source": "Vq5tZUUwATI",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt43620749",
-      "type": "movie",
-      "name": "Samsara",
-      "poster": "https://image.tmdb.org/t/p/w185/sQ6vEe7c6fRF6yI5uKJJVHUr9De.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Digital • NC-17 • IMDb 6.4",
-      "imdbRating": "6.4",
-      "trailers": [
-        {
-          "source": "VGHYL6f2uc8",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt37232950",
-      "type": "movie",
-      "name": "Dasher",
-      "poster": "https://image.tmdb.org/t/p/w185/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Digital • NR • IMDb 6.0",
-      "imdbRating": "6.0",
-      "trailers": [
-        {
-          "source": "duuHU_5hJkw",
-          "type": "Trailer"
-        }
-      ]
-    },
-    {
-      "id": "tt52900455",
-      "type": "movie",
-      "name": "Cereal Story",
-      "poster": "https://image.tmdb.org/t/p/w185/6haEn7rqoguIM5QnyUKjKKCSs9D.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Comedy"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Premiere • NR"
-    },
-    {
-      "id": "tt11656770",
-      "type": "movie",
-      "name": "Beneath the Skin",
-      "poster": "https://image.tmdb.org/t/p/w185/7bZ4ucs20d0Ve1QhCXyT5rlLaGB.jpg",
-      "posterShape": "poster",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2026",
-      "description": "US release: November 28, 2026 • Digital • NR • IMDb 5.5",
-      "imdbRating": "5.5"
     }
   ]
 }
