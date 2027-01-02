@@ -164,6 +164,16 @@
       "description": "US release: January 1, 2027 • Digital • NR"
     },
     {
+      "id": "tt49022117",
+      "type": "movie",
+      "name": "The Other Side of Midnight",
+      "poster": "https://image.tmdb.org/t/p/w185/ptumQ34uNq8AZ8QvP4mOss6ZTD5.jpg",
+      "posterShape": "poster",
+      "genres": [],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Digital • NR"
+    },
+    {
       "id": "tt43596241",
       "type": "movie",
       "name": "The Last Picture Shows",
@@ -245,6 +255,24 @@
       ]
     },
     {
+      "id": "tt53801138",
+      "type": "movie",
+      "name": "The Blue Zones Evolution",
+      "poster": "https://image.tmdb.org/t/p/w185/ibz2mS5ijiRcYaRv8RjEH5vhAzX.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Digital / TV • NR",
+      "trailers": [
+        {
+          "source": "rQ5Tv1leGLo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt44350394",
       "type": "movie",
       "name": "The Algorithm of Us",
@@ -294,6 +322,18 @@
       ]
     },
     {
+      "id": "tt53491180",
+      "type": "movie",
+      "name": "Quiet Skies: Watchlisted in America",
+      "poster": "https://image.tmdb.org/t/p/w185/1Ty3J6BMf1WvWfnLZ1ibfk7tKSM.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Digital • NR"
+    },
+    {
       "id": "tt34378250",
       "type": "movie",
       "name": "Pendulum",
@@ -305,7 +345,8 @@
         "Thriller"
       ],
       "releaseInfo": "2027",
-      "description": "US release: January 1, 2027 • Theatrical • R",
+      "description": "US release: January 1, 2027 • Theatrical • R • IMDb 4.6",
+      "imdbRating": "4.6",
       "trailers": [
         {
           "source": "0z9o6EP6wvw",
@@ -356,6 +397,19 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt0416985",
+      "type": "movie",
+      "name": "Miss Sarajevo",
+      "poster": "https://image.tmdb.org/t/p/w185/pr2WlKSNBqhf2vt8YmxQeLa7KVv.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Documentary"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Digital • NR • IMDb 8.8",
+      "imdbRating": "8.8"
     },
     {
       "id": "tt48178469",
@@ -413,6 +467,18 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt27403017",
+      "type": "movie",
+      "name": "Irreconcilable Differences",
+      "poster": "https://image.tmdb.org/t/p/w185/87QrlIS9hrIIZZG5ZX4B6VpPgVV.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Thriller"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Digital • NR"
     },
     {
       "id": "tt53492284",
@@ -490,6 +556,19 @@
           "type": "Trailer"
         }
       ]
+    },
+    {
+      "id": "tt37968505",
+      "type": "movie",
+      "name": "Fire Pit",
+      "poster": "https://image.tmdb.org/t/p/w185/i2zNnWry5EVcXypRuyJzce0sV7G.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2027",
+      "description": "US release: January 1, 2027 • Digital • NR"
     },
     {
       "id": "tt34379182",
@@ -620,7 +699,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 31, 2026 • Digital • NR",
+      "description": "US release: December 31, 2026 • Digital • NR • IMDb 8.0",
+      "imdbRating": "8.0",
       "trailers": [
         {
           "source": "3Cr3102NSyI",
@@ -662,8 +742,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 30, 2026 • Digital • R • IMDb 6.5",
-      "imdbRating": "6.5",
+      "description": "US release: December 30, 2026 • Digital • R • IMDb 6.6",
+      "imdbRating": "6.6",
       "trailers": [
         {
           "source": "uEcoV-ngH38",
@@ -817,8 +897,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 30, 2026 • Theatrical • NR • IMDb 5.9",
-      "imdbRating": "5.9"
+      "description": "US release: December 30, 2026 • Theatrical • NR • IMDb 5.8",
+      "imdbRating": "5.8"
     },
     {
       "id": "tt1470173",
@@ -849,8 +929,8 @@
         "Documentary"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 29, 2026 • Digital / TV • NR • IMDb 6.1",
-      "imdbRating": "6.1",
+      "description": "US release: December 29, 2026 • Digital / TV • NR • IMDb 5.9",
+      "imdbRating": "5.9",
       "trailers": [
         {
           "source": "PUMCdBd-qLQ",
@@ -1356,8 +1436,8 @@
         "Horror"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 26, 2026 • Theatrical • NR • IMDb 3.2",
-      "imdbRating": "3.2",
+      "description": "US release: December 26, 2026 • Theatrical • NR • IMDb 2.8",
+      "imdbRating": "2.8",
       "trailers": [
         {
           "source": "-2T63Eygioc",
@@ -1376,8 +1456,8 @@
         "Thriller"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 26, 2026 • Digital • PG-13 • IMDb 6.0",
-      "imdbRating": "6.0",
+      "description": "US release: December 26, 2026 • Digital • PG-13 • IMDb 5.9",
+      "imdbRating": "5.9",
       "trailers": [
         {
           "source": "UKaWzMf9Ybc",
@@ -1426,8 +1506,8 @@
         "Mystery"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 26, 2026 • Digital • G • IMDb 8.2",
-      "imdbRating": "8.2"
+      "description": "US release: December 26, 2026 • Digital • G • IMDb 7.9",
+      "imdbRating": "7.9"
     },
     {
       "id": "tt49856419",
@@ -1443,7 +1523,7 @@
       "id": "tt35514120",
       "type": "movie",
       "name": "Werwulf",
-      "poster": "https://image.tmdb.org/t/p/w185/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
       "posterShape": "poster",
       "genres": [
         "Horror"
@@ -1535,7 +1615,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Digital • NR"
+      "description": "US release: December 25, 2026 • Digital • NR • IMDb 7.0",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt35939341",
@@ -1595,7 +1676,7 @@
       "id": "tt54277367",
       "type": "movie",
       "name": "PUZZLE",
-      "poster": "https://image.tmdb.org/t/p/w185/lgYlN22urCkiqbVRUIWxWnVMAc9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/mKLyc3wBb8UGRvJdcRJOWC2OfXE.jpg",
       "posterShape": "poster",
       "genres": [
         "Romance",
@@ -1771,8 +1852,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Digital • NR • IMDb 9.3",
-      "imdbRating": "9.3",
+      "description": "US release: December 25, 2026 • Digital • NR • IMDb 9.4",
+      "imdbRating": "9.4",
       "trailers": [
         {
           "source": "3y4JnGs7MM8",
@@ -1806,14 +1887,14 @@
       "id": "tt54058481",
       "type": "movie",
       "name": "Gay Guy Straight Guy Situation",
-      "poster": "https://image.tmdb.org/t/p/w185/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/tm3CsFvR4oMqTL8GFpEENNlINs9.jpg",
       "posterShape": "poster",
       "genres": [
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Digital • NR • IMDb 7.7",
-      "imdbRating": "7.7"
+      "description": "US release: December 25, 2026 • Digital • NR • IMDb 7.4",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt31988134",
@@ -1826,8 +1907,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 25, 2026 • Digital • NR • IMDb 6.8",
-      "imdbRating": "6.8",
+      "description": "US release: December 25, 2026 • Digital • NR • IMDb 6.3",
+      "imdbRating": "6.3",
       "trailers": [
         {
           "source": "GddMZ1nOnGI",
@@ -1908,7 +1989,7 @@
       "id": "tt39328391",
       "type": "movie",
       "name": "Coward",
-      "poster": "https://image.tmdb.org/t/p/w185/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
       "posterShape": "poster",
       "genres": [
         "Drama",
@@ -2040,6 +2121,19 @@
       ]
     },
     {
+      "id": "tt52958859",
+      "type": "movie",
+      "name": "Poppy McCorn in \"Just a Movie\"",
+      "poster": "https://image.tmdb.org/t/p/w185/rKvI1VrlLDIjmBg6sUHbfYyoUbG.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 24, 2026 • Digital • NR"
+    },
+    {
       "id": "tt43674923",
       "type": "movie",
       "name": "Not Her",
@@ -2116,8 +2210,8 @@
         "Documentary"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 24, 2026 • Digital • PG • IMDb 6.9",
-      "imdbRating": "6.9"
+      "description": "US release: December 24, 2026 • Digital • PG • IMDb 7.0",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt36578708",
@@ -2228,8 +2322,8 @@
         "Crime"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 23, 2026 • Digital • NR • IMDb 4.3",
-      "imdbRating": "4.3"
+      "description": "US release: December 23, 2026 • Digital • NR • IMDb 4.4",
+      "imdbRating": "4.4"
     },
     {
       "id": "tt28228084",
@@ -2242,8 +2336,8 @@
         "Thriller"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 23, 2026 • Limited theatrical • NR • IMDb 5.2",
-      "imdbRating": "5.2",
+      "description": "US release: December 23, 2026 • Limited theatrical • NR • IMDb 4.6",
+      "imdbRating": "4.6",
       "trailers": [
         {
           "source": "6AEju7_sZxg",
@@ -2501,8 +2595,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 22, 2026 • Digital • NR • IMDb 7.9",
-      "imdbRating": "7.9",
+      "description": "US release: December 22, 2026 • Digital • NR • IMDb 7.7",
+      "imdbRating": "7.7",
       "trailers": [
         {
           "source": "bbcibJy-f3g",
@@ -2837,6 +2931,18 @@
       ]
     },
     {
+      "id": "tt53909764",
+      "type": "movie",
+      "name": "She Doesn't Work Here",
+      "poster": "https://image.tmdb.org/t/p/w185/bPQK1IXN0tMbkdyPczb9QcQBmFt.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 19, 2026 • Digital • NR"
+    },
+    {
       "id": "tt11625914",
       "type": "movie",
       "name": "Homo for the Holidays",
@@ -2998,6 +3104,26 @@
       ]
     },
     {
+      "id": "tt34895535",
+      "type": "movie",
+      "name": "Nimrods",
+      "poster": "https://image.tmdb.org/t/p/w185/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
+      "posterShape": "poster",
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "releaseInfo": "2026",
+      "description": "US release: December 18, 2026 • Digital • R • IMDb 6.5",
+      "imdbRating": "6.5",
+      "trailers": [
+        {
+          "source": "5mtbOhpqroo",
+          "type": "Trailer"
+        }
+      ]
+    },
+    {
       "id": "tt44126403",
       "type": "movie",
       "name": "Mr. Planets Make Love",
@@ -3025,8 +3151,8 @@
         "Crime"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 18, 2026 • Digital • R • IMDb 6.0",
-      "imdbRating": "6.0"
+      "description": "US release: December 18, 2026 • Digital • R • IMDb 6.1",
+      "imdbRating": "6.1"
     },
     {
       "id": "tt30057115",
@@ -3039,8 +3165,8 @@
         "History"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 18, 2026 • Digital • R • IMDb 5.4",
-      "imdbRating": "5.4",
+      "description": "US release: December 18, 2026 • Digital • R • IMDb 5.5",
+      "imdbRating": "5.5",
       "trailers": [
         {
           "source": "cal1RfsmHUI",
@@ -3058,8 +3184,8 @@
         "Documentary"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 18, 2026 • Digital • NR • IMDb 6.1",
-      "imdbRating": "6.1",
+      "description": "US release: December 18, 2026 • Digital • NR • IMDb 6.0",
+      "imdbRating": "6.0",
       "trailers": [
         {
           "source": "4oP08xAp1L0",
@@ -3336,7 +3462,7 @@
       "description": "US release: December 18, 2026 • Digital • NR",
       "trailers": [
         {
-          "source": "p2rPikyoPhg",
+          "source": "PANe91AK34Q",
           "type": "Trailer"
         }
       ]
@@ -3364,7 +3490,7 @@
       "id": "tt21357150",
       "type": "movie",
       "name": "Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w185/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w185/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "posterShape": "poster",
       "genres": [
         "Science Fiction",
@@ -3594,8 +3720,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 17, 2026 • Digital • R • IMDb 6.2",
-      "imdbRating": "6.2",
+      "description": "US release: December 17, 2026 • Digital • R • IMDb 6.1",
+      "imdbRating": "6.1",
       "trailers": [
         {
           "source": "-ETeqJjZlKs",
@@ -4143,8 +4269,8 @@
         "Horror"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 15, 2026 • Digital • R • IMDb 5.0",
-      "imdbRating": "5.0",
+      "description": "US release: December 15, 2026 • Digital • R • IMDb 4.8",
+      "imdbRating": "4.8",
       "trailers": [
         {
           "source": "2YhsJ5DR5Y0",
@@ -4435,8 +4561,8 @@
       "posterShape": "poster",
       "genres": [],
       "releaseInfo": "2026",
-      "description": "US release: December 13, 2026 • Premiere • NR • IMDb 7.8",
-      "imdbRating": "7.8"
+      "description": "US release: December 13, 2026 • Premiere • NR • IMDb 8.2",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt22077112",
@@ -4461,8 +4587,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 13, 2026 • Digital • NR • IMDb 7.4",
-      "imdbRating": "7.4",
+      "description": "US release: December 13, 2026 • Digital • NR • IMDb 7.3",
+      "imdbRating": "7.3",
       "trailers": [
         {
           "source": "r8UnLi6lZ-o",
@@ -4480,8 +4606,8 @@
         "Romance"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 13, 2026 • Digital • G • IMDb 6.4",
-      "imdbRating": "6.4"
+      "description": "US release: December 13, 2026 • Digital • G • IMDb 6.2",
+      "imdbRating": "6.2"
     },
     {
       "id": "tt0677212",
@@ -5152,8 +5278,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 11, 2026 • Limited theatrical • NR • IMDb 8.4",
-      "imdbRating": "8.4",
+      "description": "US release: December 11, 2026 • Limited theatrical • NR • IMDb 8.0",
+      "imdbRating": "8.0",
       "trailers": [
         {
           "source": "FYC3FA3v11E",
@@ -5399,8 +5525,8 @@
         "Thriller"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 11, 2026 • Digital • R • IMDb 6.0",
-      "imdbRating": "6.0",
+      "description": "US release: December 11, 2026 • Digital • R • IMDb 5.8",
+      "imdbRating": "5.8",
       "trailers": [
         {
           "source": "o4K1c5546CE",
@@ -6044,8 +6170,8 @@
         "Thriller"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 9, 2026 • Digital • NR • IMDb 6.5",
-      "imdbRating": "6.5"
+      "description": "US release: December 9, 2026 • Digital • NR • IMDb 6.4",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt43354802",
@@ -6163,7 +6289,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 8, 2026 • Digital • NR",
+      "description": "US release: December 8, 2026 • Digital • NR • IMDb 5.4",
+      "imdbRating": "5.4",
       "trailers": [
         {
           "source": "YMQ36hpZ42A",
@@ -6239,8 +6366,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 8, 2026 • Digital • NR • IMDb 6.5",
-      "imdbRating": "6.5",
+      "description": "US release: December 8, 2026 • Digital • NR • IMDb 6.6",
+      "imdbRating": "6.6",
       "trailers": [
         {
           "source": "uawvmFDiJRk",
@@ -6337,7 +6464,7 @@
       "imdbRating": "6.9",
       "trailers": [
         {
-          "source": "rXaR4nXRvOY",
+          "source": "eD3Ok1dq7OQ",
           "type": "Trailer"
         }
       ]
@@ -6939,8 +7066,8 @@
         "Comedy"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 4, 2026 • Theatrical • R • IMDb 6.4",
-      "imdbRating": "6.4",
+      "description": "US release: December 4, 2026 • Theatrical • R • IMDb 6.3",
+      "imdbRating": "6.3",
       "trailers": [
         {
           "source": "FmM2giDwLAE",
@@ -7651,8 +7778,8 @@
         "Thriller"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 4, 2026 • Limited theatrical / Digital • R • IMDb 6.6",
-      "imdbRating": "6.6",
+      "description": "US release: December 4, 2026 • Limited theatrical / Digital • R • IMDb 6.1",
+      "imdbRating": "6.1",
       "trailers": [
         {
           "source": "jnhZsU34bX0",
@@ -7732,8 +7859,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 4, 2026 • Theatrical • NR • IMDb 8.1",
-      "imdbRating": "8.1"
+      "description": "US release: December 4, 2026 • Theatrical • NR • IMDb 8.0",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt48310712",
@@ -7928,8 +8055,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 4, 2026 • Theatrical • NR • IMDb 7.4",
-      "imdbRating": "7.4",
+      "description": "US release: December 4, 2026 • Theatrical • NR • IMDb 7.2",
+      "imdbRating": "7.2",
       "trailers": [
         {
           "source": "Kx_3tXFLziI",
@@ -7967,8 +8094,8 @@
         "Drama"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 4, 2026 • Limited theatrical • R • IMDb 6.6",
-      "imdbRating": "6.6",
+      "description": "US release: December 4, 2026 • Limited theatrical • R • IMDb 6.5",
+      "imdbRating": "6.5",
       "trailers": [
         {
           "source": "MpIwPydkWac",
@@ -8304,8 +8431,8 @@
         "Music"
       ],
       "releaseInfo": "2026",
-      "description": "US release: December 3, 2026 • Digital • G • IMDb 5.9",
-      "imdbRating": "5.9",
+      "description": "US release: December 3, 2026 • Digital • G • IMDb 6.0",
+      "imdbRating": "6.0",
       "trailers": [
         {
           "source": "JhIwpmslObY",
